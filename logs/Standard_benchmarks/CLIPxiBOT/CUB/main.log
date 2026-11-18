@@ -1,0 +1,40 @@
+Training for task 0 has started.
+[SPACE] refreshed prototypes: active_seen=20/20
+Epoch 1/1 | Batch 1/14 | Loss: 0.000008
+Epoch 1/1 | Batch 11/14 | Loss: 0.000002
+Training for task 1 has started.
+[SPACE] refreshed prototypes: active_seen=40/40
+Epoch 1/1 | Batch 1/15 | Loss_cls: 0.000003 | Loss_SAG: 0.000000 | Loss: 0.000003
+Epoch 1/1 | Batch 11/15 | Loss_cls: 0.000007 | Loss_SAG: 0.000003 | Loss: 0.000010
+Training for task 2 has started.
+[SPACE] refreshed prototypes: active_seen=60/60
+Epoch 1/1 | Batch 1/15 | Loss_cls: 0.000000 | Loss_SAG: 0.000000 | Loss: 0.000000
+Epoch 1/1 | Batch 11/15 | Loss_cls: 0.000000 | Loss_SAG: 0.000004 | Loss: 0.000003
+Training for task 3 has started.
+[SPACE] refreshed prototypes: active_seen=80/80
+Epoch 1/1 | Batch 1/15 | Loss_cls: 0.000135 | Loss_SAG: 0.000000 | Loss: 0.000135
+Epoch 1/1 | Batch 11/15 | Loss_cls: 0.000168 | Loss_SAG: 0.000366 | Loss: 0.000497
+Training for task 4 has started.
+[SPACE] refreshed prototypes: active_seen=100/100
+Epoch 1/1 | Batch 1/15 | Loss_cls: 0.000000 | Loss_SAG: 0.000000 | Loss: 0.000000
+Epoch 1/1 | Batch 11/15 | Loss_cls: 0.000000 | Loss_SAG: 0.000159 | Loss: 0.000143
+Training for task 5 has started.
+[SPACE] refreshed prototypes: active_seen=120/120
+Epoch 1/1 | Batch 1/15 | Loss_cls: 0.000012 | Loss_SAG: 0.000000 | Loss: 0.000012
+Epoch 1/1 | Batch 11/15 | Loss_cls: 0.000090 | Loss_SAG: 0.000007 | Loss: 0.000096
+Training for task 6 has started.
+[SPACE] refreshed prototypes: active_seen=140/140
+Epoch 1/1 | Batch 1/15 | Loss_cls: 0.000010 | Loss_SAG: 0.000000 | Loss: 0.000010
+Epoch 1/1 | Batch 11/15 | Loss_cls: 0.000002 | Loss_SAG: 0.000002 | Loss: 0.000004
+Training for task 7 has started.
+[SPACE] refreshed prototypes: active_seen=160/160
+Epoch 1/1 | Batch 1/15 | Loss_cls: 0.000358 | Loss_SAG: 0.000000 | Loss: 0.000358
+Epoch 1/1 | Batch 11/15 | Loss_cls: 0.000495 | Loss_SAG: 0.000782 | Loss: 0.001199
+Training for task 8 has started.
+[SPACE] refreshed prototypes: active_seen=180/180
+Epoch 1/1 | Batch 1/15 | Loss_cls: 0.000001 | Loss_SAG: 0.000000 | Loss: 0.000001
+Epoch 1/1 | Batch 11/15 | Loss_cls: 0.000006 | Loss_SAG: 0.000006 | Loss: 0.000011
+Training for task 9 has started.
+[SPACE] refreshed prototypes: active_seen=200/200
+Epoch 1/1 | Batch 1/15 | Loss_cls: 0.000004 | Loss_SAG: 0.000000 | Loss: 0.000004
+Epoch 1/1 | Batch 11/15 | Loss_cls: 0.000029 | Loss_SAG: 0.000005 | Loss: 0.000034

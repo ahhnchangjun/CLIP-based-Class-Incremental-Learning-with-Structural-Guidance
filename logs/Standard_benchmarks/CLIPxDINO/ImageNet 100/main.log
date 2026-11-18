@@ -1,0 +1,130 @@
+using MLP layer as FFN
+Training for task 0 has started.
+[SPACE] refreshed prototypes: active_seen=10/10
+Epoch 1/1 | Batch 1/102 | Loss: 0.109100
+Epoch 1/1 | Batch 11/102 | Loss: 0.245691
+Epoch 1/1 | Batch 21/102 | Loss: 0.023753
+Epoch 1/1 | Batch 31/102 | Loss: 0.135434
+Epoch 1/1 | Batch 41/102 | Loss: 0.073396
+Epoch 1/1 | Batch 51/102 | Loss: 0.037010
+Epoch 1/1 | Batch 61/102 | Loss: 0.170760
+Epoch 1/1 | Batch 71/102 | Loss: 0.122954
+Epoch 1/1 | Batch 81/102 | Loss: 0.203004
+Epoch 1/1 | Batch 91/102 | Loss: 0.027997
+Epoch 1/1 | Batch 101/102 | Loss: 0.056359
+Training for task 1 has started.
+[SPACE] refreshed prototypes: active_seen=20/20
+Epoch 1/1 | Batch 1/101 | Loss_cls: 0.026693 | Loss_SAG: 0.000000 | Loss: 0.026693
+Epoch 1/1 | Batch 11/101 | Loss_cls: 0.217996 | Loss_SAG: 0.003232 | Loss: 0.220904
+Epoch 1/1 | Batch 21/101 | Loss_cls: 0.007976 | Loss_SAG: 0.004125 | Loss: 0.011689
+Epoch 1/1 | Batch 31/101 | Loss_cls: 0.013776 | Loss_SAG: 0.004174 | Loss: 0.017533
+Epoch 1/1 | Batch 41/101 | Loss_cls: 0.028002 | Loss_SAG: 0.004050 | Loss: 0.031647
+Epoch 1/1 | Batch 51/101 | Loss_cls: 0.027080 | Loss_SAG: 0.005151 | Loss: 0.031716
+Epoch 1/1 | Batch 61/101 | Loss_cls: 0.074127 | Loss_SAG: 0.003730 | Loss: 0.077484
+Epoch 1/1 | Batch 71/101 | Loss_cls: 0.024883 | Loss_SAG: 0.004334 | Loss: 0.028784
+Epoch 1/1 | Batch 81/101 | Loss_cls: 0.037790 | Loss_SAG: 0.006050 | Loss: 0.043235
+Epoch 1/1 | Batch 91/101 | Loss_cls: 0.204879 | Loss_SAG: 0.005129 | Loss: 0.209494
+Epoch 1/1 | Batch 101/101 | Loss_cls: 0.010602 | Loss_SAG: 0.005111 | Loss: 0.015202
+Training for task 2 has started.
+[SPACE] refreshed prototypes: active_seen=30/30
+Epoch 1/1 | Batch 1/102 | Loss_cls: 0.029651 | Loss_SAG: 0.000000 | Loss: 0.029651
+Epoch 1/1 | Batch 11/102 | Loss_cls: 0.339302 | Loss_SAG: 0.008928 | Loss: 0.347337
+Epoch 1/1 | Batch 21/102 | Loss_cls: 0.000739 | Loss_SAG: 0.009133 | Loss: 0.008959
+Epoch 1/1 | Batch 31/102 | Loss_cls: 0.085461 | Loss_SAG: 0.006925 | Loss: 0.091694
+Epoch 1/1 | Batch 41/102 | Loss_cls: 0.054741 | Loss_SAG: 0.008581 | Loss: 0.062464
+Epoch 1/1 | Batch 51/102 | Loss_cls: 0.082712 | Loss_SAG: 0.008898 | Loss: 0.090719
+Epoch 1/1 | Batch 61/102 | Loss_cls: 0.048384 | Loss_SAG: 0.009347 | Loss: 0.056796
+Epoch 1/1 | Batch 71/102 | Loss_cls: 0.015542 | Loss_SAG: 0.007611 | Loss: 0.022392
+Epoch 1/1 | Batch 81/102 | Loss_cls: 0.161557 | Loss_SAG: 0.008777 | Loss: 0.169456
+Epoch 1/1 | Batch 91/102 | Loss_cls: 0.051885 | Loss_SAG: 0.010450 | Loss: 0.061290
+Epoch 1/1 | Batch 101/102 | Loss_cls: 0.136623 | Loss_SAG: 0.009779 | Loss: 0.145424
+Training for task 3 has started.
+[SPACE] refreshed prototypes: active_seen=40/40
+Epoch 1/1 | Batch 1/102 | Loss_cls: 0.155173 | Loss_SAG: 0.000000 | Loss: 0.155173
+Epoch 1/1 | Batch 11/102 | Loss_cls: 0.193614 | Loss_SAG: 0.020617 | Loss: 0.212168
+Epoch 1/1 | Batch 21/102 | Loss_cls: 0.068518 | Loss_SAG: 0.027738 | Loss: 0.093482
+Epoch 1/1 | Batch 31/102 | Loss_cls: 0.125208 | Loss_SAG: 0.020419 | Loss: 0.143585
+Epoch 1/1 | Batch 41/102 | Loss_cls: 0.105243 | Loss_SAG: 0.018495 | Loss: 0.121888
+Epoch 1/1 | Batch 51/102 | Loss_cls: 0.014291 | Loss_SAG: 0.019032 | Loss: 0.031420
+Epoch 1/1 | Batch 61/102 | Loss_cls: 0.068057 | Loss_SAG: 0.015906 | Loss: 0.082372
+Epoch 1/1 | Batch 71/102 | Loss_cls: 0.062227 | Loss_SAG: 0.017638 | Loss: 0.078101
+Epoch 1/1 | Batch 81/102 | Loss_cls: 0.173350 | Loss_SAG: 0.012533 | Loss: 0.184629
+Epoch 1/1 | Batch 91/102 | Loss_cls: 0.055731 | Loss_SAG: 0.013905 | Loss: 0.068245
+Epoch 1/1 | Batch 101/102 | Loss_cls: 0.166030 | Loss_SAG: 0.022189 | Loss: 0.186000
+Training for task 4 has started.
+[SPACE] refreshed prototypes: active_seen=50/50
+Epoch 1/1 | Batch 1/102 | Loss_cls: 0.218863 | Loss_SAG: 0.000000 | Loss: 0.218863
+Epoch 1/1 | Batch 11/102 | Loss_cls: 0.182151 | Loss_SAG: 0.012450 | Loss: 0.193356
+Epoch 1/1 | Batch 21/102 | Loss_cls: 0.069556 | Loss_SAG: 0.007987 | Loss: 0.076744
+Epoch 1/1 | Batch 31/102 | Loss_cls: 0.279301 | Loss_SAG: 0.009149 | Loss: 0.287536
+Epoch 1/1 | Batch 41/102 | Loss_cls: 0.309595 | Loss_SAG: 0.013834 | Loss: 0.322046
+Epoch 1/1 | Batch 51/102 | Loss_cls: 0.226759 | Loss_SAG: 0.017331 | Loss: 0.242356
+Epoch 1/1 | Batch 61/102 | Loss_cls: 0.136266 | Loss_SAG: 0.015668 | Loss: 0.150367
+Epoch 1/1 | Batch 71/102 | Loss_cls: 0.428892 | Loss_SAG: 0.012544 | Loss: 0.440181
+Epoch 1/1 | Batch 81/102 | Loss_cls: 0.158499 | Loss_SAG: 0.008782 | Loss: 0.166402
+Epoch 1/1 | Batch 91/102 | Loss_cls: 0.251452 | Loss_SAG: 0.011409 | Loss: 0.261720
+Epoch 1/1 | Batch 101/102 | Loss_cls: 0.416245 | Loss_SAG: 0.011452 | Loss: 0.426552
+Training for task 5 has started.
+[SPACE] refreshed prototypes: active_seen=60/60
+Epoch 1/1 | Batch 1/101 | Loss_cls: 0.006267 | Loss_SAG: 0.000000 | Loss: 0.006267
+Epoch 1/1 | Batch 11/101 | Loss_cls: 0.002779 | Loss_SAG: 0.001979 | Loss: 0.004560
+Epoch 1/1 | Batch 21/101 | Loss_cls: 0.131639 | Loss_SAG: 0.002824 | Loss: 0.134181
+Epoch 1/1 | Batch 31/101 | Loss_cls: 0.001018 | Loss_SAG: 0.002863 | Loss: 0.003595
+Epoch 1/1 | Batch 41/101 | Loss_cls: 0.021390 | Loss_SAG: 0.003016 | Loss: 0.024104
+Epoch 1/1 | Batch 51/101 | Loss_cls: 0.006902 | Loss_SAG: 0.002587 | Loss: 0.009231
+Epoch 1/1 | Batch 61/101 | Loss_cls: 0.131516 | Loss_SAG: 0.002645 | Loss: 0.133896
+Epoch 1/1 | Batch 71/101 | Loss_cls: 0.001123 | Loss_SAG: 0.003799 | Loss: 0.004543
+Epoch 1/1 | Batch 81/101 | Loss_cls: 0.027535 | Loss_SAG: 0.004781 | Loss: 0.031838
+Epoch 1/1 | Batch 91/101 | Loss_cls: 0.084739 | Loss_SAG: 0.003808 | Loss: 0.088166
+Epoch 1/1 | Batch 101/101 | Loss_cls: 0.031269 | Loss_SAG: 0.003098 | Loss: 0.034057
+Training for task 6 has started.
+[SPACE] refreshed prototypes: active_seen=70/70
+Epoch 1/1 | Batch 1/102 | Loss_cls: 0.066193 | Loss_SAG: 0.000000 | Loss: 0.066193
+Epoch 1/1 | Batch 11/102 | Loss_cls: 0.230550 | Loss_SAG: 0.018975 | Loss: 0.247627
+Epoch 1/1 | Batch 21/102 | Loss_cls: 0.075779 | Loss_SAG: 0.026715 | Loss: 0.099822
+Epoch 1/1 | Batch 31/102 | Loss_cls: 0.131873 | Loss_SAG: 0.023160 | Loss: 0.152717
+Epoch 1/1 | Batch 41/102 | Loss_cls: 0.256504 | Loss_SAG: 0.023082 | Loss: 0.277278
+Epoch 1/1 | Batch 51/102 | Loss_cls: 0.029657 | Loss_SAG: 0.015247 | Loss: 0.043379
+Epoch 1/1 | Batch 61/102 | Loss_cls: 0.136007 | Loss_SAG: 0.012520 | Loss: 0.147275
+Epoch 1/1 | Batch 71/102 | Loss_cls: 0.109545 | Loss_SAG: 0.013860 | Loss: 0.122019
+Epoch 1/1 | Batch 81/102 | Loss_cls: 0.003751 | Loss_SAG: 0.022196 | Loss: 0.023727
+Epoch 1/1 | Batch 91/102 | Loss_cls: 0.129482 | Loss_SAG: 0.015834 | Loss: 0.143733
+Epoch 1/1 | Batch 101/102 | Loss_cls: 0.001674 | Loss_SAG: 0.014312 | Loss: 0.014554
+Training for task 7 has started.
+[SPACE] refreshed prototypes: active_seen=80/80
+Epoch 1/1 | Batch 1/102 | Loss_cls: 0.223825 | Loss_SAG: 0.000000 | Loss: 0.223825
+Epoch 1/1 | Batch 11/102 | Loss_cls: 0.065485 | Loss_SAG: 0.008215 | Loss: 0.072879
+Epoch 1/1 | Batch 21/102 | Loss_cls: 0.003502 | Loss_SAG: 0.009476 | Loss: 0.012030
+Epoch 1/1 | Batch 31/102 | Loss_cls: 0.074516 | Loss_SAG: 0.006780 | Loss: 0.080618
+Epoch 1/1 | Batch 41/102 | Loss_cls: 0.002989 | Loss_SAG: 0.005696 | Loss: 0.008115
+Epoch 1/1 | Batch 51/102 | Loss_cls: 0.173702 | Loss_SAG: 0.006559 | Loss: 0.179605
+Epoch 1/1 | Batch 61/102 | Loss_cls: 0.017753 | Loss_SAG: 0.009813 | Loss: 0.026585
+Epoch 1/1 | Batch 71/102 | Loss_cls: 0.087706 | Loss_SAG: 0.008667 | Loss: 0.095506
+Epoch 1/1 | Batch 81/102 | Loss_cls: 0.002320 | Loss_SAG: 0.007244 | Loss: 0.008839
+Epoch 1/1 | Batch 91/102 | Loss_cls: 0.031218 | Loss_SAG: 0.009663 | Loss: 0.039914
+Epoch 1/1 | Batch 101/102 | Loss_cls: 0.022624 | Loss_SAG: 0.009556 | Loss: 0.031225
+Training for task 8 has started.
+[SPACE] refreshed prototypes: active_seen=90/90
+Epoch 1/1 | Batch 1/100 | Loss_cls: 0.176498 | Loss_SAG: 0.000000 | Loss: 0.176498
+Epoch 1/1 | Batch 11/100 | Loss_cls: 0.046278 | Loss_SAG: 0.010110 | Loss: 0.055377
+Epoch 1/1 | Batch 21/100 | Loss_cls: 0.056579 | Loss_SAG: 0.010140 | Loss: 0.065706
+Epoch 1/1 | Batch 31/100 | Loss_cls: 0.045711 | Loss_SAG: 0.006812 | Loss: 0.051842
+Epoch 1/1 | Batch 41/100 | Loss_cls: 0.128815 | Loss_SAG: 0.005863 | Loss: 0.134092
+Epoch 1/1 | Batch 51/100 | Loss_cls: 0.119910 | Loss_SAG: 0.009193 | Loss: 0.128184
+Epoch 1/1 | Batch 61/100 | Loss_cls: 0.089655 | Loss_SAG: 0.007261 | Loss: 0.096190
+Epoch 1/1 | Batch 71/100 | Loss_cls: 0.245659 | Loss_SAG: 0.008309 | Loss: 0.253138
+Epoch 1/1 | Batch 81/100 | Loss_cls: 0.055611 | Loss_SAG: 0.011324 | Loss: 0.065802
+Epoch 1/1 | Batch 91/100 | Loss_cls: 0.237140 | Loss_SAG: 0.008943 | Loss: 0.245189
+Training for task 9 has started.
+[SPACE] refreshed prototypes: active_seen=100/100
+Epoch 1/1 | Batch 1/102 | Loss_cls: 0.038892 | Loss_SAG: 0.000000 | Loss: 0.038892
+Epoch 1/1 | Batch 11/102 | Loss_cls: 0.063914 | Loss_SAG: 0.001821 | Loss: 0.065553
+Epoch 1/1 | Batch 21/102 | Loss_cls: 0.023025 | Loss_SAG: 0.001800 | Loss: 0.024644
+Epoch 1/1 | Batch 31/102 | Loss_cls: 0.084393 | Loss_SAG: 0.001513 | Loss: 0.085755
+Epoch 1/1 | Batch 41/102 | Loss_cls: 0.027871 | Loss_SAG: 0.001867 | Loss: 0.029551
+Epoch 1/1 | Batch 51/102 | Loss_cls: 0.000628 | Loss_SAG: 0.002139 | Loss: 0.002553
+Epoch 1/1 | Batch 61/102 | Loss_cls: 0.067583 | Loss_SAG: 0.001885 | Loss: 0.069280
+Epoch 1/1 | Batch 71/102 | Loss_cls: 0.003193 | Loss_SAG: 0.004647 | Loss: 0.007375
+Epoch 1/1 | Batch 81/102 | Loss_cls: 0.209610 | Loss_SAG: 0.005689 | Loss: 0.214729
+Epoch 1/1 | Batch 91/102 | Loss_cls: 0.000454 | Loss_SAG: 0.006114 | Loss: 0.005957
+Epoch 1/1 | Batch 101/102 | Loss_cls: 0.079055 | Loss_SAG: 0.003516 | Loss: 0.082220

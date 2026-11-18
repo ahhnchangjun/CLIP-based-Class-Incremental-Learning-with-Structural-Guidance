@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+_tmp_runs/
+outputs/
+experiments/
+*.pth
+*.pt
+# local-only TinyCLIP wrapper (not part of the release)
+continual_clip/tinyclip.py

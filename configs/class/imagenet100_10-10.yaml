@@ -1,0 +1,55 @@
+hydra:
+  run:
+    dir: ${exp_base_dir}/${exp_name}
+  job:
+    chdir: true
+  job_logging:
+    version: 1
+    formatters:
+      simple:
+        format: '%(message)s'
+
+class_order: "class_orders/imagenet100.yaml"
+dataset_root: ""
+workdir: ""
+log_path: "metric.json"
+exp_base_dir: experiments/${scenario}/${now:%Y%m%d}/${dataset}
+method: "baseline"
+exp_name: epoch_C_${model_name_tag}_D_${SSL_model_name}_epochs${epochs}_${method}
+model_name: "ViT-B/16"
+model_name_tag: "ViT-B16"
+prompt_template: "a good photo of a {}."
+batch_size: 128
+increment: 10
+initial_increment: 10
+scenario: "class"
+dataset: "imagenet100"
+task_num: 10
+seed: 0
+
+epochs: 1
+train_batch_size: 128
+num_workers: 8
+lr: 0.0005
+
+reset: False
+all_test: False
+
+use_SG: True
+SSL_model_name: "dinov2_vits14"
+fusion_beta: 0.3
+
+SPACE_head: True
+SPACE_logit_scale: 1.0
+SPACE_alpha1: 10.0
+SPACE_alpha2: 10.0
+
+SAG_enable: true
+SAG_lambda: 0.9
+SAG_gamma: 0.007
+
+visual_adapter_enable: true
+
+save_task_checkpoints: false
+task_ckpt_dir: ${exp_base_dir}/${exp_name}/${task_dir}
+task_dir: "baseline"

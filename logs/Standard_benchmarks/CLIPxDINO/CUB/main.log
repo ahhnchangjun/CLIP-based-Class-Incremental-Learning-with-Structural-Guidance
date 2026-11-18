@@ -1,0 +1,47 @@
+WARNING[XFORMERS]: xFormers can't load C++/CUDA extensions. xFormers was built for:
+    PyTorch 2.10.0+cu128 with CUDA 1208 (you have 2.0.0+cu118)
+    Python  3.10.19 (you have 3.10.19)
+  Please reinstall xformers (see https://github.com/facebookresearch/xformers#installing-xformers)
+  Memory-efficient attention, SwiGLU, sparse and more won't be available.
+  Set XFORMERS_MORE_DETAILS=1 for more details
+using MLP layer as FFN
+Training for task 0 has started.
+[SPACE] refreshed prototypes: active_seen=20/20
+Epoch 1/1 | Batch 1/14 | Loss: 0.000000
+Epoch 1/1 | Batch 11/14 | Loss: 0.000000
+Training for task 1 has started.
+[SPACE] refreshed prototypes: active_seen=40/40
+Epoch 1/1 | Batch 1/15 | Loss_cls: 0.000055 | Loss_SAG: 0.000000 | Loss: 0.000055
+Epoch 1/1 | Batch 11/15 | Loss_cls: 0.000002 | Loss_SAG: 0.000000 | Loss: 0.000002
+Training for task 2 has started.
+[SPACE] refreshed prototypes: active_seen=60/60
+Epoch 1/1 | Batch 1/15 | Loss_cls: 0.000001 | Loss_SAG: 0.000000 | Loss: 0.000001
+Epoch 1/1 | Batch 11/15 | Loss_cls: 0.000000 | Loss_SAG: 0.000000 | Loss: 0.000000
+Training for task 3 has started.
+[SPACE] refreshed prototypes: active_seen=80/80
+Epoch 1/1 | Batch 1/15 | Loss_cls: 0.000167 | Loss_SAG: 0.000000 | Loss: 0.000167
+Epoch 1/1 | Batch 11/15 | Loss_cls: 0.000048 | Loss_SAG: 0.000002 | Loss: 0.000050
+Training for task 4 has started.
+[SPACE] refreshed prototypes: active_seen=100/100
+Epoch 1/1 | Batch 1/15 | Loss_cls: 0.000000 | Loss_SAG: 0.000000 | Loss: 0.000000
+Epoch 1/1 | Batch 11/15 | Loss_cls: 0.000000 | Loss_SAG: 0.000001 | Loss: 0.000001
+Training for task 5 has started.
+[SPACE] refreshed prototypes: active_seen=120/120
+Epoch 1/1 | Batch 1/15 | Loss_cls: 0.000000 | Loss_SAG: 0.000000 | Loss: 0.000000
+Epoch 1/1 | Batch 11/15 | Loss_cls: 0.000002 | Loss_SAG: 0.000004 | Loss: 0.000005
+Training for task 6 has started.
+[SPACE] refreshed prototypes: active_seen=140/140
+Epoch 1/1 | Batch 1/15 | Loss_cls: 0.000000 | Loss_SAG: 0.000000 | Loss: 0.000000
+Epoch 1/1 | Batch 11/15 | Loss_cls: 0.000000 | Loss_SAG: 0.000000 | Loss: 0.000000
+Training for task 7 has started.
+[SPACE] refreshed prototypes: active_seen=160/160
+Epoch 1/1 | Batch 1/15 | Loss_cls: 0.000024 | Loss_SAG: 0.000000 | Loss: 0.000024
+Epoch 1/1 | Batch 11/15 | Loss_cls: 0.000029 | Loss_SAG: 0.000001 | Loss: 0.000031
+Training for task 8 has started.
+[SPACE] refreshed prototypes: active_seen=180/180
+Epoch 1/1 | Batch 1/15 | Loss_cls: 0.000000 | Loss_SAG: 0.000000 | Loss: 0.000000
+Epoch 1/1 | Batch 11/15 | Loss_cls: 0.000001 | Loss_SAG: 0.000033 | Loss: 0.000031
+Training for task 9 has started.
+[SPACE] refreshed prototypes: active_seen=200/200
+Epoch 1/1 | Batch 1/15 | Loss_cls: 0.000000 | Loss_SAG: 0.000000 | Loss: 0.000000
+Epoch 1/1 | Batch 11/15 | Loss_cls: 0.000008 | Loss_SAG: 0.000000 | Loss: 0.000009

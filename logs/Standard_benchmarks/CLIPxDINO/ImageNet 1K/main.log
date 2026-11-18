@@ -1,0 +1,1628 @@
+using MLP layer as FFN
+Training for task 0 has started.
+[SPACE] refreshed prototypes: active_seen=100/100
+Epoch 1/1 | Batch 1/1611 | Loss: 0.053448
+Epoch 1/1 | Batch 11/1611 | Loss: 0.437714
+Epoch 1/1 | Batch 21/1611 | Loss: 0.109264
+Epoch 1/1 | Batch 31/1611 | Loss: 0.762495
+Epoch 1/1 | Batch 41/1611 | Loss: 0.296157
+Epoch 1/1 | Batch 51/1611 | Loss: 0.223691
+Epoch 1/1 | Batch 61/1611 | Loss: 0.280120
+Epoch 1/1 | Batch 71/1611 | Loss: 0.247149
+Epoch 1/1 | Batch 81/1611 | Loss: 0.159621
+Epoch 1/1 | Batch 91/1611 | Loss: 0.106527
+Epoch 1/1 | Batch 101/1611 | Loss: 0.084439
+Epoch 1/1 | Batch 111/1611 | Loss: 0.043092
+Epoch 1/1 | Batch 121/1611 | Loss: 0.315221
+Epoch 1/1 | Batch 131/1611 | Loss: 0.112254
+Epoch 1/1 | Batch 141/1611 | Loss: 0.151405
+Epoch 1/1 | Batch 151/1611 | Loss: 0.294762
+Epoch 1/1 | Batch 161/1611 | Loss: 0.267158
+Epoch 1/1 | Batch 171/1611 | Loss: 0.091124
+Epoch 1/1 | Batch 181/1611 | Loss: 0.057425
+Epoch 1/1 | Batch 191/1611 | Loss: 0.470651
+Epoch 1/1 | Batch 201/1611 | Loss: 0.239745
+Epoch 1/1 | Batch 211/1611 | Loss: 0.210789
+Epoch 1/1 | Batch 221/1611 | Loss: 0.170942
+Epoch 1/1 | Batch 231/1611 | Loss: 0.279703
+Epoch 1/1 | Batch 241/1611 | Loss: 0.114572
+Epoch 1/1 | Batch 251/1611 | Loss: 0.091319
+Epoch 1/1 | Batch 261/1611 | Loss: 0.177289
+Epoch 1/1 | Batch 271/1611 | Loss: 0.098221
+Epoch 1/1 | Batch 281/1611 | Loss: 0.168962
+Epoch 1/1 | Batch 291/1611 | Loss: 0.379422
+Epoch 1/1 | Batch 301/1611 | Loss: 0.140622
+Epoch 1/1 | Batch 311/1611 | Loss: 0.211589
+Epoch 1/1 | Batch 321/1611 | Loss: 0.253735
+Epoch 1/1 | Batch 331/1611 | Loss: 0.475453
+Epoch 1/1 | Batch 341/1611 | Loss: 0.140308
+Epoch 1/1 | Batch 351/1611 | Loss: 0.118113
+Epoch 1/1 | Batch 361/1611 | Loss: 0.272502
+Epoch 1/1 | Batch 371/1611 | Loss: 0.104535
+Epoch 1/1 | Batch 381/1611 | Loss: 0.050431
+Epoch 1/1 | Batch 391/1611 | Loss: 0.067910
+Epoch 1/1 | Batch 401/1611 | Loss: 0.128603
+Epoch 1/1 | Batch 411/1611 | Loss: 0.193328
+Epoch 1/1 | Batch 421/1611 | Loss: 0.196274
+Epoch 1/1 | Batch 431/1611 | Loss: 0.079144
+Epoch 1/1 | Batch 441/1611 | Loss: 0.079576
+Epoch 1/1 | Batch 451/1611 | Loss: 0.082746
+Epoch 1/1 | Batch 461/1611 | Loss: 0.045753
+Epoch 1/1 | Batch 471/1611 | Loss: 0.088689
+Epoch 1/1 | Batch 481/1611 | Loss: 0.047459
+Epoch 1/1 | Batch 491/1611 | Loss: 0.096897
+Epoch 1/1 | Batch 501/1611 | Loss: 0.237007
+Epoch 1/1 | Batch 511/1611 | Loss: 0.091254
+Epoch 1/1 | Batch 521/1611 | Loss: 0.325805
+Epoch 1/1 | Batch 531/1611 | Loss: 0.035575
+Epoch 1/1 | Batch 541/1611 | Loss: 0.042964
+Epoch 1/1 | Batch 551/1611 | Loss: 0.162774
+Epoch 1/1 | Batch 561/1611 | Loss: 0.194090
+Epoch 1/1 | Batch 571/1611 | Loss: 0.172321
+Epoch 1/1 | Batch 581/1611 | Loss: 0.210266
+Epoch 1/1 | Batch 591/1611 | Loss: 0.057597
+Epoch 1/1 | Batch 601/1611 | Loss: 0.106789
+Epoch 1/1 | Batch 611/1611 | Loss: 0.085072
+Epoch 1/1 | Batch 621/1611 | Loss: 0.096796
+Epoch 1/1 | Batch 631/1611 | Loss: 0.122428
+Epoch 1/1 | Batch 641/1611 | Loss: 0.296765
+Epoch 1/1 | Batch 651/1611 | Loss: 0.088118
+Epoch 1/1 | Batch 661/1611 | Loss: 0.345287
+Epoch 1/1 | Batch 671/1611 | Loss: 0.142247
+Epoch 1/1 | Batch 681/1611 | Loss: 0.308106
+Epoch 1/1 | Batch 691/1611 | Loss: 0.066513
+Epoch 1/1 | Batch 701/1611 | Loss: 0.167860
+Epoch 1/1 | Batch 711/1611 | Loss: 0.128525
+Epoch 1/1 | Batch 721/1611 | Loss: 0.305348
+Epoch 1/1 | Batch 731/1611 | Loss: 0.178382
+Epoch 1/1 | Batch 741/1611 | Loss: 0.078647
+Epoch 1/1 | Batch 751/1611 | Loss: 0.222241
+Epoch 1/1 | Batch 761/1611 | Loss: 0.111503
+Epoch 1/1 | Batch 771/1611 | Loss: 0.079845
+Epoch 1/1 | Batch 781/1611 | Loss: 0.123871
+Epoch 1/1 | Batch 791/1611 | Loss: 0.166617
+Epoch 1/1 | Batch 801/1611 | Loss: 0.317697
+Epoch 1/1 | Batch 811/1611 | Loss: 0.172217
+Epoch 1/1 | Batch 821/1611 | Loss: 0.072666
+Epoch 1/1 | Batch 831/1611 | Loss: 0.174536
+Epoch 1/1 | Batch 841/1611 | Loss: 0.232042
+Epoch 1/1 | Batch 851/1611 | Loss: 0.075633
+Epoch 1/1 | Batch 861/1611 | Loss: 0.073407
+Epoch 1/1 | Batch 871/1611 | Loss: 0.035716
+Epoch 1/1 | Batch 881/1611 | Loss: 0.268138
+Epoch 1/1 | Batch 891/1611 | Loss: 0.178143
+Epoch 1/1 | Batch 901/1611 | Loss: 0.218515
+Epoch 1/1 | Batch 911/1611 | Loss: 0.343206
+Epoch 1/1 | Batch 921/1611 | Loss: 0.152238
+Epoch 1/1 | Batch 931/1611 | Loss: 0.295950
+Epoch 1/1 | Batch 941/1611 | Loss: 0.167132
+Epoch 1/1 | Batch 951/1611 | Loss: 0.063044
+Epoch 1/1 | Batch 961/1611 | Loss: 0.078695
+Epoch 1/1 | Batch 971/1611 | Loss: 0.312447
+Epoch 1/1 | Batch 981/1611 | Loss: 0.081941
+Epoch 1/1 | Batch 991/1611 | Loss: 0.090888
+Epoch 1/1 | Batch 1001/1611 | Loss: 0.111122
+Epoch 1/1 | Batch 1011/1611 | Loss: 0.107984
+Epoch 1/1 | Batch 1021/1611 | Loss: 0.155359
+Epoch 1/1 | Batch 1031/1611 | Loss: 0.022505
+Epoch 1/1 | Batch 1041/1611 | Loss: 0.106610
+Epoch 1/1 | Batch 1051/1611 | Loss: 0.061114
+Epoch 1/1 | Batch 1061/1611 | Loss: 0.129003
+Epoch 1/1 | Batch 1071/1611 | Loss: 0.216832
+Epoch 1/1 | Batch 1081/1611 | Loss: 0.150046
+Epoch 1/1 | Batch 1091/1611 | Loss: 0.201800
+Epoch 1/1 | Batch 1101/1611 | Loss: 0.185145
+Epoch 1/1 | Batch 1111/1611 | Loss: 0.073802
+Epoch 1/1 | Batch 1121/1611 | Loss: 0.235282
+Epoch 1/1 | Batch 1131/1611 | Loss: 0.255540
+Epoch 1/1 | Batch 1141/1611 | Loss: 0.051443
+Epoch 1/1 | Batch 1151/1611 | Loss: 0.058361
+Epoch 1/1 | Batch 1161/1611 | Loss: 0.098681
+Epoch 1/1 | Batch 1171/1611 | Loss: 0.124147
+Epoch 1/1 | Batch 1181/1611 | Loss: 0.111949
+Epoch 1/1 | Batch 1191/1611 | Loss: 0.234209
+Epoch 1/1 | Batch 1201/1611 | Loss: 0.067590
+Epoch 1/1 | Batch 1211/1611 | Loss: 0.042461
+Epoch 1/1 | Batch 1221/1611 | Loss: 0.106123
+Epoch 1/1 | Batch 1231/1611 | Loss: 0.060472
+Epoch 1/1 | Batch 1241/1611 | Loss: 0.108757
+Epoch 1/1 | Batch 1251/1611 | Loss: 0.132886
+Epoch 1/1 | Batch 1261/1611 | Loss: 0.196749
+Epoch 1/1 | Batch 1271/1611 | Loss: 0.320924
+Epoch 1/1 | Batch 1281/1611 | Loss: 0.097777
+Epoch 1/1 | Batch 1291/1611 | Loss: 0.196019
+Epoch 1/1 | Batch 1301/1611 | Loss: 0.271726
+Epoch 1/1 | Batch 1311/1611 | Loss: 0.066968
+Epoch 1/1 | Batch 1321/1611 | Loss: 0.121498
+Epoch 1/1 | Batch 1331/1611 | Loss: 0.222671
+Epoch 1/1 | Batch 1341/1611 | Loss: 0.211477
+Epoch 1/1 | Batch 1351/1611 | Loss: 0.111725
+Epoch 1/1 | Batch 1361/1611 | Loss: 0.104055
+Epoch 1/1 | Batch 1371/1611 | Loss: 0.092614
+Epoch 1/1 | Batch 1381/1611 | Loss: 0.058334
+Epoch 1/1 | Batch 1391/1611 | Loss: 0.222602
+Epoch 1/1 | Batch 1401/1611 | Loss: 0.369472
+Epoch 1/1 | Batch 1411/1611 | Loss: 0.174350
+Epoch 1/1 | Batch 1421/1611 | Loss: 0.115228
+Epoch 1/1 | Batch 1431/1611 | Loss: 0.102376
+Epoch 1/1 | Batch 1441/1611 | Loss: 0.205363
+Epoch 1/1 | Batch 1451/1611 | Loss: 0.065813
+Epoch 1/1 | Batch 1461/1611 | Loss: 0.233380
+Epoch 1/1 | Batch 1471/1611 | Loss: 0.091533
+Epoch 1/1 | Batch 1481/1611 | Loss: 0.097814
+Epoch 1/1 | Batch 1491/1611 | Loss: 0.089821
+Epoch 1/1 | Batch 1501/1611 | Loss: 0.149017
+Epoch 1/1 | Batch 1511/1611 | Loss: 0.032189
+Epoch 1/1 | Batch 1521/1611 | Loss: 0.315120
+Epoch 1/1 | Batch 1531/1611 | Loss: 0.086779
+Epoch 1/1 | Batch 1541/1611 | Loss: 0.040618
+Epoch 1/1 | Batch 1551/1611 | Loss: 0.072917
+Epoch 1/1 | Batch 1561/1611 | Loss: 0.014762
+Epoch 1/1 | Batch 1571/1611 | Loss: 0.220530
+Epoch 1/1 | Batch 1581/1611 | Loss: 0.090941
+Epoch 1/1 | Batch 1591/1611 | Loss: 0.072595
+Epoch 1/1 | Batch 1601/1611 | Loss: 0.062191
+Epoch 1/1 | Batch 1611/1611 | Loss: 0.022770
+Training for task 1 has started.
+[SPACE] refreshed prototypes: active_seen=200/200
+Epoch 1/1 | Batch 1/1602 | Loss_cls: 0.107923 | Loss_SAG: 0.000000 | Loss: 0.107923
+Epoch 1/1 | Batch 11/1602 | Loss_cls: 0.281279 | Loss_SAG: 0.006287 | Loss: 0.284422
+Epoch 1/1 | Batch 21/1602 | Loss_cls: 0.291843 | Loss_SAG: 0.012198 | Loss: 0.297942
+Epoch 1/1 | Batch 31/1602 | Loss_cls: 0.278017 | Loss_SAG: 0.011117 | Loss: 0.283576
+Epoch 1/1 | Batch 41/1602 | Loss_cls: 0.285686 | Loss_SAG: 0.010268 | Loss: 0.290820
+Epoch 1/1 | Batch 51/1602 | Loss_cls: 0.245013 | Loss_SAG: 0.009793 | Loss: 0.249910
+Epoch 1/1 | Batch 61/1602 | Loss_cls: 0.173339 | Loss_SAG: 0.011712 | Loss: 0.179195
+Epoch 1/1 | Batch 71/1602 | Loss_cls: 0.054813 | Loss_SAG: 0.016095 | Loss: 0.062860
+Epoch 1/1 | Batch 81/1602 | Loss_cls: 0.350513 | Loss_SAG: 0.014039 | Loss: 0.357532
+Epoch 1/1 | Batch 91/1602 | Loss_cls: 0.185574 | Loss_SAG: 0.014461 | Loss: 0.192805
+Epoch 1/1 | Batch 101/1602 | Loss_cls: 0.102088 | Loss_SAG: 0.016557 | Loss: 0.110366
+Epoch 1/1 | Batch 111/1602 | Loss_cls: 0.145728 | Loss_SAG: 0.014717 | Loss: 0.153086
+Epoch 1/1 | Batch 121/1602 | Loss_cls: 0.092672 | Loss_SAG: 0.016028 | Loss: 0.100686
+Epoch 1/1 | Batch 131/1602 | Loss_cls: 0.220282 | Loss_SAG: 0.014682 | Loss: 0.227623
+Epoch 1/1 | Batch 141/1602 | Loss_cls: 0.426701 | Loss_SAG: 0.018632 | Loss: 0.436017
+Epoch 1/1 | Batch 151/1602 | Loss_cls: 0.197762 | Loss_SAG: 0.017719 | Loss: 0.206621
+Epoch 1/1 | Batch 161/1602 | Loss_cls: 0.263450 | Loss_SAG: 0.016563 | Loss: 0.271731
+Epoch 1/1 | Batch 171/1602 | Loss_cls: 0.183392 | Loss_SAG: 0.015140 | Loss: 0.190962
+Epoch 1/1 | Batch 181/1602 | Loss_cls: 0.078058 | Loss_SAG: 0.014791 | Loss: 0.085454
+Epoch 1/1 | Batch 191/1602 | Loss_cls: 0.208544 | Loss_SAG: 0.015358 | Loss: 0.216222
+Epoch 1/1 | Batch 201/1602 | Loss_cls: 0.051269 | Loss_SAG: 0.019655 | Loss: 0.061097
+Epoch 1/1 | Batch 211/1602 | Loss_cls: 0.307146 | Loss_SAG: 0.018637 | Loss: 0.316465
+Epoch 1/1 | Batch 221/1602 | Loss_cls: 0.335204 | Loss_SAG: 0.017693 | Loss: 0.344050
+Epoch 1/1 | Batch 231/1602 | Loss_cls: 0.308745 | Loss_SAG: 0.017747 | Loss: 0.317618
+Epoch 1/1 | Batch 241/1602 | Loss_cls: 0.235237 | Loss_SAG: 0.020854 | Loss: 0.245664
+Epoch 1/1 | Batch 251/1602 | Loss_cls: 0.109302 | Loss_SAG: 0.022684 | Loss: 0.120644
+Epoch 1/1 | Batch 261/1602 | Loss_cls: 0.156215 | Loss_SAG: 0.020588 | Loss: 0.166509
+Epoch 1/1 | Batch 271/1602 | Loss_cls: 0.253393 | Loss_SAG: 0.020523 | Loss: 0.263654
+Epoch 1/1 | Batch 281/1602 | Loss_cls: 0.141585 | Loss_SAG: 0.019403 | Loss: 0.151287
+Epoch 1/1 | Batch 291/1602 | Loss_cls: 0.168771 | Loss_SAG: 0.019583 | Loss: 0.178562
+Epoch 1/1 | Batch 301/1602 | Loss_cls: 0.129055 | Loss_SAG: 0.017580 | Loss: 0.137845
+Epoch 1/1 | Batch 311/1602 | Loss_cls: 0.074193 | Loss_SAG: 0.017192 | Loss: 0.082789
+Epoch 1/1 | Batch 321/1602 | Loss_cls: 0.189743 | Loss_SAG: 0.018634 | Loss: 0.199060
+Epoch 1/1 | Batch 331/1602 | Loss_cls: 0.126601 | Loss_SAG: 0.019034 | Loss: 0.136118
+Epoch 1/1 | Batch 341/1602 | Loss_cls: 0.057083 | Loss_SAG: 0.017586 | Loss: 0.065876
+Epoch 1/1 | Batch 351/1602 | Loss_cls: 0.113932 | Loss_SAG: 0.019860 | Loss: 0.123862
+Epoch 1/1 | Batch 361/1602 | Loss_cls: 0.101075 | Loss_SAG: 0.017953 | Loss: 0.110051
+Epoch 1/1 | Batch 371/1602 | Loss_cls: 0.271051 | Loss_SAG: 0.014916 | Loss: 0.278509
+Epoch 1/1 | Batch 381/1602 | Loss_cls: 0.092860 | Loss_SAG: 0.022807 | Loss: 0.104263
+Epoch 1/1 | Batch 391/1602 | Loss_cls: 0.032581 | Loss_SAG: 0.023038 | Loss: 0.044100
+Epoch 1/1 | Batch 401/1602 | Loss_cls: 0.348497 | Loss_SAG: 0.022580 | Loss: 0.359788
+Epoch 1/1 | Batch 411/1602 | Loss_cls: 0.250035 | Loss_SAG: 0.021433 | Loss: 0.260751
+Epoch 1/1 | Batch 421/1602 | Loss_cls: 0.117305 | Loss_SAG: 0.020430 | Loss: 0.127520
+Epoch 1/1 | Batch 431/1602 | Loss_cls: 0.050559 | Loss_SAG: 0.022927 | Loss: 0.062023
+Epoch 1/1 | Batch 441/1602 | Loss_cls: 0.242968 | Loss_SAG: 0.022275 | Loss: 0.254105
+Epoch 1/1 | Batch 451/1602 | Loss_cls: 0.371401 | Loss_SAG: 0.020744 | Loss: 0.381773
+Epoch 1/1 | Batch 461/1602 | Loss_cls: 0.126919 | Loss_SAG: 0.018547 | Loss: 0.136193
+Epoch 1/1 | Batch 471/1602 | Loss_cls: 0.128400 | Loss_SAG: 0.020943 | Loss: 0.138871
+Epoch 1/1 | Batch 481/1602 | Loss_cls: 0.017633 | Loss_SAG: 0.021302 | Loss: 0.028285
+Epoch 1/1 | Batch 491/1602 | Loss_cls: 0.040474 | Loss_SAG: 0.020546 | Loss: 0.050747
+Epoch 1/1 | Batch 501/1602 | Loss_cls: 0.102979 | Loss_SAG: 0.020946 | Loss: 0.113452
+Epoch 1/1 | Batch 511/1602 | Loss_cls: 0.167060 | Loss_SAG: 0.020402 | Loss: 0.177261
+Epoch 1/1 | Batch 521/1602 | Loss_cls: 0.076644 | Loss_SAG: 0.018775 | Loss: 0.086032
+Epoch 1/1 | Batch 531/1602 | Loss_cls: 0.163835 | Loss_SAG: 0.018792 | Loss: 0.173231
+Epoch 1/1 | Batch 541/1602 | Loss_cls: 0.169395 | Loss_SAG: 0.020453 | Loss: 0.179622
+Epoch 1/1 | Batch 551/1602 | Loss_cls: 0.045792 | Loss_SAG: 0.023071 | Loss: 0.057328
+Epoch 1/1 | Batch 561/1602 | Loss_cls: 0.054229 | Loss_SAG: 0.020815 | Loss: 0.064636
+Epoch 1/1 | Batch 571/1602 | Loss_cls: 0.015319 | Loss_SAG: 0.022754 | Loss: 0.026696
+Epoch 1/1 | Batch 581/1602 | Loss_cls: 0.051563 | Loss_SAG: 0.021007 | Loss: 0.062066
+Epoch 1/1 | Batch 591/1602 | Loss_cls: 0.120296 | Loss_SAG: 0.022181 | Loss: 0.131387
+Epoch 1/1 | Batch 601/1602 | Loss_cls: 0.125607 | Loss_SAG: 0.023230 | Loss: 0.137222
+Epoch 1/1 | Batch 611/1602 | Loss_cls: 0.278407 | Loss_SAG: 0.019802 | Loss: 0.288308
+Epoch 1/1 | Batch 621/1602 | Loss_cls: 0.157910 | Loss_SAG: 0.021385 | Loss: 0.168603
+Epoch 1/1 | Batch 631/1602 | Loss_cls: 0.154703 | Loss_SAG: 0.024280 | Loss: 0.166843
+Epoch 1/1 | Batch 641/1602 | Loss_cls: 0.130915 | Loss_SAG: 0.022638 | Loss: 0.142234
+Epoch 1/1 | Batch 651/1602 | Loss_cls: 0.146711 | Loss_SAG: 0.019783 | Loss: 0.156603
+Epoch 1/1 | Batch 661/1602 | Loss_cls: 0.045116 | Loss_SAG: 0.021174 | Loss: 0.055703
+Epoch 1/1 | Batch 671/1602 | Loss_cls: 0.317089 | Loss_SAG: 0.021978 | Loss: 0.328078
+Epoch 1/1 | Batch 681/1602 | Loss_cls: 0.165397 | Loss_SAG: 0.023906 | Loss: 0.177350
+Epoch 1/1 | Batch 691/1602 | Loss_cls: 0.109865 | Loss_SAG: 0.022176 | Loss: 0.120954
+Epoch 1/1 | Batch 701/1602 | Loss_cls: 0.090129 | Loss_SAG: 0.024187 | Loss: 0.102222
+Epoch 1/1 | Batch 711/1602 | Loss_cls: 0.151652 | Loss_SAG: 0.021607 | Loss: 0.162455
+Epoch 1/1 | Batch 721/1602 | Loss_cls: 0.222275 | Loss_SAG: 0.022361 | Loss: 0.233455
+Epoch 1/1 | Batch 731/1602 | Loss_cls: 0.151414 | Loss_SAG: 0.020852 | Loss: 0.161840
+Epoch 1/1 | Batch 741/1602 | Loss_cls: 0.149359 | Loss_SAG: 0.024162 | Loss: 0.161440
+Epoch 1/1 | Batch 751/1602 | Loss_cls: 0.096727 | Loss_SAG: 0.025717 | Loss: 0.109585
+Epoch 1/1 | Batch 761/1602 | Loss_cls: 0.156693 | Loss_SAG: 0.022123 | Loss: 0.167755
+Epoch 1/1 | Batch 771/1602 | Loss_cls: 0.207822 | Loss_SAG: 0.020893 | Loss: 0.218269
+Epoch 1/1 | Batch 781/1602 | Loss_cls: 0.143046 | Loss_SAG: 0.021053 | Loss: 0.153573
+Epoch 1/1 | Batch 791/1602 | Loss_cls: 0.079035 | Loss_SAG: 0.023490 | Loss: 0.090780
+Epoch 1/1 | Batch 801/1602 | Loss_cls: 0.071776 | Loss_SAG: 0.023309 | Loss: 0.083430
+Epoch 1/1 | Batch 811/1602 | Loss_cls: 0.100836 | Loss_SAG: 0.022080 | Loss: 0.111876
+Epoch 1/1 | Batch 821/1602 | Loss_cls: 0.066884 | Loss_SAG: 0.022859 | Loss: 0.078314
+Epoch 1/1 | Batch 831/1602 | Loss_cls: 0.163542 | Loss_SAG: 0.021562 | Loss: 0.174323
+Epoch 1/1 | Batch 841/1602 | Loss_cls: 0.069663 | Loss_SAG: 0.021614 | Loss: 0.080469
+Epoch 1/1 | Batch 851/1602 | Loss_cls: 0.075300 | Loss_SAG: 0.021875 | Loss: 0.086238
+Epoch 1/1 | Batch 861/1602 | Loss_cls: 0.109965 | Loss_SAG: 0.022560 | Loss: 0.121245
+Epoch 1/1 | Batch 871/1602 | Loss_cls: 0.192632 | Loss_SAG: 0.022889 | Loss: 0.204077
+Epoch 1/1 | Batch 881/1602 | Loss_cls: 0.015484 | Loss_SAG: 0.019373 | Loss: 0.025171
+Epoch 1/1 | Batch 891/1602 | Loss_cls: 0.050116 | Loss_SAG: 0.022841 | Loss: 0.061537
+Epoch 1/1 | Batch 901/1602 | Loss_cls: 0.010871 | Loss_SAG: 0.021274 | Loss: 0.021508
+Epoch 1/1 | Batch 911/1602 | Loss_cls: 0.133253 | Loss_SAG: 0.022875 | Loss: 0.144690
+Epoch 1/1 | Batch 921/1602 | Loss_cls: 0.163807 | Loss_SAG: 0.020202 | Loss: 0.173908
+Epoch 1/1 | Batch 931/1602 | Loss_cls: 0.122272 | Loss_SAG: 0.020013 | Loss: 0.132278
+Epoch 1/1 | Batch 941/1602 | Loss_cls: 0.141321 | Loss_SAG: 0.018975 | Loss: 0.150808
+Epoch 1/1 | Batch 951/1602 | Loss_cls: 0.117441 | Loss_SAG: 0.023369 | Loss: 0.129125
+Epoch 1/1 | Batch 961/1602 | Loss_cls: 0.044830 | Loss_SAG: 0.022149 | Loss: 0.055904
+Epoch 1/1 | Batch 971/1602 | Loss_cls: 0.089833 | Loss_SAG: 0.018118 | Loss: 0.098892
+Epoch 1/1 | Batch 981/1602 | Loss_cls: 0.087268 | Loss_SAG: 0.025089 | Loss: 0.099812
+Epoch 1/1 | Batch 991/1602 | Loss_cls: 0.080345 | Loss_SAG: 0.025247 | Loss: 0.092969
+Epoch 1/1 | Batch 1001/1602 | Loss_cls: 0.377318 | Loss_SAG: 0.024344 | Loss: 0.389490
+Epoch 1/1 | Batch 1011/1602 | Loss_cls: 0.150497 | Loss_SAG: 0.024734 | Loss: 0.162864
+Epoch 1/1 | Batch 1021/1602 | Loss_cls: 0.311384 | Loss_SAG: 0.021545 | Loss: 0.322156
+Epoch 1/1 | Batch 1031/1602 | Loss_cls: 0.252184 | Loss_SAG: 0.019434 | Loss: 0.261901
+Epoch 1/1 | Batch 1041/1602 | Loss_cls: 0.401653 | Loss_SAG: 0.018355 | Loss: 0.410831
+Epoch 1/1 | Batch 1051/1602 | Loss_cls: 0.283253 | Loss_SAG: 0.020713 | Loss: 0.293610
+Epoch 1/1 | Batch 1061/1602 | Loss_cls: 0.223083 | Loss_SAG: 0.020260 | Loss: 0.233212
+Epoch 1/1 | Batch 1071/1602 | Loss_cls: 0.078119 | Loss_SAG: 0.022897 | Loss: 0.089567
+Epoch 1/1 | Batch 1081/1602 | Loss_cls: 0.108561 | Loss_SAG: 0.020121 | Loss: 0.118622
+Epoch 1/1 | Batch 1091/1602 | Loss_cls: 0.220083 | Loss_SAG: 0.021198 | Loss: 0.230682
+Epoch 1/1 | Batch 1101/1602 | Loss_cls: 0.089663 | Loss_SAG: 0.024020 | Loss: 0.101673
+Epoch 1/1 | Batch 1111/1602 | Loss_cls: 0.090071 | Loss_SAG: 0.022352 | Loss: 0.101247
+Epoch 1/1 | Batch 1121/1602 | Loss_cls: 0.069028 | Loss_SAG: 0.021473 | Loss: 0.079764
+Epoch 1/1 | Batch 1131/1602 | Loss_cls: 0.162212 | Loss_SAG: 0.024119 | Loss: 0.174271
+Epoch 1/1 | Batch 1141/1602 | Loss_cls: 0.092671 | Loss_SAG: 0.023916 | Loss: 0.104629
+Epoch 1/1 | Batch 1151/1602 | Loss_cls: 0.087277 | Loss_SAG: 0.023158 | Loss: 0.098856
+Epoch 1/1 | Batch 1161/1602 | Loss_cls: 0.016353 | Loss_SAG: 0.022959 | Loss: 0.027832
+Epoch 1/1 | Batch 1171/1602 | Loss_cls: 0.091631 | Loss_SAG: 0.022793 | Loss: 0.103028
+Epoch 1/1 | Batch 1181/1602 | Loss_cls: 0.076458 | Loss_SAG: 0.023579 | Loss: 0.088247
+Epoch 1/1 | Batch 1191/1602 | Loss_cls: 0.076202 | Loss_SAG: 0.022729 | Loss: 0.087566
+Epoch 1/1 | Batch 1201/1602 | Loss_cls: 0.195957 | Loss_SAG: 0.021199 | Loss: 0.206556
+Epoch 1/1 | Batch 1211/1602 | Loss_cls: 0.154225 | Loss_SAG: 0.022537 | Loss: 0.165494
+Epoch 1/1 | Batch 1221/1602 | Loss_cls: 0.153902 | Loss_SAG: 0.020712 | Loss: 0.164258
+Epoch 1/1 | Batch 1231/1602 | Loss_cls: 0.050037 | Loss_SAG: 0.024943 | Loss: 0.062508
+Epoch 1/1 | Batch 1241/1602 | Loss_cls: 0.116138 | Loss_SAG: 0.024130 | Loss: 0.128203
+Epoch 1/1 | Batch 1251/1602 | Loss_cls: 0.206963 | Loss_SAG: 0.022231 | Loss: 0.218079
+Epoch 1/1 | Batch 1261/1602 | Loss_cls: 0.114990 | Loss_SAG: 0.024358 | Loss: 0.127168
+Epoch 1/1 | Batch 1271/1602 | Loss_cls: 0.126930 | Loss_SAG: 0.024107 | Loss: 0.138984
+Epoch 1/1 | Batch 1281/1602 | Loss_cls: 0.057512 | Loss_SAG: 0.025125 | Loss: 0.070074
+Epoch 1/1 | Batch 1291/1602 | Loss_cls: 0.045382 | Loss_SAG: 0.024215 | Loss: 0.057490
+Epoch 1/1 | Batch 1301/1602 | Loss_cls: 0.174676 | Loss_SAG: 0.019471 | Loss: 0.184411
+Epoch 1/1 | Batch 1311/1602 | Loss_cls: 0.155416 | Loss_SAG: 0.018958 | Loss: 0.164895
+Epoch 1/1 | Batch 1321/1602 | Loss_cls: 0.063656 | Loss_SAG: 0.022645 | Loss: 0.074979
+Epoch 1/1 | Batch 1331/1602 | Loss_cls: 0.042695 | Loss_SAG: 0.019699 | Loss: 0.052544
+Epoch 1/1 | Batch 1341/1602 | Loss_cls: 0.077072 | Loss_SAG: 0.017953 | Loss: 0.086049
+Epoch 1/1 | Batch 1351/1602 | Loss_cls: 0.124370 | Loss_SAG: 0.020416 | Loss: 0.134578
+Epoch 1/1 | Batch 1361/1602 | Loss_cls: 0.057979 | Loss_SAG: 0.020471 | Loss: 0.068215
+Epoch 1/1 | Batch 1371/1602 | Loss_cls: 0.045223 | Loss_SAG: 0.020593 | Loss: 0.055519
+Epoch 1/1 | Batch 1381/1602 | Loss_cls: 0.123263 | Loss_SAG: 0.021566 | Loss: 0.134046
+Epoch 1/1 | Batch 1391/1602 | Loss_cls: 0.023825 | Loss_SAG: 0.021566 | Loss: 0.034608
+Epoch 1/1 | Batch 1401/1602 | Loss_cls: 0.194670 | Loss_SAG: 0.023215 | Loss: 0.206278
+Epoch 1/1 | Batch 1411/1602 | Loss_cls: 0.133184 | Loss_SAG: 0.022040 | Loss: 0.144204
+Epoch 1/1 | Batch 1421/1602 | Loss_cls: 0.039620 | Loss_SAG: 0.020928 | Loss: 0.050084
+Epoch 1/1 | Batch 1431/1602 | Loss_cls: 0.154556 | Loss_SAG: 0.020191 | Loss: 0.164651
+Epoch 1/1 | Batch 1441/1602 | Loss_cls: 0.115312 | Loss_SAG: 0.023437 | Loss: 0.127031
+Epoch 1/1 | Batch 1451/1602 | Loss_cls: 0.210151 | Loss_SAG: 0.022649 | Loss: 0.221476
+Epoch 1/1 | Batch 1461/1602 | Loss_cls: 0.177552 | Loss_SAG: 0.020759 | Loss: 0.187931
+Epoch 1/1 | Batch 1471/1602 | Loss_cls: 0.309835 | Loss_SAG: 0.023744 | Loss: 0.321708
+Epoch 1/1 | Batch 1481/1602 | Loss_cls: 0.056326 | Loss_SAG: 0.024064 | Loss: 0.068358
+Epoch 1/1 | Batch 1491/1602 | Loss_cls: 0.286776 | Loss_SAG: 0.023350 | Loss: 0.298451
+Epoch 1/1 | Batch 1501/1602 | Loss_cls: 0.163448 | Loss_SAG: 0.021914 | Loss: 0.174405
+Epoch 1/1 | Batch 1511/1602 | Loss_cls: 0.089300 | Loss_SAG: 0.023583 | Loss: 0.101092
+Epoch 1/1 | Batch 1521/1602 | Loss_cls: 0.131687 | Loss_SAG: 0.024804 | Loss: 0.144089
+Epoch 1/1 | Batch 1531/1602 | Loss_cls: 0.232652 | Loss_SAG: 0.023496 | Loss: 0.244400
+Epoch 1/1 | Batch 1541/1602 | Loss_cls: 0.311734 | Loss_SAG: 0.022882 | Loss: 0.323175
+Epoch 1/1 | Batch 1551/1602 | Loss_cls: 0.023640 | Loss_SAG: 0.023455 | Loss: 0.035368
+Epoch 1/1 | Batch 1561/1602 | Loss_cls: 0.275335 | Loss_SAG: 0.024080 | Loss: 0.287375
+Epoch 1/1 | Batch 1571/1602 | Loss_cls: 0.106311 | Loss_SAG: 0.024799 | Loss: 0.118710
+Epoch 1/1 | Batch 1581/1602 | Loss_cls: 0.035225 | Loss_SAG: 0.020277 | Loss: 0.045363
+Epoch 1/1 | Batch 1591/1602 | Loss_cls: 0.098884 | Loss_SAG: 0.020669 | Loss: 0.109219
+Epoch 1/1 | Batch 1601/1602 | Loss_cls: 0.098818 | Loss_SAG: 0.019400 | Loss: 0.108518
+Training for task 2 has started.
+[SPACE] refreshed prototypes: active_seen=300/300
+Epoch 1/1 | Batch 1/1607 | Loss_cls: 0.053250 | Loss_SAG: 0.000000 | Loss: 0.053250
+Epoch 1/1 | Batch 11/1607 | Loss_cls: 0.446816 | Loss_SAG: 0.004701 | Loss: 0.449167
+Epoch 1/1 | Batch 21/1607 | Loss_cls: 0.038499 | Loss_SAG: 0.006134 | Loss: 0.041566
+Epoch 1/1 | Batch 31/1607 | Loss_cls: 0.125237 | Loss_SAG: 0.007742 | Loss: 0.129108
+Epoch 1/1 | Batch 41/1607 | Loss_cls: 0.232905 | Loss_SAG: 0.008107 | Loss: 0.236959
+Epoch 1/1 | Batch 51/1607 | Loss_cls: 0.258137 | Loss_SAG: 0.010879 | Loss: 0.263576
+Epoch 1/1 | Batch 61/1607 | Loss_cls: 0.224085 | Loss_SAG: 0.012450 | Loss: 0.230310
+Epoch 1/1 | Batch 71/1607 | Loss_cls: 0.052107 | Loss_SAG: 0.013312 | Loss: 0.058763
+Epoch 1/1 | Batch 81/1607 | Loss_cls: 0.292204 | Loss_SAG: 0.012217 | Loss: 0.298313
+Epoch 1/1 | Batch 91/1607 | Loss_cls: 0.094849 | Loss_SAG: 0.011815 | Loss: 0.100757
+Epoch 1/1 | Batch 101/1607 | Loss_cls: 0.108624 | Loss_SAG: 0.011225 | Loss: 0.114237
+Epoch 1/1 | Batch 111/1607 | Loss_cls: 0.113522 | Loss_SAG: 0.013575 | Loss: 0.120310
+Epoch 1/1 | Batch 121/1607 | Loss_cls: 0.137070 | Loss_SAG: 0.018130 | Loss: 0.146135
+Epoch 1/1 | Batch 131/1607 | Loss_cls: 0.079306 | Loss_SAG: 0.012733 | Loss: 0.085673
+Epoch 1/1 | Batch 141/1607 | Loss_cls: 0.084503 | Loss_SAG: 0.012369 | Loss: 0.090688
+Epoch 1/1 | Batch 151/1607 | Loss_cls: 0.077677 | Loss_SAG: 0.014624 | Loss: 0.084989
+Epoch 1/1 | Batch 161/1607 | Loss_cls: 0.165954 | Loss_SAG: 0.015323 | Loss: 0.173616
+Epoch 1/1 | Batch 171/1607 | Loss_cls: 0.098635 | Loss_SAG: 0.013739 | Loss: 0.105504
+Epoch 1/1 | Batch 181/1607 | Loss_cls: 0.149684 | Loss_SAG: 0.013122 | Loss: 0.156245
+Epoch 1/1 | Batch 191/1607 | Loss_cls: 0.095335 | Loss_SAG: 0.012721 | Loss: 0.101696
+Epoch 1/1 | Batch 201/1607 | Loss_cls: 0.211242 | Loss_SAG: 0.015687 | Loss: 0.219086
+Epoch 1/1 | Batch 211/1607 | Loss_cls: 0.170597 | Loss_SAG: 0.018518 | Loss: 0.179856
+Epoch 1/1 | Batch 221/1607 | Loss_cls: 0.261506 | Loss_SAG: 0.015897 | Loss: 0.269455
+Epoch 1/1 | Batch 231/1607 | Loss_cls: 0.059295 | Loss_SAG: 0.013249 | Loss: 0.065919
+Epoch 1/1 | Batch 241/1607 | Loss_cls: 0.118002 | Loss_SAG: 0.013909 | Loss: 0.124957
+Epoch 1/1 | Batch 251/1607 | Loss_cls: 0.035993 | Loss_SAG: 0.015731 | Loss: 0.043858
+Epoch 1/1 | Batch 261/1607 | Loss_cls: 0.033598 | Loss_SAG: 0.014879 | Loss: 0.041038
+Epoch 1/1 | Batch 271/1607 | Loss_cls: 0.198608 | Loss_SAG: 0.017369 | Loss: 0.207293
+Epoch 1/1 | Batch 281/1607 | Loss_cls: 0.210923 | Loss_SAG: 0.018823 | Loss: 0.220334
+Epoch 1/1 | Batch 291/1607 | Loss_cls: 0.031725 | Loss_SAG: 0.015931 | Loss: 0.039690
+Epoch 1/1 | Batch 301/1607 | Loss_cls: 0.193024 | Loss_SAG: 0.014977 | Loss: 0.200513
+Epoch 1/1 | Batch 311/1607 | Loss_cls: 0.070646 | Loss_SAG: 0.014949 | Loss: 0.078121
+Epoch 1/1 | Batch 321/1607 | Loss_cls: 0.175502 | Loss_SAG: 0.016480 | Loss: 0.183742
+Epoch 1/1 | Batch 331/1607 | Loss_cls: 0.420867 | Loss_SAG: 0.017675 | Loss: 0.429704
+Epoch 1/1 | Batch 341/1607 | Loss_cls: 0.117526 | Loss_SAG: 0.018857 | Loss: 0.126954
+Epoch 1/1 | Batch 351/1607 | Loss_cls: 0.102055 | Loss_SAG: 0.019269 | Loss: 0.111690
+Epoch 1/1 | Batch 361/1607 | Loss_cls: 0.081516 | Loss_SAG: 0.017646 | Loss: 0.090338
+Epoch 1/1 | Batch 371/1607 | Loss_cls: 0.080230 | Loss_SAG: 0.016970 | Loss: 0.088715
+Epoch 1/1 | Batch 381/1607 | Loss_cls: 0.079168 | Loss_SAG: 0.016956 | Loss: 0.087646
+Epoch 1/1 | Batch 391/1607 | Loss_cls: 0.143939 | Loss_SAG: 0.017762 | Loss: 0.152820
+Epoch 1/1 | Batch 401/1607 | Loss_cls: 0.176021 | Loss_SAG: 0.015640 | Loss: 0.183841
+Epoch 1/1 | Batch 411/1607 | Loss_cls: 0.142987 | Loss_SAG: 0.018361 | Loss: 0.152168
+Epoch 1/1 | Batch 421/1607 | Loss_cls: 0.204547 | Loss_SAG: 0.016295 | Loss: 0.212695
+Epoch 1/1 | Batch 431/1607 | Loss_cls: 0.255115 | Loss_SAG: 0.017454 | Loss: 0.263842
+Epoch 1/1 | Batch 441/1607 | Loss_cls: 0.089178 | Loss_SAG: 0.020572 | Loss: 0.099464
+Epoch 1/1 | Batch 451/1607 | Loss_cls: 0.122999 | Loss_SAG: 0.018586 | Loss: 0.132292
+Epoch 1/1 | Batch 461/1607 | Loss_cls: 0.110682 | Loss_SAG: 0.016087 | Loss: 0.118726
+Epoch 1/1 | Batch 471/1607 | Loss_cls: 0.247160 | Loss_SAG: 0.016383 | Loss: 0.255352
+Epoch 1/1 | Batch 481/1607 | Loss_cls: 0.233134 | Loss_SAG: 0.015978 | Loss: 0.241123
+Epoch 1/1 | Batch 491/1607 | Loss_cls: 0.069921 | Loss_SAG: 0.016180 | Loss: 0.078011
+Epoch 1/1 | Batch 501/1607 | Loss_cls: 0.066392 | Loss_SAG: 0.015476 | Loss: 0.074130
+Epoch 1/1 | Batch 511/1607 | Loss_cls: 0.193026 | Loss_SAG: 0.016765 | Loss: 0.201409
+Epoch 1/1 | Batch 521/1607 | Loss_cls: 0.213538 | Loss_SAG: 0.017720 | Loss: 0.222398
+Epoch 1/1 | Batch 531/1607 | Loss_cls: 0.188516 | Loss_SAG: 0.016088 | Loss: 0.196560
+Epoch 1/1 | Batch 541/1607 | Loss_cls: 0.096542 | Loss_SAG: 0.018157 | Loss: 0.105621
+Epoch 1/1 | Batch 551/1607 | Loss_cls: 0.148707 | Loss_SAG: 0.020231 | Loss: 0.158822
+Epoch 1/1 | Batch 561/1607 | Loss_cls: 0.140307 | Loss_SAG: 0.017159 | Loss: 0.148886
+Epoch 1/1 | Batch 571/1607 | Loss_cls: 0.051806 | Loss_SAG: 0.015280 | Loss: 0.059446
+Epoch 1/1 | Batch 581/1607 | Loss_cls: 0.202803 | Loss_SAG: 0.022310 | Loss: 0.213958
+Epoch 1/1 | Batch 591/1607 | Loss_cls: 0.160889 | Loss_SAG: 0.019281 | Loss: 0.170530
+Epoch 1/1 | Batch 601/1607 | Loss_cls: 0.146628 | Loss_SAG: 0.020796 | Loss: 0.157025
+Epoch 1/1 | Batch 611/1607 | Loss_cls: 0.078278 | Loss_SAG: 0.018348 | Loss: 0.087451
+Epoch 1/1 | Batch 621/1607 | Loss_cls: 0.135885 | Loss_SAG: 0.019591 | Loss: 0.145681
+Epoch 1/1 | Batch 631/1607 | Loss_cls: 0.228843 | Loss_SAG: 0.018730 | Loss: 0.238208
+Epoch 1/1 | Batch 641/1607 | Loss_cls: 0.069017 | Loss_SAG: 0.019032 | Loss: 0.078533
+Epoch 1/1 | Batch 651/1607 | Loss_cls: 0.108533 | Loss_SAG: 0.020424 | Loss: 0.118745
+Epoch 1/1 | Batch 661/1607 | Loss_cls: 0.300454 | Loss_SAG: 0.021364 | Loss: 0.311136
+Epoch 1/1 | Batch 671/1607 | Loss_cls: 0.087024 | Loss_SAG: 0.017855 | Loss: 0.095952
+Epoch 1/1 | Batch 681/1607 | Loss_cls: 0.085356 | Loss_SAG: 0.016667 | Loss: 0.093689
+Epoch 1/1 | Batch 691/1607 | Loss_cls: 0.170293 | Loss_SAG: 0.017738 | Loss: 0.179162
+Epoch 1/1 | Batch 701/1607 | Loss_cls: 0.060480 | Loss_SAG: 0.017321 | Loss: 0.069141
+Epoch 1/1 | Batch 711/1607 | Loss_cls: 0.048015 | Loss_SAG: 0.016250 | Loss: 0.056140
+Epoch 1/1 | Batch 721/1607 | Loss_cls: 0.177381 | Loss_SAG: 0.018174 | Loss: 0.186468
+Epoch 1/1 | Batch 731/1607 | Loss_cls: 0.090815 | Loss_SAG: 0.017415 | Loss: 0.099523
+Epoch 1/1 | Batch 741/1607 | Loss_cls: 0.117403 | Loss_SAG: 0.020947 | Loss: 0.127876
+Epoch 1/1 | Batch 751/1607 | Loss_cls: 0.067026 | Loss_SAG: 0.020899 | Loss: 0.077475
+Epoch 1/1 | Batch 761/1607 | Loss_cls: 0.110752 | Loss_SAG: 0.020206 | Loss: 0.120855
+Epoch 1/1 | Batch 771/1607 | Loss_cls: 0.222549 | Loss_SAG: 0.019289 | Loss: 0.232194
+Epoch 1/1 | Batch 781/1607 | Loss_cls: 0.037154 | Loss_SAG: 0.019867 | Loss: 0.047088
+Epoch 1/1 | Batch 791/1607 | Loss_cls: 0.080183 | Loss_SAG: 0.024430 | Loss: 0.092399
+Epoch 1/1 | Batch 801/1607 | Loss_cls: 0.306333 | Loss_SAG: 0.021087 | Loss: 0.316877
+Epoch 1/1 | Batch 811/1607 | Loss_cls: 0.260100 | Loss_SAG: 0.024098 | Loss: 0.272149
+Epoch 1/1 | Batch 821/1607 | Loss_cls: 0.123476 | Loss_SAG: 0.023322 | Loss: 0.135137
+Epoch 1/1 | Batch 831/1607 | Loss_cls: 0.087906 | Loss_SAG: 0.021337 | Loss: 0.098575
+Epoch 1/1 | Batch 841/1607 | Loss_cls: 0.068021 | Loss_SAG: 0.021504 | Loss: 0.078773
+Epoch 1/1 | Batch 851/1607 | Loss_cls: 0.075247 | Loss_SAG: 0.019704 | Loss: 0.085099
+Epoch 1/1 | Batch 861/1607 | Loss_cls: 0.397624 | Loss_SAG: 0.022686 | Loss: 0.408967
+Epoch 1/1 | Batch 871/1607 | Loss_cls: 0.077897 | Loss_SAG: 0.020073 | Loss: 0.087934
+Epoch 1/1 | Batch 881/1607 | Loss_cls: 0.061171 | Loss_SAG: 0.019173 | Loss: 0.070757
+Epoch 1/1 | Batch 891/1607 | Loss_cls: 0.044764 | Loss_SAG: 0.020420 | Loss: 0.054974
+Epoch 1/1 | Batch 901/1607 | Loss_cls: 0.239519 | Loss_SAG: 0.020601 | Loss: 0.249819
+Epoch 1/1 | Batch 911/1607 | Loss_cls: 0.077405 | Loss_SAG: 0.023286 | Loss: 0.089048
+Epoch 1/1 | Batch 921/1607 | Loss_cls: 0.110186 | Loss_SAG: 0.021196 | Loss: 0.120783
+Epoch 1/1 | Batch 931/1607 | Loss_cls: 0.135767 | Loss_SAG: 0.019509 | Loss: 0.145522
+Epoch 1/1 | Batch 941/1607 | Loss_cls: 0.189713 | Loss_SAG: 0.020029 | Loss: 0.199728
+Epoch 1/1 | Batch 951/1607 | Loss_cls: 0.127043 | Loss_SAG: 0.020243 | Loss: 0.137164
+Epoch 1/1 | Batch 961/1607 | Loss_cls: 0.103100 | Loss_SAG: 0.021008 | Loss: 0.113604
+Epoch 1/1 | Batch 971/1607 | Loss_cls: 0.269304 | Loss_SAG: 0.021451 | Loss: 0.280029
+Epoch 1/1 | Batch 981/1607 | Loss_cls: 0.144862 | Loss_SAG: 0.020547 | Loss: 0.155136
+Epoch 1/1 | Batch 991/1607 | Loss_cls: 0.095792 | Loss_SAG: 0.020161 | Loss: 0.105872
+Epoch 1/1 | Batch 1001/1607 | Loss_cls: 0.163886 | Loss_SAG: 0.018902 | Loss: 0.173337
+Epoch 1/1 | Batch 1011/1607 | Loss_cls: 0.237434 | Loss_SAG: 0.019748 | Loss: 0.247308
+Epoch 1/1 | Batch 1021/1607 | Loss_cls: 0.174895 | Loss_SAG: 0.018911 | Loss: 0.184351
+Epoch 1/1 | Batch 1031/1607 | Loss_cls: 0.069279 | Loss_SAG: 0.021086 | Loss: 0.079822
+Epoch 1/1 | Batch 1041/1607 | Loss_cls: 0.170562 | Loss_SAG: 0.022911 | Loss: 0.182018
+Epoch 1/1 | Batch 1051/1607 | Loss_cls: 0.176020 | Loss_SAG: 0.021330 | Loss: 0.186685
+Epoch 1/1 | Batch 1061/1607 | Loss_cls: 0.205010 | Loss_SAG: 0.024244 | Loss: 0.217132
+Epoch 1/1 | Batch 1071/1607 | Loss_cls: 0.188158 | Loss_SAG: 0.023766 | Loss: 0.200042
+Epoch 1/1 | Batch 1081/1607 | Loss_cls: 0.076374 | Loss_SAG: 0.020470 | Loss: 0.086609
+Epoch 1/1 | Batch 1091/1607 | Loss_cls: 0.106147 | Loss_SAG: 0.021272 | Loss: 0.116783
+Epoch 1/1 | Batch 1101/1607 | Loss_cls: 0.269797 | Loss_SAG: 0.018340 | Loss: 0.278968
+Epoch 1/1 | Batch 1111/1607 | Loss_cls: 0.096087 | Loss_SAG: 0.020034 | Loss: 0.106104
+Epoch 1/1 | Batch 1121/1607 | Loss_cls: 0.113555 | Loss_SAG: 0.019230 | Loss: 0.123170
+Epoch 1/1 | Batch 1131/1607 | Loss_cls: 0.143774 | Loss_SAG: 0.018960 | Loss: 0.153254
+Epoch 1/1 | Batch 1141/1607 | Loss_cls: 0.073168 | Loss_SAG: 0.018922 | Loss: 0.082629
+Epoch 1/1 | Batch 1151/1607 | Loss_cls: 0.330770 | Loss_SAG: 0.023162 | Loss: 0.342352
+Epoch 1/1 | Batch 1161/1607 | Loss_cls: 0.316264 | Loss_SAG: 0.023583 | Loss: 0.328056
+Epoch 1/1 | Batch 1171/1607 | Loss_cls: 0.072329 | Loss_SAG: 0.022164 | Loss: 0.083410
+Epoch 1/1 | Batch 1181/1607 | Loss_cls: 0.096523 | Loss_SAG: 0.020357 | Loss: 0.106701
+Epoch 1/1 | Batch 1191/1607 | Loss_cls: 0.019722 | Loss_SAG: 0.019106 | Loss: 0.029275
+Epoch 1/1 | Batch 1201/1607 | Loss_cls: 0.163302 | Loss_SAG: 0.020962 | Loss: 0.173783
+Epoch 1/1 | Batch 1211/1607 | Loss_cls: 0.177882 | Loss_SAG: 0.024165 | Loss: 0.189965
+Epoch 1/1 | Batch 1221/1607 | Loss_cls: 0.292678 | Loss_SAG: 0.020264 | Loss: 0.302810
+Epoch 1/1 | Batch 1231/1607 | Loss_cls: 0.118929 | Loss_SAG: 0.019975 | Loss: 0.128917
+Epoch 1/1 | Batch 1241/1607 | Loss_cls: 0.147393 | Loss_SAG: 0.021681 | Loss: 0.158234
+Epoch 1/1 | Batch 1251/1607 | Loss_cls: 0.141334 | Loss_SAG: 0.021931 | Loss: 0.152299
+Epoch 1/1 | Batch 1261/1607 | Loss_cls: 0.269101 | Loss_SAG: 0.018894 | Loss: 0.278548
+Epoch 1/1 | Batch 1271/1607 | Loss_cls: 0.287665 | Loss_SAG: 0.022793 | Loss: 0.299061
+Epoch 1/1 | Batch 1281/1607 | Loss_cls: 0.080808 | Loss_SAG: 0.022863 | Loss: 0.092240
+Epoch 1/1 | Batch 1291/1607 | Loss_cls: 0.039053 | Loss_SAG: 0.018527 | Loss: 0.048316
+Epoch 1/1 | Batch 1301/1607 | Loss_cls: 0.123737 | Loss_SAG: 0.019619 | Loss: 0.133547
+Epoch 1/1 | Batch 1311/1607 | Loss_cls: 0.087765 | Loss_SAG: 0.022386 | Loss: 0.098958
+Epoch 1/1 | Batch 1321/1607 | Loss_cls: 0.040475 | Loss_SAG: 0.024222 | Loss: 0.052586
+Epoch 1/1 | Batch 1331/1607 | Loss_cls: 0.149432 | Loss_SAG: 0.024585 | Loss: 0.161725
+Epoch 1/1 | Batch 1341/1607 | Loss_cls: 0.129401 | Loss_SAG: 0.022057 | Loss: 0.140430
+Epoch 1/1 | Batch 1351/1607 | Loss_cls: 0.145708 | Loss_SAG: 0.019770 | Loss: 0.155593
+Epoch 1/1 | Batch 1361/1607 | Loss_cls: 0.195536 | Loss_SAG: 0.019127 | Loss: 0.205100
+Epoch 1/1 | Batch 1371/1607 | Loss_cls: 0.179435 | Loss_SAG: 0.023092 | Loss: 0.190981
+Epoch 1/1 | Batch 1381/1607 | Loss_cls: 0.146946 | Loss_SAG: 0.022409 | Loss: 0.158151
+Epoch 1/1 | Batch 1391/1607 | Loss_cls: 0.071432 | Loss_SAG: 0.022526 | Loss: 0.082695
+Epoch 1/1 | Batch 1401/1607 | Loss_cls: 0.196661 | Loss_SAG: 0.022412 | Loss: 0.207867
+Epoch 1/1 | Batch 1411/1607 | Loss_cls: 0.121874 | Loss_SAG: 0.019559 | Loss: 0.131653
+Epoch 1/1 | Batch 1421/1607 | Loss_cls: 0.063514 | Loss_SAG: 0.024778 | Loss: 0.075903
+Epoch 1/1 | Batch 1431/1607 | Loss_cls: 0.097664 | Loss_SAG: 0.026117 | Loss: 0.110723
+Epoch 1/1 | Batch 1441/1607 | Loss_cls: 0.076180 | Loss_SAG: 0.021240 | Loss: 0.086800
+Epoch 1/1 | Batch 1451/1607 | Loss_cls: 0.165645 | Loss_SAG: 0.020558 | Loss: 0.175925
+Epoch 1/1 | Batch 1461/1607 | Loss_cls: 0.254951 | Loss_SAG: 0.022425 | Loss: 0.266164
+Epoch 1/1 | Batch 1471/1607 | Loss_cls: 0.078213 | Loss_SAG: 0.020938 | Loss: 0.088682
+Epoch 1/1 | Batch 1481/1607 | Loss_cls: 0.016457 | Loss_SAG: 0.021015 | Loss: 0.026965
+Epoch 1/1 | Batch 1491/1607 | Loss_cls: 0.179856 | Loss_SAG: 0.018629 | Loss: 0.189170
+Epoch 1/1 | Batch 1501/1607 | Loss_cls: 0.045888 | Loss_SAG: 0.024901 | Loss: 0.058338
+Epoch 1/1 | Batch 1511/1607 | Loss_cls: 0.113615 | Loss_SAG: 0.021512 | Loss: 0.124371
+Epoch 1/1 | Batch 1521/1607 | Loss_cls: 0.060232 | Loss_SAG: 0.020303 | Loss: 0.070384
+Epoch 1/1 | Batch 1531/1607 | Loss_cls: 0.106553 | Loss_SAG: 0.021334 | Loss: 0.117220
+Epoch 1/1 | Batch 1541/1607 | Loss_cls: 0.082339 | Loss_SAG: 0.020778 | Loss: 0.092728
+Epoch 1/1 | Batch 1551/1607 | Loss_cls: 0.058728 | Loss_SAG: 0.020107 | Loss: 0.068781
+Epoch 1/1 | Batch 1561/1607 | Loss_cls: 0.192100 | Loss_SAG: 0.019786 | Loss: 0.201993
+Epoch 1/1 | Batch 1571/1607 | Loss_cls: 0.096671 | Loss_SAG: 0.019413 | Loss: 0.106377
+Epoch 1/1 | Batch 1581/1607 | Loss_cls: 0.028990 | Loss_SAG: 0.020446 | Loss: 0.039213
+Epoch 1/1 | Batch 1591/1607 | Loss_cls: 0.092844 | Loss_SAG: 0.021939 | Loss: 0.103814
+Epoch 1/1 | Batch 1601/1607 | Loss_cls: 0.214801 | Loss_SAG: 0.022231 | Loss: 0.225917
+Training for task 3 has started.
+[SPACE] refreshed prototypes: active_seen=400/400
+Epoch 1/1 | Batch 1/1604 | Loss_cls: 0.170756 | Loss_SAG: 0.000000 | Loss: 0.170756
+Epoch 1/1 | Batch 11/1604 | Loss_cls: 0.301262 | Loss_SAG: 0.004226 | Loss: 0.303375
+Epoch 1/1 | Batch 21/1604 | Loss_cls: 0.193302 | Loss_SAG: 0.005660 | Loss: 0.196133
+Epoch 1/1 | Batch 31/1604 | Loss_cls: 0.244276 | Loss_SAG: 0.004729 | Loss: 0.246641
+Epoch 1/1 | Batch 41/1604 | Loss_cls: 0.087734 | Loss_SAG: 0.006944 | Loss: 0.091206
+Epoch 1/1 | Batch 51/1604 | Loss_cls: 0.012506 | Loss_SAG: 0.006485 | Loss: 0.015748
+Epoch 1/1 | Batch 61/1604 | Loss_cls: 0.169481 | Loss_SAG: 0.007855 | Loss: 0.173408
+Epoch 1/1 | Batch 71/1604 | Loss_cls: 0.396363 | Loss_SAG: 0.011398 | Loss: 0.402061
+Epoch 1/1 | Batch 81/1604 | Loss_cls: 0.024062 | Loss_SAG: 0.010124 | Loss: 0.029124
+Epoch 1/1 | Batch 91/1604 | Loss_cls: 0.056658 | Loss_SAG: 0.010316 | Loss: 0.061816
+Epoch 1/1 | Batch 101/1604 | Loss_cls: 0.033959 | Loss_SAG: 0.010743 | Loss: 0.039331
+Epoch 1/1 | Batch 111/1604 | Loss_cls: 0.168593 | Loss_SAG: 0.011660 | Loss: 0.174423
+Epoch 1/1 | Batch 121/1604 | Loss_cls: 0.086632 | Loss_SAG: 0.010103 | Loss: 0.091684
+Epoch 1/1 | Batch 131/1604 | Loss_cls: 0.025835 | Loss_SAG: 0.009705 | Loss: 0.030687
+Epoch 1/1 | Batch 141/1604 | Loss_cls: 0.263335 | Loss_SAG: 0.010262 | Loss: 0.268465
+Epoch 1/1 | Batch 151/1604 | Loss_cls: 0.091330 | Loss_SAG: 0.012316 | Loss: 0.097489
+Epoch 1/1 | Batch 161/1604 | Loss_cls: 0.102486 | Loss_SAG: 0.013342 | Loss: 0.109157
+Epoch 1/1 | Batch 171/1604 | Loss_cls: 0.035052 | Loss_SAG: 0.012329 | Loss: 0.041217
+Epoch 1/1 | Batch 181/1604 | Loss_cls: 0.010935 | Loss_SAG: 0.012012 | Loss: 0.016941
+Epoch 1/1 | Batch 191/1604 | Loss_cls: 0.160655 | Loss_SAG: 0.011497 | Loss: 0.166404
+Epoch 1/1 | Batch 201/1604 | Loss_cls: 0.125210 | Loss_SAG: 0.011689 | Loss: 0.131054
+Epoch 1/1 | Batch 211/1604 | Loss_cls: 0.250508 | Loss_SAG: 0.012216 | Loss: 0.256616
+Epoch 1/1 | Batch 221/1604 | Loss_cls: 0.066189 | Loss_SAG: 0.012374 | Loss: 0.072376
+Epoch 1/1 | Batch 231/1604 | Loss_cls: 0.067435 | Loss_SAG: 0.012486 | Loss: 0.073678
+Epoch 1/1 | Batch 241/1604 | Loss_cls: 0.140011 | Loss_SAG: 0.012498 | Loss: 0.146260
+Epoch 1/1 | Batch 251/1604 | Loss_cls: 0.145683 | Loss_SAG: 0.013256 | Loss: 0.152311
+Epoch 1/1 | Batch 261/1604 | Loss_cls: 0.330844 | Loss_SAG: 0.013542 | Loss: 0.337615
+Epoch 1/1 | Batch 271/1604 | Loss_cls: 0.073399 | Loss_SAG: 0.012507 | Loss: 0.079652
+Epoch 1/1 | Batch 281/1604 | Loss_cls: 0.016468 | Loss_SAG: 0.011511 | Loss: 0.022224
+Epoch 1/1 | Batch 291/1604 | Loss_cls: 0.273700 | Loss_SAG: 0.010739 | Loss: 0.279070
+Epoch 1/1 | Batch 301/1604 | Loss_cls: 0.150527 | Loss_SAG: 0.013498 | Loss: 0.157276
+Epoch 1/1 | Batch 311/1604 | Loss_cls: 0.038537 | Loss_SAG: 0.013755 | Loss: 0.045414
+Epoch 1/1 | Batch 321/1604 | Loss_cls: 0.119091 | Loss_SAG: 0.013651 | Loss: 0.125917
+Epoch 1/1 | Batch 331/1604 | Loss_cls: 0.025744 | Loss_SAG: 0.014683 | Loss: 0.033086
+Epoch 1/1 | Batch 341/1604 | Loss_cls: 0.088598 | Loss_SAG: 0.013755 | Loss: 0.095475
+Epoch 1/1 | Batch 351/1604 | Loss_cls: 0.162760 | Loss_SAG: 0.015240 | Loss: 0.170380
+Epoch 1/1 | Batch 361/1604 | Loss_cls: 0.016458 | Loss_SAG: 0.014590 | Loss: 0.023753
+Epoch 1/1 | Batch 371/1604 | Loss_cls: 0.045034 | Loss_SAG: 0.015937 | Loss: 0.053003
+Epoch 1/1 | Batch 381/1604 | Loss_cls: 0.056884 | Loss_SAG: 0.017581 | Loss: 0.065675
+Epoch 1/1 | Batch 391/1604 | Loss_cls: 0.110785 | Loss_SAG: 0.015676 | Loss: 0.118623
+Epoch 1/1 | Batch 401/1604 | Loss_cls: 0.073456 | Loss_SAG: 0.015387 | Loss: 0.081150
+Epoch 1/1 | Batch 411/1604 | Loss_cls: 0.049458 | Loss_SAG: 0.016093 | Loss: 0.057505
+Epoch 1/1 | Batch 421/1604 | Loss_cls: 0.065813 | Loss_SAG: 0.015393 | Loss: 0.073509
+Epoch 1/1 | Batch 431/1604 | Loss_cls: 0.091188 | Loss_SAG: 0.017540 | Loss: 0.099959
+Epoch 1/1 | Batch 441/1604 | Loss_cls: 0.045915 | Loss_SAG: 0.017537 | Loss: 0.054683
+Epoch 1/1 | Batch 451/1604 | Loss_cls: 0.255081 | Loss_SAG: 0.015444 | Loss: 0.262803
+Epoch 1/1 | Batch 461/1604 | Loss_cls: 0.133745 | Loss_SAG: 0.016518 | Loss: 0.142004
+Epoch 1/1 | Batch 471/1604 | Loss_cls: 0.127917 | Loss_SAG: 0.013545 | Loss: 0.134690
+Epoch 1/1 | Batch 481/1604 | Loss_cls: 0.080453 | Loss_SAG: 0.014058 | Loss: 0.087482
+Epoch 1/1 | Batch 491/1604 | Loss_cls: 0.083426 | Loss_SAG: 0.015832 | Loss: 0.091342
+Epoch 1/1 | Batch 501/1604 | Loss_cls: 0.104315 | Loss_SAG: 0.016324 | Loss: 0.112477
+Epoch 1/1 | Batch 511/1604 | Loss_cls: 0.153505 | Loss_SAG: 0.016424 | Loss: 0.161717
+Epoch 1/1 | Batch 521/1604 | Loss_cls: 0.003927 | Loss_SAG: 0.014659 | Loss: 0.011257
+Epoch 1/1 | Batch 531/1604 | Loss_cls: 0.018298 | Loss_SAG: 0.015469 | Loss: 0.026033
+Epoch 1/1 | Batch 541/1604 | Loss_cls: 0.068074 | Loss_SAG: 0.015859 | Loss: 0.076003
+Epoch 1/1 | Batch 551/1604 | Loss_cls: 0.086409 | Loss_SAG: 0.016343 | Loss: 0.094580
+Epoch 1/1 | Batch 561/1604 | Loss_cls: 0.058564 | Loss_SAG: 0.014620 | Loss: 0.065874
+Epoch 1/1 | Batch 571/1604 | Loss_cls: 0.218647 | Loss_SAG: 0.013863 | Loss: 0.225579
+Epoch 1/1 | Batch 581/1604 | Loss_cls: 0.022268 | Loss_SAG: 0.015138 | Loss: 0.029837
+Epoch 1/1 | Batch 591/1604 | Loss_cls: 0.068587 | Loss_SAG: 0.016149 | Loss: 0.076662
+Epoch 1/1 | Batch 601/1604 | Loss_cls: 0.210712 | Loss_SAG: 0.017196 | Loss: 0.219310
+Epoch 1/1 | Batch 611/1604 | Loss_cls: 0.034066 | Loss_SAG: 0.015190 | Loss: 0.041661
+Epoch 1/1 | Batch 621/1604 | Loss_cls: 0.173849 | Loss_SAG: 0.015231 | Loss: 0.181465
+Epoch 1/1 | Batch 631/1604 | Loss_cls: 0.176848 | Loss_SAG: 0.015118 | Loss: 0.184407
+Epoch 1/1 | Batch 641/1604 | Loss_cls: 0.094922 | Loss_SAG: 0.015023 | Loss: 0.102433
+Epoch 1/1 | Batch 651/1604 | Loss_cls: 0.122202 | Loss_SAG: 0.014773 | Loss: 0.129589
+Epoch 1/1 | Batch 661/1604 | Loss_cls: 0.084193 | Loss_SAG: 0.015801 | Loss: 0.092093
+Epoch 1/1 | Batch 671/1604 | Loss_cls: 0.166850 | Loss_SAG: 0.013764 | Loss: 0.173733
+Epoch 1/1 | Batch 681/1604 | Loss_cls: 0.089595 | Loss_SAG: 0.016036 | Loss: 0.097613
+Epoch 1/1 | Batch 691/1604 | Loss_cls: 0.024321 | Loss_SAG: 0.017430 | Loss: 0.033036
+Epoch 1/1 | Batch 701/1604 | Loss_cls: 0.072726 | Loss_SAG: 0.016913 | Loss: 0.081182
+Epoch 1/1 | Batch 711/1604 | Loss_cls: 0.050922 | Loss_SAG: 0.015916 | Loss: 0.058880
+Epoch 1/1 | Batch 721/1604 | Loss_cls: 0.082243 | Loss_SAG: 0.016408 | Loss: 0.090447
+Epoch 1/1 | Batch 731/1604 | Loss_cls: 0.107409 | Loss_SAG: 0.018088 | Loss: 0.116453
+Epoch 1/1 | Batch 741/1604 | Loss_cls: 0.132168 | Loss_SAG: 0.016990 | Loss: 0.140663
+Epoch 1/1 | Batch 751/1604 | Loss_cls: 0.132461 | Loss_SAG: 0.016762 | Loss: 0.140842
+Epoch 1/1 | Batch 761/1604 | Loss_cls: 0.039679 | Loss_SAG: 0.016216 | Loss: 0.047788
+Epoch 1/1 | Batch 771/1604 | Loss_cls: 0.078853 | Loss_SAG: 0.013538 | Loss: 0.085622
+Epoch 1/1 | Batch 781/1604 | Loss_cls: 0.057340 | Loss_SAG: 0.017516 | Loss: 0.066098
+Epoch 1/1 | Batch 791/1604 | Loss_cls: 0.039670 | Loss_SAG: 0.014386 | Loss: 0.046863
+Epoch 1/1 | Batch 801/1604 | Loss_cls: 0.013924 | Loss_SAG: 0.015303 | Loss: 0.021575
+Epoch 1/1 | Batch 811/1604 | Loss_cls: 0.186502 | Loss_SAG: 0.016581 | Loss: 0.194793
+Epoch 1/1 | Batch 821/1604 | Loss_cls: 0.032822 | Loss_SAG: 0.018471 | Loss: 0.042058
+Epoch 1/1 | Batch 831/1604 | Loss_cls: 0.161838 | Loss_SAG: 0.017321 | Loss: 0.170498
+Epoch 1/1 | Batch 841/1604 | Loss_cls: 0.132133 | Loss_SAG: 0.017270 | Loss: 0.140768
+Epoch 1/1 | Batch 851/1604 | Loss_cls: 0.036563 | Loss_SAG: 0.016785 | Loss: 0.044955
+Epoch 1/1 | Batch 861/1604 | Loss_cls: 0.026107 | Loss_SAG: 0.017542 | Loss: 0.034878
+Epoch 1/1 | Batch 871/1604 | Loss_cls: 0.310624 | Loss_SAG: 0.014110 | Loss: 0.317679
+Epoch 1/1 | Batch 881/1604 | Loss_cls: 0.092148 | Loss_SAG: 0.015285 | Loss: 0.099790
+Epoch 1/1 | Batch 891/1604 | Loss_cls: 0.214557 | Loss_SAG: 0.016360 | Loss: 0.222737
+Epoch 1/1 | Batch 901/1604 | Loss_cls: 0.141986 | Loss_SAG: 0.017439 | Loss: 0.150706
+Epoch 1/1 | Batch 911/1604 | Loss_cls: 0.066262 | Loss_SAG: 0.018851 | Loss: 0.075688
+Epoch 1/1 | Batch 921/1604 | Loss_cls: 0.012499 | Loss_SAG: 0.020502 | Loss: 0.022750
+Epoch 1/1 | Batch 931/1604 | Loss_cls: 0.299342 | Loss_SAG: 0.017959 | Loss: 0.308322
+Epoch 1/1 | Batch 941/1604 | Loss_cls: 0.147821 | Loss_SAG: 0.023646 | Loss: 0.159644
+Epoch 1/1 | Batch 951/1604 | Loss_cls: 0.035421 | Loss_SAG: 0.018854 | Loss: 0.044849
+Epoch 1/1 | Batch 961/1604 | Loss_cls: 0.042988 | Loss_SAG: 0.017839 | Loss: 0.051908
+Epoch 1/1 | Batch 971/1604 | Loss_cls: 0.122728 | Loss_SAG: 0.015079 | Loss: 0.130267
+Epoch 1/1 | Batch 981/1604 | Loss_cls: 0.057835 | Loss_SAG: 0.016495 | Loss: 0.066083
+Epoch 1/1 | Batch 991/1604 | Loss_cls: 0.123801 | Loss_SAG: 0.016192 | Loss: 0.131897
+Epoch 1/1 | Batch 1001/1604 | Loss_cls: 0.140507 | Loss_SAG: 0.017253 | Loss: 0.149133
+Epoch 1/1 | Batch 1011/1604 | Loss_cls: 0.065429 | Loss_SAG: 0.019277 | Loss: 0.075068
+Epoch 1/1 | Batch 1021/1604 | Loss_cls: 0.054257 | Loss_SAG: 0.017393 | Loss: 0.062953
+Epoch 1/1 | Batch 1031/1604 | Loss_cls: 0.236307 | Loss_SAG: 0.018890 | Loss: 0.245752
+Epoch 1/1 | Batch 1041/1604 | Loss_cls: 0.118120 | Loss_SAG: 0.018826 | Loss: 0.127533
+Epoch 1/1 | Batch 1051/1604 | Loss_cls: 0.085218 | Loss_SAG: 0.017209 | Loss: 0.093823
+Epoch 1/1 | Batch 1061/1604 | Loss_cls: 0.142922 | Loss_SAG: 0.016473 | Loss: 0.151159
+Epoch 1/1 | Batch 1071/1604 | Loss_cls: 0.019972 | Loss_SAG: 0.019043 | Loss: 0.029494
+Epoch 1/1 | Batch 1081/1604 | Loss_cls: 0.062098 | Loss_SAG: 0.019188 | Loss: 0.071692
+Epoch 1/1 | Batch 1091/1604 | Loss_cls: 0.294590 | Loss_SAG: 0.018133 | Loss: 0.303657
+Epoch 1/1 | Batch 1101/1604 | Loss_cls: 0.021651 | Loss_SAG: 0.020422 | Loss: 0.031862
+Epoch 1/1 | Batch 1111/1604 | Loss_cls: 0.112410 | Loss_SAG: 0.016075 | Loss: 0.120448
+Epoch 1/1 | Batch 1121/1604 | Loss_cls: 0.105529 | Loss_SAG: 0.016725 | Loss: 0.113892
+Epoch 1/1 | Batch 1131/1604 | Loss_cls: 0.076235 | Loss_SAG: 0.016463 | Loss: 0.084467
+Epoch 1/1 | Batch 1141/1604 | Loss_cls: 0.017819 | Loss_SAG: 0.016467 | Loss: 0.026053
+Epoch 1/1 | Batch 1151/1604 | Loss_cls: 0.065106 | Loss_SAG: 0.016732 | Loss: 0.073472
+Epoch 1/1 | Batch 1161/1604 | Loss_cls: 0.139502 | Loss_SAG: 0.017456 | Loss: 0.148230
+Epoch 1/1 | Batch 1171/1604 | Loss_cls: 0.193974 | Loss_SAG: 0.016529 | Loss: 0.202238
+Epoch 1/1 | Batch 1181/1604 | Loss_cls: 0.161680 | Loss_SAG: 0.017337 | Loss: 0.170348
+Epoch 1/1 | Batch 1191/1604 | Loss_cls: 0.048098 | Loss_SAG: 0.017046 | Loss: 0.056621
+Epoch 1/1 | Batch 1201/1604 | Loss_cls: 0.044776 | Loss_SAG: 0.017105 | Loss: 0.053329
+Epoch 1/1 | Batch 1211/1604 | Loss_cls: 0.046917 | Loss_SAG: 0.020259 | Loss: 0.057046
+Epoch 1/1 | Batch 1221/1604 | Loss_cls: 0.036922 | Loss_SAG: 0.019116 | Loss: 0.046480
+Epoch 1/1 | Batch 1231/1604 | Loss_cls: 0.181333 | Loss_SAG: 0.021358 | Loss: 0.192012
+Epoch 1/1 | Batch 1241/1604 | Loss_cls: 0.134234 | Loss_SAG: 0.021434 | Loss: 0.144951
+Epoch 1/1 | Batch 1251/1604 | Loss_cls: 0.093759 | Loss_SAG: 0.020708 | Loss: 0.104113
+Epoch 1/1 | Batch 1261/1604 | Loss_cls: 0.069506 | Loss_SAG: 0.021856 | Loss: 0.080434
+Epoch 1/1 | Batch 1271/1604 | Loss_cls: 0.039377 | Loss_SAG: 0.020339 | Loss: 0.049547
+Epoch 1/1 | Batch 1281/1604 | Loss_cls: 0.028688 | Loss_SAG: 0.018698 | Loss: 0.038037
+Epoch 1/1 | Batch 1291/1604 | Loss_cls: 0.169607 | Loss_SAG: 0.018392 | Loss: 0.178804
+Epoch 1/1 | Batch 1301/1604 | Loss_cls: 0.261961 | Loss_SAG: 0.017865 | Loss: 0.270894
+Epoch 1/1 | Batch 1311/1604 | Loss_cls: 0.176980 | Loss_SAG: 0.016696 | Loss: 0.185328
+Epoch 1/1 | Batch 1321/1604 | Loss_cls: 0.086072 | Loss_SAG: 0.016715 | Loss: 0.094429
+Epoch 1/1 | Batch 1331/1604 | Loss_cls: 0.055101 | Loss_SAG: 0.017791 | Loss: 0.063997
+Epoch 1/1 | Batch 1341/1604 | Loss_cls: 0.124601 | Loss_SAG: 0.016072 | Loss: 0.132637
+Epoch 1/1 | Batch 1351/1604 | Loss_cls: 0.063357 | Loss_SAG: 0.018991 | Loss: 0.072853
+Epoch 1/1 | Batch 1361/1604 | Loss_cls: 0.034448 | Loss_SAG: 0.018825 | Loss: 0.043861
+Epoch 1/1 | Batch 1371/1604 | Loss_cls: 0.117720 | Loss_SAG: 0.018251 | Loss: 0.126846
+Epoch 1/1 | Batch 1381/1604 | Loss_cls: 0.083010 | Loss_SAG: 0.016764 | Loss: 0.091392
+Epoch 1/1 | Batch 1391/1604 | Loss_cls: 0.053201 | Loss_SAG: 0.020051 | Loss: 0.063226
+Epoch 1/1 | Batch 1401/1604 | Loss_cls: 0.104361 | Loss_SAG: 0.018190 | Loss: 0.113456
+Epoch 1/1 | Batch 1411/1604 | Loss_cls: 0.167827 | Loss_SAG: 0.019198 | Loss: 0.177426
+Epoch 1/1 | Batch 1421/1604 | Loss_cls: 0.093599 | Loss_SAG: 0.020021 | Loss: 0.103610
+Epoch 1/1 | Batch 1431/1604 | Loss_cls: 0.130297 | Loss_SAG: 0.019159 | Loss: 0.139876
+Epoch 1/1 | Batch 1441/1604 | Loss_cls: 0.028446 | Loss_SAG: 0.020951 | Loss: 0.038922
+Epoch 1/1 | Batch 1451/1604 | Loss_cls: 0.065055 | Loss_SAG: 0.018413 | Loss: 0.074261
+Epoch 1/1 | Batch 1461/1604 | Loss_cls: 0.047719 | Loss_SAG: 0.017137 | Loss: 0.056287
+Epoch 1/1 | Batch 1471/1604 | Loss_cls: 0.093049 | Loss_SAG: 0.016874 | Loss: 0.101486
+Epoch 1/1 | Batch 1481/1604 | Loss_cls: 0.056172 | Loss_SAG: 0.017729 | Loss: 0.065037
+Epoch 1/1 | Batch 1491/1604 | Loss_cls: 0.219117 | Loss_SAG: 0.023276 | Loss: 0.230755
+Epoch 1/1 | Batch 1501/1604 | Loss_cls: 0.103688 | Loss_SAG: 0.018866 | Loss: 0.113121
+Epoch 1/1 | Batch 1511/1604 | Loss_cls: 0.203474 | Loss_SAG: 0.018818 | Loss: 0.212882
+Epoch 1/1 | Batch 1521/1604 | Loss_cls: 0.058980 | Loss_SAG: 0.017747 | Loss: 0.067853
+Epoch 1/1 | Batch 1531/1604 | Loss_cls: 0.105348 | Loss_SAG: 0.018679 | Loss: 0.114687
+Epoch 1/1 | Batch 1541/1604 | Loss_cls: 0.241876 | Loss_SAG: 0.016709 | Loss: 0.250231
+Epoch 1/1 | Batch 1551/1604 | Loss_cls: 0.196113 | Loss_SAG: 0.017104 | Loss: 0.204665
+Epoch 1/1 | Batch 1561/1604 | Loss_cls: 0.151324 | Loss_SAG: 0.017727 | Loss: 0.160188
+Epoch 1/1 | Batch 1571/1604 | Loss_cls: 0.238558 | Loss_SAG: 0.016420 | Loss: 0.246767
+Epoch 1/1 | Batch 1581/1604 | Loss_cls: 0.053300 | Loss_SAG: 0.016183 | Loss: 0.061391
+Epoch 1/1 | Batch 1591/1604 | Loss_cls: 0.135276 | Loss_SAG: 0.018156 | Loss: 0.144354
+Epoch 1/1 | Batch 1601/1604 | Loss_cls: 0.114452 | Loss_SAG: 0.016001 | Loss: 0.122452
+Training for task 4 has started.
+[SPACE] refreshed prototypes: active_seen=500/500
+Epoch 1/1 | Batch 1/1598 | Loss_cls: 0.123069 | Loss_SAG: 0.000000 | Loss: 0.123069
+Epoch 1/1 | Batch 11/1598 | Loss_cls: 0.054571 | Loss_SAG: 0.002316 | Loss: 0.055729
+Epoch 1/1 | Batch 21/1598 | Loss_cls: 0.164391 | Loss_SAG: 0.009039 | Loss: 0.168911
+Epoch 1/1 | Batch 31/1598 | Loss_cls: 0.197659 | Loss_SAG: 0.012435 | Loss: 0.203877
+Epoch 1/1 | Batch 41/1598 | Loss_cls: 0.127634 | Loss_SAG: 0.008696 | Loss: 0.131982
+Epoch 1/1 | Batch 51/1598 | Loss_cls: 0.027692 | Loss_SAG: 0.005663 | Loss: 0.030523
+Epoch 1/1 | Batch 61/1598 | Loss_cls: 0.165334 | Loss_SAG: 0.007027 | Loss: 0.168847
+Epoch 1/1 | Batch 71/1598 | Loss_cls: 0.219056 | Loss_SAG: 0.007246 | Loss: 0.222679
+Epoch 1/1 | Batch 81/1598 | Loss_cls: 0.102542 | Loss_SAG: 0.007558 | Loss: 0.106321
+Epoch 1/1 | Batch 91/1598 | Loss_cls: 0.033020 | Loss_SAG: 0.007847 | Loss: 0.036944
+Epoch 1/1 | Batch 101/1598 | Loss_cls: 0.162253 | Loss_SAG: 0.007391 | Loss: 0.165949
+Epoch 1/1 | Batch 111/1598 | Loss_cls: 0.205689 | Loss_SAG: 0.008542 | Loss: 0.209959
+Epoch 1/1 | Batch 121/1598 | Loss_cls: 0.260206 | Loss_SAG: 0.008588 | Loss: 0.264499
+Epoch 1/1 | Batch 131/1598 | Loss_cls: 0.072964 | Loss_SAG: 0.009854 | Loss: 0.077891
+Epoch 1/1 | Batch 141/1598 | Loss_cls: 0.328975 | Loss_SAG: 0.011009 | Loss: 0.334479
+Epoch 1/1 | Batch 151/1598 | Loss_cls: 0.019516 | Loss_SAG: 0.011833 | Loss: 0.025432
+Epoch 1/1 | Batch 161/1598 | Loss_cls: 0.060350 | Loss_SAG: 0.011555 | Loss: 0.066128
+Epoch 1/1 | Batch 171/1598 | Loss_cls: 0.171869 | Loss_SAG: 0.016665 | Loss: 0.180201
+Epoch 1/1 | Batch 181/1598 | Loss_cls: 0.212625 | Loss_SAG: 0.012132 | Loss: 0.218691
+Epoch 1/1 | Batch 191/1598 | Loss_cls: 0.063329 | Loss_SAG: 0.010157 | Loss: 0.068408
+Epoch 1/1 | Batch 201/1598 | Loss_cls: 0.010613 | Loss_SAG: 0.010348 | Loss: 0.015787
+Epoch 1/1 | Batch 211/1598 | Loss_cls: 0.053641 | Loss_SAG: 0.010471 | Loss: 0.058876
+Epoch 1/1 | Batch 221/1598 | Loss_cls: 0.082032 | Loss_SAG: 0.011273 | Loss: 0.087669
+Epoch 1/1 | Batch 231/1598 | Loss_cls: 0.142114 | Loss_SAG: 0.010937 | Loss: 0.147582
+Epoch 1/1 | Batch 241/1598 | Loss_cls: 0.091622 | Loss_SAG: 0.012408 | Loss: 0.097825
+Epoch 1/1 | Batch 251/1598 | Loss_cls: 0.027321 | Loss_SAG: 0.011440 | Loss: 0.033041
+Epoch 1/1 | Batch 261/1598 | Loss_cls: 0.073722 | Loss_SAG: 0.011200 | Loss: 0.079322
+Epoch 1/1 | Batch 271/1598 | Loss_cls: 0.148174 | Loss_SAG: 0.012496 | Loss: 0.154422
+Epoch 1/1 | Batch 281/1598 | Loss_cls: 0.067346 | Loss_SAG: 0.012314 | Loss: 0.073503
+Epoch 1/1 | Batch 291/1598 | Loss_cls: 0.324881 | Loss_SAG: 0.011191 | Loss: 0.330477
+Epoch 1/1 | Batch 301/1598 | Loss_cls: 0.114099 | Loss_SAG: 0.011028 | Loss: 0.119613
+Epoch 1/1 | Batch 311/1598 | Loss_cls: 0.083521 | Loss_SAG: 0.011608 | Loss: 0.089325
+Epoch 1/1 | Batch 321/1598 | Loss_cls: 0.010165 | Loss_SAG: 0.013600 | Loss: 0.016965
+Epoch 1/1 | Batch 331/1598 | Loss_cls: 0.074296 | Loss_SAG: 0.012963 | Loss: 0.080777
+Epoch 1/1 | Batch 341/1598 | Loss_cls: 0.142752 | Loss_SAG: 0.013953 | Loss: 0.149728
+Epoch 1/1 | Batch 351/1598 | Loss_cls: 0.260732 | Loss_SAG: 0.012249 | Loss: 0.266856
+Epoch 1/1 | Batch 361/1598 | Loss_cls: 0.036199 | Loss_SAG: 0.013239 | Loss: 0.042818
+Epoch 1/1 | Batch 371/1598 | Loss_cls: 0.050577 | Loss_SAG: 0.012395 | Loss: 0.056774
+Epoch 1/1 | Batch 381/1598 | Loss_cls: 0.244684 | Loss_SAG: 0.014706 | Loss: 0.252037
+Epoch 1/1 | Batch 391/1598 | Loss_cls: 0.180471 | Loss_SAG: 0.014551 | Loss: 0.187747
+Epoch 1/1 | Batch 401/1598 | Loss_cls: 0.031826 | Loss_SAG: 0.015652 | Loss: 0.039652
+Epoch 1/1 | Batch 411/1598 | Loss_cls: 0.164486 | Loss_SAG: 0.016951 | Loss: 0.172961
+Epoch 1/1 | Batch 421/1598 | Loss_cls: 0.034702 | Loss_SAG: 0.012696 | Loss: 0.041050
+Epoch 1/1 | Batch 431/1598 | Loss_cls: 0.226170 | Loss_SAG: 0.014621 | Loss: 0.233480
+Epoch 1/1 | Batch 441/1598 | Loss_cls: 0.311318 | Loss_SAG: 0.011233 | Loss: 0.316935
+Epoch 1/1 | Batch 451/1598 | Loss_cls: 0.323876 | Loss_SAG: 0.013284 | Loss: 0.330518
+Epoch 1/1 | Batch 461/1598 | Loss_cls: 0.060297 | Loss_SAG: 0.014430 | Loss: 0.067512
+Epoch 1/1 | Batch 471/1598 | Loss_cls: 0.140864 | Loss_SAG: 0.012742 | Loss: 0.147235
+Epoch 1/1 | Batch 481/1598 | Loss_cls: 0.179403 | Loss_SAG: 0.015152 | Loss: 0.186979
+Epoch 1/1 | Batch 491/1598 | Loss_cls: 0.040759 | Loss_SAG: 0.014277 | Loss: 0.047898
+Epoch 1/1 | Batch 501/1598 | Loss_cls: 0.096795 | Loss_SAG: 0.013836 | Loss: 0.103714
+Epoch 1/1 | Batch 511/1598 | Loss_cls: 0.164210 | Loss_SAG: 0.014924 | Loss: 0.171672
+Epoch 1/1 | Batch 521/1598 | Loss_cls: 0.122919 | Loss_SAG: 0.016990 | Loss: 0.131414
+Epoch 1/1 | Batch 531/1598 | Loss_cls: 0.022947 | Loss_SAG: 0.017199 | Loss: 0.031547
+Epoch 1/1 | Batch 541/1598 | Loss_cls: 0.111516 | Loss_SAG: 0.017208 | Loss: 0.120120
+Epoch 1/1 | Batch 551/1598 | Loss_cls: 0.232653 | Loss_SAG: 0.015728 | Loss: 0.240517
+Epoch 1/1 | Batch 561/1598 | Loss_cls: 0.021946 | Loss_SAG: 0.017329 | Loss: 0.030611
+Epoch 1/1 | Batch 571/1598 | Loss_cls: 0.203273 | Loss_SAG: 0.017915 | Loss: 0.212230
+Epoch 1/1 | Batch 581/1598 | Loss_cls: 0.092297 | Loss_SAG: 0.015358 | Loss: 0.099976
+Epoch 1/1 | Batch 591/1598 | Loss_cls: 0.069539 | Loss_SAG: 0.013246 | Loss: 0.076162
+Epoch 1/1 | Batch 601/1598 | Loss_cls: 0.017614 | Loss_SAG: 0.014558 | Loss: 0.024893
+Epoch 1/1 | Batch 611/1598 | Loss_cls: 0.051434 | Loss_SAG: 0.014240 | Loss: 0.058554
+Epoch 1/1 | Batch 621/1598 | Loss_cls: 0.278532 | Loss_SAG: 0.015232 | Loss: 0.286148
+Epoch 1/1 | Batch 631/1598 | Loss_cls: 0.079903 | Loss_SAG: 0.014572 | Loss: 0.087189
+Epoch 1/1 | Batch 641/1598 | Loss_cls: 0.253418 | Loss_SAG: 0.013230 | Loss: 0.260033
+Epoch 1/1 | Batch 651/1598 | Loss_cls: 0.092083 | Loss_SAG: 0.014911 | Loss: 0.099538
+Epoch 1/1 | Batch 661/1598 | Loss_cls: 0.065705 | Loss_SAG: 0.015424 | Loss: 0.073417
+Epoch 1/1 | Batch 671/1598 | Loss_cls: 0.164870 | Loss_SAG: 0.015167 | Loss: 0.172453
+Epoch 1/1 | Batch 681/1598 | Loss_cls: 0.149976 | Loss_SAG: 0.016361 | Loss: 0.158156
+Epoch 1/1 | Batch 691/1598 | Loss_cls: 0.072900 | Loss_SAG: 0.016505 | Loss: 0.081153
+Epoch 1/1 | Batch 701/1598 | Loss_cls: 0.108141 | Loss_SAG: 0.016236 | Loss: 0.116259
+Epoch 1/1 | Batch 711/1598 | Loss_cls: 0.072802 | Loss_SAG: 0.020910 | Loss: 0.083257
+Epoch 1/1 | Batch 721/1598 | Loss_cls: 0.107931 | Loss_SAG: 0.017497 | Loss: 0.116679
+Epoch 1/1 | Batch 731/1598 | Loss_cls: 0.133916 | Loss_SAG: 0.018150 | Loss: 0.142991
+Epoch 1/1 | Batch 741/1598 | Loss_cls: 0.141345 | Loss_SAG: 0.017393 | Loss: 0.150041
+Epoch 1/1 | Batch 751/1598 | Loss_cls: 0.176216 | Loss_SAG: 0.019193 | Loss: 0.185812
+Epoch 1/1 | Batch 761/1598 | Loss_cls: 0.238991 | Loss_SAG: 0.021838 | Loss: 0.249909
+Epoch 1/1 | Batch 771/1598 | Loss_cls: 0.102411 | Loss_SAG: 0.016734 | Loss: 0.110778
+Epoch 1/1 | Batch 781/1598 | Loss_cls: 0.111885 | Loss_SAG: 0.014980 | Loss: 0.119375
+Epoch 1/1 | Batch 791/1598 | Loss_cls: 0.166680 | Loss_SAG: 0.020135 | Loss: 0.176747
+Epoch 1/1 | Batch 801/1598 | Loss_cls: 0.147003 | Loss_SAG: 0.016881 | Loss: 0.155444
+Epoch 1/1 | Batch 811/1598 | Loss_cls: 0.110637 | Loss_SAG: 0.015971 | Loss: 0.118623
+Epoch 1/1 | Batch 821/1598 | Loss_cls: 0.047838 | Loss_SAG: 0.017200 | Loss: 0.056438
+Epoch 1/1 | Batch 831/1598 | Loss_cls: 0.026173 | Loss_SAG: 0.015226 | Loss: 0.033786
+Epoch 1/1 | Batch 841/1598 | Loss_cls: 0.090135 | Loss_SAG: 0.014451 | Loss: 0.097360
+Epoch 1/1 | Batch 851/1598 | Loss_cls: 0.054345 | Loss_SAG: 0.014242 | Loss: 0.061466
+Epoch 1/1 | Batch 861/1598 | Loss_cls: 0.072081 | Loss_SAG: 0.014846 | Loss: 0.079504
+Epoch 1/1 | Batch 871/1598 | Loss_cls: 0.066596 | Loss_SAG: 0.016555 | Loss: 0.074873
+Epoch 1/1 | Batch 881/1598 | Loss_cls: 0.109427 | Loss_SAG: 0.015801 | Loss: 0.117327
+Epoch 1/1 | Batch 891/1598 | Loss_cls: 0.110953 | Loss_SAG: 0.017133 | Loss: 0.119519
+Epoch 1/1 | Batch 901/1598 | Loss_cls: 0.134606 | Loss_SAG: 0.017917 | Loss: 0.143565
+Epoch 1/1 | Batch 911/1598 | Loss_cls: 0.014517 | Loss_SAG: 0.015207 | Loss: 0.022121
+Epoch 1/1 | Batch 921/1598 | Loss_cls: 0.096863 | Loss_SAG: 0.016583 | Loss: 0.105154
+Epoch 1/1 | Batch 931/1598 | Loss_cls: 0.138366 | Loss_SAG: 0.018600 | Loss: 0.147666
+Epoch 1/1 | Batch 941/1598 | Loss_cls: 0.014903 | Loss_SAG: 0.017204 | Loss: 0.023505
+Epoch 1/1 | Batch 951/1598 | Loss_cls: 0.015303 | Loss_SAG: 0.015012 | Loss: 0.022810
+Epoch 1/1 | Batch 961/1598 | Loss_cls: 0.172537 | Loss_SAG: 0.014741 | Loss: 0.179907
+Epoch 1/1 | Batch 971/1598 | Loss_cls: 0.121605 | Loss_SAG: 0.017260 | Loss: 0.130236
+Epoch 1/1 | Batch 981/1598 | Loss_cls: 0.039779 | Loss_SAG: 0.014272 | Loss: 0.046915
+Epoch 1/1 | Batch 991/1598 | Loss_cls: 0.032489 | Loss_SAG: 0.019466 | Loss: 0.042222
+Epoch 1/1 | Batch 1001/1598 | Loss_cls: 0.019252 | Loss_SAG: 0.016316 | Loss: 0.027410
+Epoch 1/1 | Batch 1011/1598 | Loss_cls: 0.228220 | Loss_SAG: 0.018196 | Loss: 0.237318
+Epoch 1/1 | Batch 1021/1598 | Loss_cls: 0.119723 | Loss_SAG: 0.017878 | Loss: 0.128662
+Epoch 1/1 | Batch 1031/1598 | Loss_cls: 0.054614 | Loss_SAG: 0.018014 | Loss: 0.063621
+Epoch 1/1 | Batch 1041/1598 | Loss_cls: 0.129403 | Loss_SAG: 0.016868 | Loss: 0.137837
+Epoch 1/1 | Batch 1051/1598 | Loss_cls: 0.130317 | Loss_SAG: 0.020684 | Loss: 0.140659
+Epoch 1/1 | Batch 1061/1598 | Loss_cls: 0.025050 | Loss_SAG: 0.017502 | Loss: 0.033801
+Epoch 1/1 | Batch 1071/1598 | Loss_cls: 0.123685 | Loss_SAG: 0.017779 | Loss: 0.132574
+Epoch 1/1 | Batch 1081/1598 | Loss_cls: 0.125426 | Loss_SAG: 0.021525 | Loss: 0.136189
+Epoch 1/1 | Batch 1091/1598 | Loss_cls: 0.211403 | Loss_SAG: 0.022613 | Loss: 0.222710
+Epoch 1/1 | Batch 1101/1598 | Loss_cls: 0.097520 | Loss_SAG: 0.019254 | Loss: 0.107147
+Epoch 1/1 | Batch 1111/1598 | Loss_cls: 0.086834 | Loss_SAG: 0.018603 | Loss: 0.096135
+Epoch 1/1 | Batch 1121/1598 | Loss_cls: 0.142468 | Loss_SAG: 0.017797 | Loss: 0.151367
+Epoch 1/1 | Batch 1131/1598 | Loss_cls: 0.103264 | Loss_SAG: 0.022406 | Loss: 0.114468
+Epoch 1/1 | Batch 1141/1598 | Loss_cls: 0.066788 | Loss_SAG: 0.018503 | Loss: 0.076039
+Epoch 1/1 | Batch 1151/1598 | Loss_cls: 0.037766 | Loss_SAG: 0.020076 | Loss: 0.047804
+Epoch 1/1 | Batch 1161/1598 | Loss_cls: 0.174480 | Loss_SAG: 0.018227 | Loss: 0.183594
+Epoch 1/1 | Batch 1171/1598 | Loss_cls: 0.112647 | Loss_SAG: 0.018405 | Loss: 0.121850
+Epoch 1/1 | Batch 1181/1598 | Loss_cls: 0.039678 | Loss_SAG: 0.017740 | Loss: 0.048548
+Epoch 1/1 | Batch 1191/1598 | Loss_cls: 0.042715 | Loss_SAG: 0.021237 | Loss: 0.053333
+Epoch 1/1 | Batch 1201/1598 | Loss_cls: 0.037046 | Loss_SAG: 0.019007 | Loss: 0.046550
+Epoch 1/1 | Batch 1211/1598 | Loss_cls: 0.102458 | Loss_SAG: 0.019503 | Loss: 0.112209
+Epoch 1/1 | Batch 1221/1598 | Loss_cls: 0.066789 | Loss_SAG: 0.019208 | Loss: 0.076393
+Epoch 1/1 | Batch 1231/1598 | Loss_cls: 0.096033 | Loss_SAG: 0.018704 | Loss: 0.105385
+Epoch 1/1 | Batch 1241/1598 | Loss_cls: 0.179803 | Loss_SAG: 0.021097 | Loss: 0.190351
+Epoch 1/1 | Batch 1251/1598 | Loss_cls: 0.096936 | Loss_SAG: 0.019913 | Loss: 0.106893
+Epoch 1/1 | Batch 1261/1598 | Loss_cls: 0.105541 | Loss_SAG: 0.019217 | Loss: 0.115149
+Epoch 1/1 | Batch 1271/1598 | Loss_cls: 0.143346 | Loss_SAG: 0.017880 | Loss: 0.152287
+Epoch 1/1 | Batch 1281/1598 | Loss_cls: 0.037541 | Loss_SAG: 0.016859 | Loss: 0.045971
+Epoch 1/1 | Batch 1291/1598 | Loss_cls: 0.076158 | Loss_SAG: 0.020168 | Loss: 0.086242
+Epoch 1/1 | Batch 1301/1598 | Loss_cls: 0.264891 | Loss_SAG: 0.017411 | Loss: 0.273597
+Epoch 1/1 | Batch 1311/1598 | Loss_cls: 0.139506 | Loss_SAG: 0.016584 | Loss: 0.147798
+Epoch 1/1 | Batch 1321/1598 | Loss_cls: 0.082162 | Loss_SAG: 0.017623 | Loss: 0.090973
+Epoch 1/1 | Batch 1331/1598 | Loss_cls: 0.118901 | Loss_SAG: 0.026121 | Loss: 0.131961
+Epoch 1/1 | Batch 1341/1598 | Loss_cls: 0.171040 | Loss_SAG: 0.021731 | Loss: 0.181906
+Epoch 1/1 | Batch 1351/1598 | Loss_cls: 0.026586 | Loss_SAG: 0.018813 | Loss: 0.035993
+Epoch 1/1 | Batch 1361/1598 | Loss_cls: 0.399367 | Loss_SAG: 0.019563 | Loss: 0.409149
+Epoch 1/1 | Batch 1371/1598 | Loss_cls: 0.089800 | Loss_SAG: 0.016383 | Loss: 0.097991
+Epoch 1/1 | Batch 1381/1598 | Loss_cls: 0.219182 | Loss_SAG: 0.024077 | Loss: 0.231221
+Epoch 1/1 | Batch 1391/1598 | Loss_cls: 0.092907 | Loss_SAG: 0.023627 | Loss: 0.104721
+Epoch 1/1 | Batch 1401/1598 | Loss_cls: 0.075436 | Loss_SAG: 0.026669 | Loss: 0.088770
+Epoch 1/1 | Batch 1411/1598 | Loss_cls: 0.099388 | Loss_SAG: 0.022967 | Loss: 0.110872
+Epoch 1/1 | Batch 1421/1598 | Loss_cls: 0.097070 | Loss_SAG: 0.018393 | Loss: 0.106266
+Epoch 1/1 | Batch 1431/1598 | Loss_cls: 0.173796 | Loss_SAG: 0.018816 | Loss: 0.183204
+Epoch 1/1 | Batch 1441/1598 | Loss_cls: 0.046164 | Loss_SAG: 0.017394 | Loss: 0.054860
+Epoch 1/1 | Batch 1451/1598 | Loss_cls: 0.077258 | Loss_SAG: 0.018891 | Loss: 0.086703
+Epoch 1/1 | Batch 1461/1598 | Loss_cls: 0.040359 | Loss_SAG: 0.020381 | Loss: 0.050549
+Epoch 1/1 | Batch 1471/1598 | Loss_cls: 0.186692 | Loss_SAG: 0.021167 | Loss: 0.197276
+Epoch 1/1 | Batch 1481/1598 | Loss_cls: 0.094451 | Loss_SAG: 0.023948 | Loss: 0.106425
+Epoch 1/1 | Batch 1491/1598 | Loss_cls: 0.082946 | Loss_SAG: 0.021441 | Loss: 0.093667
+Epoch 1/1 | Batch 1501/1598 | Loss_cls: 0.107634 | Loss_SAG: 0.021701 | Loss: 0.118484
+Epoch 1/1 | Batch 1511/1598 | Loss_cls: 0.172233 | Loss_SAG: 0.023700 | Loss: 0.184083
+Epoch 1/1 | Batch 1521/1598 | Loss_cls: 0.076747 | Loss_SAG: 0.021836 | Loss: 0.087665
+Epoch 1/1 | Batch 1531/1598 | Loss_cls: 0.058082 | Loss_SAG: 0.021931 | Loss: 0.069048
+Epoch 1/1 | Batch 1541/1598 | Loss_cls: 0.083120 | Loss_SAG: 0.024138 | Loss: 0.095189
+Epoch 1/1 | Batch 1551/1598 | Loss_cls: 0.048043 | Loss_SAG: 0.021988 | Loss: 0.059037
+Epoch 1/1 | Batch 1561/1598 | Loss_cls: 0.048349 | Loss_SAG: 0.024537 | Loss: 0.060618
+Epoch 1/1 | Batch 1571/1598 | Loss_cls: 0.089983 | Loss_SAG: 0.022057 | Loss: 0.101011
+Epoch 1/1 | Batch 1581/1598 | Loss_cls: 0.060741 | Loss_SAG: 0.020808 | Loss: 0.071145
+Epoch 1/1 | Batch 1591/1598 | Loss_cls: 0.069480 | Loss_SAG: 0.022431 | Loss: 0.080695
+Training for task 5 has started.
+[SPACE] refreshed prototypes: active_seen=600/600
+Epoch 1/1 | Batch 1/1616 | Loss_cls: 0.169120 | Loss_SAG: 0.000000 | Loss: 0.169120
+Epoch 1/1 | Batch 11/1616 | Loss_cls: 0.077681 | Loss_SAG: 0.002190 | Loss: 0.078776
+Epoch 1/1 | Batch 21/1616 | Loss_cls: 0.056179 | Loss_SAG: 0.004376 | Loss: 0.058367
+Epoch 1/1 | Batch 31/1616 | Loss_cls: 0.323885 | Loss_SAG: 0.005513 | Loss: 0.326642
+Epoch 1/1 | Batch 41/1616 | Loss_cls: 0.154143 | Loss_SAG: 0.005874 | Loss: 0.157080
+Epoch 1/1 | Batch 51/1616 | Loss_cls: 0.011280 | Loss_SAG: 0.008512 | Loss: 0.015536
+Epoch 1/1 | Batch 61/1616 | Loss_cls: 0.098967 | Loss_SAG: 0.007282 | Loss: 0.102608
+Epoch 1/1 | Batch 71/1616 | Loss_cls: 0.438780 | Loss_SAG: 0.008547 | Loss: 0.443053
+Epoch 1/1 | Batch 81/1616 | Loss_cls: 0.088912 | Loss_SAG: 0.008948 | Loss: 0.093386
+Epoch 1/1 | Batch 91/1616 | Loss_cls: 0.129654 | Loss_SAG: 0.009391 | Loss: 0.134349
+Epoch 1/1 | Batch 101/1616 | Loss_cls: 0.099312 | Loss_SAG: 0.008396 | Loss: 0.103510
+Epoch 1/1 | Batch 111/1616 | Loss_cls: 0.183147 | Loss_SAG: 0.010316 | Loss: 0.188305
+Epoch 1/1 | Batch 121/1616 | Loss_cls: 0.138554 | Loss_SAG: 0.011875 | Loss: 0.144492
+Epoch 1/1 | Batch 131/1616 | Loss_cls: 0.158117 | Loss_SAG: 0.011273 | Loss: 0.163753
+Epoch 1/1 | Batch 141/1616 | Loss_cls: 0.142262 | Loss_SAG: 0.011502 | Loss: 0.148013
+Epoch 1/1 | Batch 151/1616 | Loss_cls: 0.439338 | Loss_SAG: 0.011114 | Loss: 0.444895
+Epoch 1/1 | Batch 161/1616 | Loss_cls: 0.072020 | Loss_SAG: 0.011633 | Loss: 0.077836
+Epoch 1/1 | Batch 171/1616 | Loss_cls: 0.047096 | Loss_SAG: 0.012383 | Loss: 0.053288
+Epoch 1/1 | Batch 181/1616 | Loss_cls: 0.092696 | Loss_SAG: 0.015416 | Loss: 0.100404
+Epoch 1/1 | Batch 191/1616 | Loss_cls: 0.221891 | Loss_SAG: 0.012895 | Loss: 0.228339
+Epoch 1/1 | Batch 201/1616 | Loss_cls: 0.182570 | Loss_SAG: 0.013659 | Loss: 0.189400
+Epoch 1/1 | Batch 211/1616 | Loss_cls: 0.144384 | Loss_SAG: 0.014343 | Loss: 0.151555
+Epoch 1/1 | Batch 221/1616 | Loss_cls: 0.150267 | Loss_SAG: 0.012305 | Loss: 0.156419
+Epoch 1/1 | Batch 231/1616 | Loss_cls: 0.355680 | Loss_SAG: 0.013273 | Loss: 0.362317
+Epoch 1/1 | Batch 241/1616 | Loss_cls: 0.274620 | Loss_SAG: 0.014795 | Loss: 0.282017
+Epoch 1/1 | Batch 251/1616 | Loss_cls: 0.081583 | Loss_SAG: 0.016408 | Loss: 0.089787
+Epoch 1/1 | Batch 261/1616 | Loss_cls: 0.424142 | Loss_SAG: 0.015400 | Loss: 0.431842
+Epoch 1/1 | Batch 271/1616 | Loss_cls: 0.208760 | Loss_SAG: 0.014515 | Loss: 0.216018
+Epoch 1/1 | Batch 281/1616 | Loss_cls: 0.224794 | Loss_SAG: 0.013324 | Loss: 0.231456
+Epoch 1/1 | Batch 291/1616 | Loss_cls: 0.247334 | Loss_SAG: 0.014287 | Loss: 0.254478
+Epoch 1/1 | Batch 301/1616 | Loss_cls: 0.221365 | Loss_SAG: 0.015634 | Loss: 0.229182
+Epoch 1/1 | Batch 311/1616 | Loss_cls: 0.413587 | Loss_SAG: 0.013821 | Loss: 0.420497
+Epoch 1/1 | Batch 321/1616 | Loss_cls: 0.225018 | Loss_SAG: 0.012176 | Loss: 0.231106
+Epoch 1/1 | Batch 331/1616 | Loss_cls: 0.038799 | Loss_SAG: 0.013025 | Loss: 0.045312
+Epoch 1/1 | Batch 341/1616 | Loss_cls: 0.032837 | Loss_SAG: 0.012829 | Loss: 0.039251
+Epoch 1/1 | Batch 351/1616 | Loss_cls: 0.339941 | Loss_SAG: 0.013632 | Loss: 0.346757
+Epoch 1/1 | Batch 361/1616 | Loss_cls: 0.158277 | Loss_SAG: 0.012122 | Loss: 0.164338
+Epoch 1/1 | Batch 371/1616 | Loss_cls: 0.085341 | Loss_SAG: 0.013525 | Loss: 0.092103
+Epoch 1/1 | Batch 381/1616 | Loss_cls: 0.117434 | Loss_SAG: 0.016232 | Loss: 0.125551
+Epoch 1/1 | Batch 391/1616 | Loss_cls: 0.116922 | Loss_SAG: 0.015616 | Loss: 0.124730
+Epoch 1/1 | Batch 401/1616 | Loss_cls: 0.219828 | Loss_SAG: 0.014775 | Loss: 0.227216
+Epoch 1/1 | Batch 411/1616 | Loss_cls: 0.174775 | Loss_SAG: 0.015551 | Loss: 0.182550
+Epoch 1/1 | Batch 421/1616 | Loss_cls: 0.134693 | Loss_SAG: 0.016429 | Loss: 0.142908
+Epoch 1/1 | Batch 431/1616 | Loss_cls: 0.067821 | Loss_SAG: 0.014097 | Loss: 0.074869
+Epoch 1/1 | Batch 441/1616 | Loss_cls: 0.083754 | Loss_SAG: 0.015800 | Loss: 0.091654
+Epoch 1/1 | Batch 451/1616 | Loss_cls: 0.205382 | Loss_SAG: 0.015728 | Loss: 0.213246
+Epoch 1/1 | Batch 461/1616 | Loss_cls: 0.190320 | Loss_SAG: 0.014366 | Loss: 0.197503
+Epoch 1/1 | Batch 471/1616 | Loss_cls: 0.141024 | Loss_SAG: 0.015375 | Loss: 0.148712
+Epoch 1/1 | Batch 481/1616 | Loss_cls: 0.229385 | Loss_SAG: 0.017129 | Loss: 0.237950
+Epoch 1/1 | Batch 491/1616 | Loss_cls: 0.197880 | Loss_SAG: 0.016133 | Loss: 0.205947
+Epoch 1/1 | Batch 501/1616 | Loss_cls: 0.077935 | Loss_SAG: 0.019189 | Loss: 0.087529
+Epoch 1/1 | Batch 511/1616 | Loss_cls: 0.115342 | Loss_SAG: 0.018288 | Loss: 0.124486
+Epoch 1/1 | Batch 521/1616 | Loss_cls: 0.135769 | Loss_SAG: 0.015915 | Loss: 0.143726
+Epoch 1/1 | Batch 531/1616 | Loss_cls: 0.120418 | Loss_SAG: 0.018644 | Loss: 0.129740
+Epoch 1/1 | Batch 541/1616 | Loss_cls: 0.226840 | Loss_SAG: 0.018948 | Loss: 0.236314
+Epoch 1/1 | Batch 551/1616 | Loss_cls: 0.134274 | Loss_SAG: 0.018628 | Loss: 0.143588
+Epoch 1/1 | Batch 561/1616 | Loss_cls: 0.088959 | Loss_SAG: 0.017772 | Loss: 0.097845
+Epoch 1/1 | Batch 571/1616 | Loss_cls: 0.029571 | Loss_SAG: 0.016967 | Loss: 0.038054
+Epoch 1/1 | Batch 581/1616 | Loss_cls: 0.282137 | Loss_SAG: 0.013905 | Loss: 0.289089
+Epoch 1/1 | Batch 591/1616 | Loss_cls: 0.072276 | Loss_SAG: 0.015097 | Loss: 0.079825
+Epoch 1/1 | Batch 601/1616 | Loss_cls: 0.226917 | Loss_SAG: 0.013538 | Loss: 0.233686
+Epoch 1/1 | Batch 611/1616 | Loss_cls: 0.215133 | Loss_SAG: 0.015281 | Loss: 0.222773
+Epoch 1/1 | Batch 621/1616 | Loss_cls: 0.075678 | Loss_SAG: 0.017865 | Loss: 0.084610
+Epoch 1/1 | Batch 631/1616 | Loss_cls: 0.061369 | Loss_SAG: 0.015419 | Loss: 0.069079
+Epoch 1/1 | Batch 641/1616 | Loss_cls: 0.064544 | Loss_SAG: 0.014874 | Loss: 0.071981
+Epoch 1/1 | Batch 651/1616 | Loss_cls: 0.150183 | Loss_SAG: 0.014955 | Loss: 0.157660
+Epoch 1/1 | Batch 661/1616 | Loss_cls: 0.146718 | Loss_SAG: 0.016193 | Loss: 0.154815
+Epoch 1/1 | Batch 671/1616 | Loss_cls: 0.163817 | Loss_SAG: 0.017365 | Loss: 0.172500
+Epoch 1/1 | Batch 681/1616 | Loss_cls: 0.156943 | Loss_SAG: 0.015018 | Loss: 0.164452
+Epoch 1/1 | Batch 691/1616 | Loss_cls: 0.073538 | Loss_SAG: 0.014292 | Loss: 0.080684
+Epoch 1/1 | Batch 701/1616 | Loss_cls: 0.273790 | Loss_SAG: 0.016106 | Loss: 0.281843
+Epoch 1/1 | Batch 711/1616 | Loss_cls: 0.309059 | Loss_SAG: 0.017174 | Loss: 0.317646
+Epoch 1/1 | Batch 721/1616 | Loss_cls: 0.056025 | Loss_SAG: 0.014405 | Loss: 0.063228
+Epoch 1/1 | Batch 731/1616 | Loss_cls: 0.102603 | Loss_SAG: 0.015567 | Loss: 0.110386
+Epoch 1/1 | Batch 741/1616 | Loss_cls: 0.237504 | Loss_SAG: 0.017019 | Loss: 0.246013
+Epoch 1/1 | Batch 751/1616 | Loss_cls: 0.112173 | Loss_SAG: 0.018034 | Loss: 0.121190
+Epoch 1/1 | Batch 761/1616 | Loss_cls: 0.038565 | Loss_SAG: 0.016504 | Loss: 0.046817
+Epoch 1/1 | Batch 771/1616 | Loss_cls: 0.076292 | Loss_SAG: 0.016128 | Loss: 0.084356
+Epoch 1/1 | Batch 781/1616 | Loss_cls: 0.089794 | Loss_SAG: 0.016582 | Loss: 0.098086
+Epoch 1/1 | Batch 791/1616 | Loss_cls: 0.049444 | Loss_SAG: 0.018757 | Loss: 0.058822
+Epoch 1/1 | Batch 801/1616 | Loss_cls: 0.183947 | Loss_SAG: 0.018198 | Loss: 0.193046
+Epoch 1/1 | Batch 811/1616 | Loss_cls: 0.136366 | Loss_SAG: 0.020100 | Loss: 0.146416
+Epoch 1/1 | Batch 821/1616 | Loss_cls: 0.023783 | Loss_SAG: 0.018984 | Loss: 0.033275
+Epoch 1/1 | Batch 831/1616 | Loss_cls: 0.089134 | Loss_SAG: 0.017496 | Loss: 0.097882
+Epoch 1/1 | Batch 841/1616 | Loss_cls: 0.197792 | Loss_SAG: 0.015638 | Loss: 0.205611
+Epoch 1/1 | Batch 851/1616 | Loss_cls: 0.103442 | Loss_SAG: 0.018617 | Loss: 0.112751
+Epoch 1/1 | Batch 861/1616 | Loss_cls: 0.103140 | Loss_SAG: 0.017985 | Loss: 0.112133
+Epoch 1/1 | Batch 871/1616 | Loss_cls: 0.139103 | Loss_SAG: 0.017113 | Loss: 0.147660
+Epoch 1/1 | Batch 881/1616 | Loss_cls: 0.177910 | Loss_SAG: 0.017572 | Loss: 0.186696
+Epoch 1/1 | Batch 891/1616 | Loss_cls: 0.018983 | Loss_SAG: 0.020057 | Loss: 0.029011
+Epoch 1/1 | Batch 901/1616 | Loss_cls: 0.231614 | Loss_SAG: 0.022055 | Loss: 0.242642
+Epoch 1/1 | Batch 911/1616 | Loss_cls: 0.094431 | Loss_SAG: 0.018606 | Loss: 0.103734
+Epoch 1/1 | Batch 921/1616 | Loss_cls: 0.157453 | Loss_SAG: 0.017869 | Loss: 0.166387
+Epoch 1/1 | Batch 931/1616 | Loss_cls: 0.196501 | Loss_SAG: 0.017236 | Loss: 0.205119
+Epoch 1/1 | Batch 941/1616 | Loss_cls: 0.035399 | Loss_SAG: 0.021423 | Loss: 0.046110
+Epoch 1/1 | Batch 951/1616 | Loss_cls: 0.042524 | Loss_SAG: 0.022168 | Loss: 0.053607
+Epoch 1/1 | Batch 961/1616 | Loss_cls: 0.052896 | Loss_SAG: 0.020005 | Loss: 0.062899
+Epoch 1/1 | Batch 971/1616 | Loss_cls: 0.104333 | Loss_SAG: 0.016965 | Loss: 0.112816
+Epoch 1/1 | Batch 981/1616 | Loss_cls: 0.135088 | Loss_SAG: 0.017054 | Loss: 0.143615
+Epoch 1/1 | Batch 991/1616 | Loss_cls: 0.313475 | Loss_SAG: 0.018602 | Loss: 0.322776
+Epoch 1/1 | Batch 1001/1616 | Loss_cls: 0.078231 | Loss_SAG: 0.016175 | Loss: 0.086318
+Epoch 1/1 | Batch 1011/1616 | Loss_cls: 0.095403 | Loss_SAG: 0.018889 | Loss: 0.104848
+Epoch 1/1 | Batch 1021/1616 | Loss_cls: 0.094782 | Loss_SAG: 0.015501 | Loss: 0.102533
+Epoch 1/1 | Batch 1031/1616 | Loss_cls: 0.129765 | Loss_SAG: 0.018576 | Loss: 0.139053
+Epoch 1/1 | Batch 1041/1616 | Loss_cls: 0.029460 | Loss_SAG: 0.017487 | Loss: 0.038203
+Epoch 1/1 | Batch 1051/1616 | Loss_cls: 0.049139 | Loss_SAG: 0.020406 | Loss: 0.059342
+Epoch 1/1 | Batch 1061/1616 | Loss_cls: 0.060654 | Loss_SAG: 0.018025 | Loss: 0.069667
+Epoch 1/1 | Batch 1071/1616 | Loss_cls: 0.087010 | Loss_SAG: 0.019485 | Loss: 0.096752
+Epoch 1/1 | Batch 1081/1616 | Loss_cls: 0.027452 | Loss_SAG: 0.017563 | Loss: 0.036233
+Epoch 1/1 | Batch 1091/1616 | Loss_cls: 0.109827 | Loss_SAG: 0.017062 | Loss: 0.118358
+Epoch 1/1 | Batch 1101/1616 | Loss_cls: 0.118675 | Loss_SAG: 0.020523 | Loss: 0.128936
+Epoch 1/1 | Batch 1111/1616 | Loss_cls: 0.129148 | Loss_SAG: 0.016623 | Loss: 0.137460
+Epoch 1/1 | Batch 1121/1616 | Loss_cls: 0.030042 | Loss_SAG: 0.017838 | Loss: 0.038961
+Epoch 1/1 | Batch 1131/1616 | Loss_cls: 0.117365 | Loss_SAG: 0.019171 | Loss: 0.126951
+Epoch 1/1 | Batch 1141/1616 | Loss_cls: 0.187149 | Loss_SAG: 0.018427 | Loss: 0.196362
+Epoch 1/1 | Batch 1151/1616 | Loss_cls: 0.179328 | Loss_SAG: 0.024420 | Loss: 0.191538
+Epoch 1/1 | Batch 1161/1616 | Loss_cls: 0.058356 | Loss_SAG: 0.020080 | Loss: 0.068396
+Epoch 1/1 | Batch 1171/1616 | Loss_cls: 0.114865 | Loss_SAG: 0.020969 | Loss: 0.125350
+Epoch 1/1 | Batch 1181/1616 | Loss_cls: 0.055193 | Loss_SAG: 0.018484 | Loss: 0.064435
+Epoch 1/1 | Batch 1191/1616 | Loss_cls: 0.362082 | Loss_SAG: 0.016674 | Loss: 0.370419
+Epoch 1/1 | Batch 1201/1616 | Loss_cls: 0.196397 | Loss_SAG: 0.018623 | Loss: 0.205709
+Epoch 1/1 | Batch 1211/1616 | Loss_cls: 0.017721 | Loss_SAG: 0.016659 | Loss: 0.026050
+Epoch 1/1 | Batch 1221/1616 | Loss_cls: 0.251829 | Loss_SAG: 0.019431 | Loss: 0.261544
+Epoch 1/1 | Batch 1231/1616 | Loss_cls: 0.134706 | Loss_SAG: 0.019480 | Loss: 0.144446
+Epoch 1/1 | Batch 1241/1616 | Loss_cls: 0.193462 | Loss_SAG: 0.021826 | Loss: 0.204375
+Epoch 1/1 | Batch 1251/1616 | Loss_cls: 0.066046 | Loss_SAG: 0.019271 | Loss: 0.075682
+Epoch 1/1 | Batch 1261/1616 | Loss_cls: 0.093152 | Loss_SAG: 0.019921 | Loss: 0.103113
+Epoch 1/1 | Batch 1271/1616 | Loss_cls: 0.134576 | Loss_SAG: 0.019151 | Loss: 0.144151
+Epoch 1/1 | Batch 1281/1616 | Loss_cls: 0.095292 | Loss_SAG: 0.023143 | Loss: 0.106863
+Epoch 1/1 | Batch 1291/1616 | Loss_cls: 0.029310 | Loss_SAG: 0.022701 | Loss: 0.040660
+Epoch 1/1 | Batch 1301/1616 | Loss_cls: 0.104137 | Loss_SAG: 0.018202 | Loss: 0.113238
+Epoch 1/1 | Batch 1311/1616 | Loss_cls: 0.090512 | Loss_SAG: 0.019016 | Loss: 0.100020
+Epoch 1/1 | Batch 1321/1616 | Loss_cls: 0.117386 | Loss_SAG: 0.020592 | Loss: 0.127682
+Epoch 1/1 | Batch 1331/1616 | Loss_cls: 0.028502 | Loss_SAG: 0.020703 | Loss: 0.038853
+Epoch 1/1 | Batch 1341/1616 | Loss_cls: 0.173893 | Loss_SAG: 0.023472 | Loss: 0.185629
+Epoch 1/1 | Batch 1351/1616 | Loss_cls: 0.026046 | Loss_SAG: 0.020104 | Loss: 0.036097
+Epoch 1/1 | Batch 1361/1616 | Loss_cls: 0.104087 | Loss_SAG: 0.020672 | Loss: 0.114423
+Epoch 1/1 | Batch 1371/1616 | Loss_cls: 0.109555 | Loss_SAG: 0.021776 | Loss: 0.120443
+Epoch 1/1 | Batch 1381/1616 | Loss_cls: 0.083978 | Loss_SAG: 0.022252 | Loss: 0.095104
+Epoch 1/1 | Batch 1391/1616 | Loss_cls: 0.041999 | Loss_SAG: 0.020190 | Loss: 0.052095
+Epoch 1/1 | Batch 1401/1616 | Loss_cls: 0.078159 | Loss_SAG: 0.020737 | Loss: 0.088527
+Epoch 1/1 | Batch 1411/1616 | Loss_cls: 0.222037 | Loss_SAG: 0.020129 | Loss: 0.232102
+Epoch 1/1 | Batch 1421/1616 | Loss_cls: 0.199878 | Loss_SAG: 0.020910 | Loss: 0.210333
+Epoch 1/1 | Batch 1431/1616 | Loss_cls: 0.027245 | Loss_SAG: 0.019941 | Loss: 0.037215
+Epoch 1/1 | Batch 1441/1616 | Loss_cls: 0.052543 | Loss_SAG: 0.021849 | Loss: 0.063468
+Epoch 1/1 | Batch 1451/1616 | Loss_cls: 0.171630 | Loss_SAG: 0.021905 | Loss: 0.182583
+Epoch 1/1 | Batch 1461/1616 | Loss_cls: 0.090784 | Loss_SAG: 0.019973 | Loss: 0.100770
+Epoch 1/1 | Batch 1471/1616 | Loss_cls: 0.078877 | Loss_SAG: 0.022519 | Loss: 0.090137
+Epoch 1/1 | Batch 1481/1616 | Loss_cls: 0.055780 | Loss_SAG: 0.019647 | Loss: 0.065603
+Epoch 1/1 | Batch 1491/1616 | Loss_cls: 0.048502 | Loss_SAG: 0.016647 | Loss: 0.056826
+Epoch 1/1 | Batch 1501/1616 | Loss_cls: 0.065459 | Loss_SAG: 0.018355 | Loss: 0.074637
+Epoch 1/1 | Batch 1511/1616 | Loss_cls: 0.019850 | Loss_SAG: 0.021585 | Loss: 0.030642
+Epoch 1/1 | Batch 1521/1616 | Loss_cls: 0.117719 | Loss_SAG: 0.019316 | Loss: 0.127376
+Epoch 1/1 | Batch 1531/1616 | Loss_cls: 0.058544 | Loss_SAG: 0.023743 | Loss: 0.070415
+Epoch 1/1 | Batch 1541/1616 | Loss_cls: 0.088593 | Loss_SAG: 0.023937 | Loss: 0.100562
+Epoch 1/1 | Batch 1551/1616 | Loss_cls: 0.089500 | Loss_SAG: 0.024188 | Loss: 0.101594
+Epoch 1/1 | Batch 1561/1616 | Loss_cls: 0.069152 | Loss_SAG: 0.022776 | Loss: 0.080540
+Epoch 1/1 | Batch 1571/1616 | Loss_cls: 0.131829 | Loss_SAG: 0.027117 | Loss: 0.145388
+Epoch 1/1 | Batch 1581/1616 | Loss_cls: 0.036123 | Loss_SAG: 0.023491 | Loss: 0.047869
+Epoch 1/1 | Batch 1591/1616 | Loss_cls: 0.534969 | Loss_SAG: 0.022843 | Loss: 0.546390
+Epoch 1/1 | Batch 1601/1616 | Loss_cls: 0.158331 | Loss_SAG: 0.020505 | Loss: 0.168583
+Epoch 1/1 | Batch 1611/1616 | Loss_cls: 0.171135 | Loss_SAG: 0.021770 | Loss: 0.182020
+Training for task 6 has started.
+[SPACE] refreshed prototypes: active_seen=700/700
+Epoch 1/1 | Batch 1/1593 | Loss_cls: 0.250158 | Loss_SAG: 0.000000 | Loss: 0.250158
+Epoch 1/1 | Batch 11/1593 | Loss_cls: 0.304538 | Loss_SAG: 0.002375 | Loss: 0.305725
+Epoch 1/1 | Batch 21/1593 | Loss_cls: 0.142071 | Loss_SAG: 0.004861 | Loss: 0.144501
+Epoch 1/1 | Batch 31/1593 | Loss_cls: 0.239889 | Loss_SAG: 0.004977 | Loss: 0.242377
+Epoch 1/1 | Batch 41/1593 | Loss_cls: 0.166051 | Loss_SAG: 0.005065 | Loss: 0.168584
+Epoch 1/1 | Batch 51/1593 | Loss_cls: 0.124713 | Loss_SAG: 0.005376 | Loss: 0.127401
+Epoch 1/1 | Batch 61/1593 | Loss_cls: 0.104154 | Loss_SAG: 0.005592 | Loss: 0.106950
+Epoch 1/1 | Batch 71/1593 | Loss_cls: 0.204350 | Loss_SAG: 0.005658 | Loss: 0.207179
+Epoch 1/1 | Batch 81/1593 | Loss_cls: 0.341430 | Loss_SAG: 0.006799 | Loss: 0.344829
+Epoch 1/1 | Batch 91/1593 | Loss_cls: 0.081007 | Loss_SAG: 0.007115 | Loss: 0.084565
+Epoch 1/1 | Batch 101/1593 | Loss_cls: 0.254980 | Loss_SAG: 0.007129 | Loss: 0.258544
+Epoch 1/1 | Batch 111/1593 | Loss_cls: 0.320213 | Loss_SAG: 0.008020 | Loss: 0.324223
+Epoch 1/1 | Batch 121/1593 | Loss_cls: 0.190573 | Loss_SAG: 0.009471 | Loss: 0.195309
+Epoch 1/1 | Batch 131/1593 | Loss_cls: 0.095960 | Loss_SAG: 0.009241 | Loss: 0.100581
+Epoch 1/1 | Batch 141/1593 | Loss_cls: 0.148559 | Loss_SAG: 0.010171 | Loss: 0.153645
+Epoch 1/1 | Batch 151/1593 | Loss_cls: 0.143652 | Loss_SAG: 0.008722 | Loss: 0.148013
+Epoch 1/1 | Batch 161/1593 | Loss_cls: 0.019391 | Loss_SAG: 0.009763 | Loss: 0.024273
+Epoch 1/1 | Batch 171/1593 | Loss_cls: 0.112468 | Loss_SAG: 0.010648 | Loss: 0.117791
+Epoch 1/1 | Batch 181/1593 | Loss_cls: 0.243371 | Loss_SAG: 0.010477 | Loss: 0.248610
+Epoch 1/1 | Batch 191/1593 | Loss_cls: 0.154902 | Loss_SAG: 0.010035 | Loss: 0.159919
+Epoch 1/1 | Batch 201/1593 | Loss_cls: 0.074159 | Loss_SAG: 0.009849 | Loss: 0.079083
+Epoch 1/1 | Batch 211/1593 | Loss_cls: 0.220212 | Loss_SAG: 0.011098 | Loss: 0.225761
+Epoch 1/1 | Batch 221/1593 | Loss_cls: 0.164272 | Loss_SAG: 0.009220 | Loss: 0.168882
+Epoch 1/1 | Batch 231/1593 | Loss_cls: 0.152852 | Loss_SAG: 0.009736 | Loss: 0.157720
+Epoch 1/1 | Batch 241/1593 | Loss_cls: 0.060650 | Loss_SAG: 0.010322 | Loss: 0.065811
+Epoch 1/1 | Batch 251/1593 | Loss_cls: 0.125424 | Loss_SAG: 0.011123 | Loss: 0.130986
+Epoch 1/1 | Batch 261/1593 | Loss_cls: 0.155045 | Loss_SAG: 0.010550 | Loss: 0.160320
+Epoch 1/1 | Batch 271/1593 | Loss_cls: 0.061618 | Loss_SAG: 0.009413 | Loss: 0.066325
+Epoch 1/1 | Batch 281/1593 | Loss_cls: 0.068583 | Loss_SAG: 0.010554 | Loss: 0.073860
+Epoch 1/1 | Batch 291/1593 | Loss_cls: 0.197633 | Loss_SAG: 0.011026 | Loss: 0.203146
+Epoch 1/1 | Batch 301/1593 | Loss_cls: 0.122679 | Loss_SAG: 0.011619 | Loss: 0.128489
+Epoch 1/1 | Batch 311/1593 | Loss_cls: 0.102586 | Loss_SAG: 0.010452 | Loss: 0.107812
+Epoch 1/1 | Batch 321/1593 | Loss_cls: 0.089118 | Loss_SAG: 0.012023 | Loss: 0.095130
+Epoch 1/1 | Batch 331/1593 | Loss_cls: 0.195137 | Loss_SAG: 0.012454 | Loss: 0.201364
+Epoch 1/1 | Batch 341/1593 | Loss_cls: 0.127643 | Loss_SAG: 0.012714 | Loss: 0.134000
+Epoch 1/1 | Batch 351/1593 | Loss_cls: 0.168693 | Loss_SAG: 0.013077 | Loss: 0.175231
+Epoch 1/1 | Batch 361/1593 | Loss_cls: 0.238928 | Loss_SAG: 0.013623 | Loss: 0.245740
+Epoch 1/1 | Batch 371/1593 | Loss_cls: 0.264493 | Loss_SAG: 0.012553 | Loss: 0.270770
+Epoch 1/1 | Batch 381/1593 | Loss_cls: 0.187954 | Loss_SAG: 0.011247 | Loss: 0.193577
+Epoch 1/1 | Batch 391/1593 | Loss_cls: 0.087290 | Loss_SAG: 0.012773 | Loss: 0.093677
+Epoch 1/1 | Batch 401/1593 | Loss_cls: 0.291879 | Loss_SAG: 0.012393 | Loss: 0.298075
+Epoch 1/1 | Batch 411/1593 | Loss_cls: 0.062616 | Loss_SAG: 0.013121 | Loss: 0.069176
+Epoch 1/1 | Batch 421/1593 | Loss_cls: 0.091869 | Loss_SAG: 0.015547 | Loss: 0.099642
+Epoch 1/1 | Batch 431/1593 | Loss_cls: 0.082610 | Loss_SAG: 0.015578 | Loss: 0.090400
+Epoch 1/1 | Batch 441/1593 | Loss_cls: 0.223038 | Loss_SAG: 0.015272 | Loss: 0.230674
+Epoch 1/1 | Batch 451/1593 | Loss_cls: 0.086484 | Loss_SAG: 0.015691 | Loss: 0.094330
+Epoch 1/1 | Batch 461/1593 | Loss_cls: 0.191003 | Loss_SAG: 0.016328 | Loss: 0.199167
+Epoch 1/1 | Batch 471/1593 | Loss_cls: 0.013967 | Loss_SAG: 0.016024 | Loss: 0.021979
+Epoch 1/1 | Batch 481/1593 | Loss_cls: 0.113386 | Loss_SAG: 0.013603 | Loss: 0.120188
+Epoch 1/1 | Batch 491/1593 | Loss_cls: 0.119206 | Loss_SAG: 0.015666 | Loss: 0.127039
+Epoch 1/1 | Batch 501/1593 | Loss_cls: 0.260136 | Loss_SAG: 0.015755 | Loss: 0.268013
+Epoch 1/1 | Batch 511/1593 | Loss_cls: 0.035160 | Loss_SAG: 0.016063 | Loss: 0.043192
+Epoch 1/1 | Batch 521/1593 | Loss_cls: 0.108084 | Loss_SAG: 0.016886 | Loss: 0.116527
+Epoch 1/1 | Batch 531/1593 | Loss_cls: 0.097978 | Loss_SAG: 0.017563 | Loss: 0.106759
+Epoch 1/1 | Batch 541/1593 | Loss_cls: 0.089236 | Loss_SAG: 0.015901 | Loss: 0.097186
+Epoch 1/1 | Batch 551/1593 | Loss_cls: 0.325628 | Loss_SAG: 0.015096 | Loss: 0.333176
+Epoch 1/1 | Batch 561/1593 | Loss_cls: 0.056177 | Loss_SAG: 0.013454 | Loss: 0.062904
+Epoch 1/1 | Batch 571/1593 | Loss_cls: 0.073551 | Loss_SAG: 0.013673 | Loss: 0.080388
+Epoch 1/1 | Batch 581/1593 | Loss_cls: 0.031530 | Loss_SAG: 0.013247 | Loss: 0.038154
+Epoch 1/1 | Batch 591/1593 | Loss_cls: 0.190313 | Loss_SAG: 0.014729 | Loss: 0.197677
+Epoch 1/1 | Batch 601/1593 | Loss_cls: 0.021642 | Loss_SAG: 0.018088 | Loss: 0.030686
+Epoch 1/1 | Batch 611/1593 | Loss_cls: 0.050515 | Loss_SAG: 0.014513 | Loss: 0.057772
+Epoch 1/1 | Batch 621/1593 | Loss_cls: 0.248533 | Loss_SAG: 0.015223 | Loss: 0.256144
+Epoch 1/1 | Batch 631/1593 | Loss_cls: 0.027419 | Loss_SAG: 0.015322 | Loss: 0.035081
+Epoch 1/1 | Batch 641/1593 | Loss_cls: 0.144469 | Loss_SAG: 0.014790 | Loss: 0.151865
+Epoch 1/1 | Batch 651/1593 | Loss_cls: 0.088204 | Loss_SAG: 0.012994 | Loss: 0.094701
+Epoch 1/1 | Batch 661/1593 | Loss_cls: 0.097710 | Loss_SAG: 0.013621 | Loss: 0.104520
+Epoch 1/1 | Batch 671/1593 | Loss_cls: 0.053014 | Loss_SAG: 0.013899 | Loss: 0.059964
+Epoch 1/1 | Batch 681/1593 | Loss_cls: 0.063983 | Loss_SAG: 0.014054 | Loss: 0.071011
+Epoch 1/1 | Batch 691/1593 | Loss_cls: 0.148983 | Loss_SAG: 0.016381 | Loss: 0.157174
+Epoch 1/1 | Batch 701/1593 | Loss_cls: 0.087103 | Loss_SAG: 0.013634 | Loss: 0.093920
+Epoch 1/1 | Batch 711/1593 | Loss_cls: 0.241670 | Loss_SAG: 0.014300 | Loss: 0.248820
+Epoch 1/1 | Batch 721/1593 | Loss_cls: 0.060173 | Loss_SAG: 0.013742 | Loss: 0.067043
+Epoch 1/1 | Batch 731/1593 | Loss_cls: 0.411305 | Loss_SAG: 0.014945 | Loss: 0.418777
+Epoch 1/1 | Batch 741/1593 | Loss_cls: 0.203106 | Loss_SAG: 0.015289 | Loss: 0.210751
+Epoch 1/1 | Batch 751/1593 | Loss_cls: 0.052641 | Loss_SAG: 0.015170 | Loss: 0.060226
+Epoch 1/1 | Batch 761/1593 | Loss_cls: 0.035241 | Loss_SAG: 0.014697 | Loss: 0.042589
+Epoch 1/1 | Batch 771/1593 | Loss_cls: 0.247300 | Loss_SAG: 0.015459 | Loss: 0.255030
+Epoch 1/1 | Batch 781/1593 | Loss_cls: 0.133243 | Loss_SAG: 0.014478 | Loss: 0.140482
+Epoch 1/1 | Batch 791/1593 | Loss_cls: 0.399071 | Loss_SAG: 0.013696 | Loss: 0.405919
+Epoch 1/1 | Batch 801/1593 | Loss_cls: 0.163412 | Loss_SAG: 0.015260 | Loss: 0.171042
+Epoch 1/1 | Batch 811/1593 | Loss_cls: 0.124037 | Loss_SAG: 0.016339 | Loss: 0.132206
+Epoch 1/1 | Batch 821/1593 | Loss_cls: 0.066090 | Loss_SAG: 0.017689 | Loss: 0.074935
+Epoch 1/1 | Batch 831/1593 | Loss_cls: 0.106301 | Loss_SAG: 0.015131 | Loss: 0.113866
+Epoch 1/1 | Batch 841/1593 | Loss_cls: 0.077465 | Loss_SAG: 0.015210 | Loss: 0.085070
+Epoch 1/1 | Batch 851/1593 | Loss_cls: 0.116100 | Loss_SAG: 0.015546 | Loss: 0.123873
+Epoch 1/1 | Batch 861/1593 | Loss_cls: 0.105830 | Loss_SAG: 0.015452 | Loss: 0.113556
+Epoch 1/1 | Batch 871/1593 | Loss_cls: 0.179176 | Loss_SAG: 0.014179 | Loss: 0.186265
+Epoch 1/1 | Batch 881/1593 | Loss_cls: 0.114260 | Loss_SAG: 0.015021 | Loss: 0.121770
+Epoch 1/1 | Batch 891/1593 | Loss_cls: 0.028982 | Loss_SAG: 0.013529 | Loss: 0.035746
+Epoch 1/1 | Batch 901/1593 | Loss_cls: 0.039032 | Loss_SAG: 0.012961 | Loss: 0.045512
+Epoch 1/1 | Batch 911/1593 | Loss_cls: 0.131050 | Loss_SAG: 0.012676 | Loss: 0.137388
+Epoch 1/1 | Batch 921/1593 | Loss_cls: 0.116238 | Loss_SAG: 0.014653 | Loss: 0.123565
+Epoch 1/1 | Batch 931/1593 | Loss_cls: 0.112608 | Loss_SAG: 0.015348 | Loss: 0.120282
+Epoch 1/1 | Batch 941/1593 | Loss_cls: 0.215549 | Loss_SAG: 0.014220 | Loss: 0.222659
+Epoch 1/1 | Batch 951/1593 | Loss_cls: 0.218411 | Loss_SAG: 0.018150 | Loss: 0.227486
+Epoch 1/1 | Batch 961/1593 | Loss_cls: 0.144049 | Loss_SAG: 0.016538 | Loss: 0.152318
+Epoch 1/1 | Batch 971/1593 | Loss_cls: 0.233562 | Loss_SAG: 0.015795 | Loss: 0.241460
+Epoch 1/1 | Batch 981/1593 | Loss_cls: 0.068251 | Loss_SAG: 0.015489 | Loss: 0.075996
+Epoch 1/1 | Batch 991/1593 | Loss_cls: 0.169991 | Loss_SAG: 0.016413 | Loss: 0.178198
+Epoch 1/1 | Batch 1001/1593 | Loss_cls: 0.076023 | Loss_SAG: 0.016784 | Loss: 0.084414
+Epoch 1/1 | Batch 1011/1593 | Loss_cls: 0.227023 | Loss_SAG: 0.017758 | Loss: 0.235902
+Epoch 1/1 | Batch 1021/1593 | Loss_cls: 0.280498 | Loss_SAG: 0.014001 | Loss: 0.287499
+Epoch 1/1 | Batch 1031/1593 | Loss_cls: 0.240532 | Loss_SAG: 0.016057 | Loss: 0.248561
+Epoch 1/1 | Batch 1041/1593 | Loss_cls: 0.152913 | Loss_SAG: 0.015185 | Loss: 0.160506
+Epoch 1/1 | Batch 1051/1593 | Loss_cls: 0.049450 | Loss_SAG: 0.016447 | Loss: 0.057674
+Epoch 1/1 | Batch 1061/1593 | Loss_cls: 0.309864 | Loss_SAG: 0.014717 | Loss: 0.317223
+Epoch 1/1 | Batch 1071/1593 | Loss_cls: 0.100382 | Loss_SAG: 0.014223 | Loss: 0.107494
+Epoch 1/1 | Batch 1081/1593 | Loss_cls: 0.162582 | Loss_SAG: 0.013557 | Loss: 0.169360
+Epoch 1/1 | Batch 1091/1593 | Loss_cls: 0.228593 | Loss_SAG: 0.013435 | Loss: 0.235311
+Epoch 1/1 | Batch 1101/1593 | Loss_cls: 0.108228 | Loss_SAG: 0.014805 | Loss: 0.115630
+Epoch 1/1 | Batch 1111/1593 | Loss_cls: 0.093551 | Loss_SAG: 0.019079 | Loss: 0.103090
+Epoch 1/1 | Batch 1121/1593 | Loss_cls: 0.284541 | Loss_SAG: 0.017836 | Loss: 0.293458
+Epoch 1/1 | Batch 1131/1593 | Loss_cls: 0.207749 | Loss_SAG: 0.017583 | Loss: 0.216541
+Epoch 1/1 | Batch 1141/1593 | Loss_cls: 0.399796 | Loss_SAG: 0.015890 | Loss: 0.407741
+Epoch 1/1 | Batch 1151/1593 | Loss_cls: 0.104436 | Loss_SAG: 0.015332 | Loss: 0.112102
+Epoch 1/1 | Batch 1161/1593 | Loss_cls: 0.146843 | Loss_SAG: 0.014473 | Loss: 0.154079
+Epoch 1/1 | Batch 1171/1593 | Loss_cls: 0.249471 | Loss_SAG: 0.016312 | Loss: 0.257627
+Epoch 1/1 | Batch 1181/1593 | Loss_cls: 0.146591 | Loss_SAG: 0.019963 | Loss: 0.156572
+Epoch 1/1 | Batch 1191/1593 | Loss_cls: 0.137810 | Loss_SAG: 0.017830 | Loss: 0.146725
+Epoch 1/1 | Batch 1201/1593 | Loss_cls: 0.101799 | Loss_SAG: 0.016169 | Loss: 0.109883
+Epoch 1/1 | Batch 1211/1593 | Loss_cls: 0.097663 | Loss_SAG: 0.017231 | Loss: 0.106279
+Epoch 1/1 | Batch 1221/1593 | Loss_cls: 0.068484 | Loss_SAG: 0.015502 | Loss: 0.076235
+Epoch 1/1 | Batch 1231/1593 | Loss_cls: 0.123697 | Loss_SAG: 0.015366 | Loss: 0.131380
+Epoch 1/1 | Batch 1241/1593 | Loss_cls: 0.051508 | Loss_SAG: 0.015540 | Loss: 0.059278
+Epoch 1/1 | Batch 1251/1593 | Loss_cls: 0.357075 | Loss_SAG: 0.020032 | Loss: 0.367091
+Epoch 1/1 | Batch 1261/1593 | Loss_cls: 0.031047 | Loss_SAG: 0.016968 | Loss: 0.039531
+Epoch 1/1 | Batch 1271/1593 | Loss_cls: 0.062843 | Loss_SAG: 0.015179 | Loss: 0.070432
+Epoch 1/1 | Batch 1281/1593 | Loss_cls: 0.193469 | Loss_SAG: 0.017038 | Loss: 0.201988
+Epoch 1/1 | Batch 1291/1593 | Loss_cls: 0.191342 | Loss_SAG: 0.018149 | Loss: 0.200416
+Epoch 1/1 | Batch 1301/1593 | Loss_cls: 0.054569 | Loss_SAG: 0.018144 | Loss: 0.063641
+Epoch 1/1 | Batch 1311/1593 | Loss_cls: 0.049601 | Loss_SAG: 0.014786 | Loss: 0.056994
+Epoch 1/1 | Batch 1321/1593 | Loss_cls: 0.043501 | Loss_SAG: 0.015524 | Loss: 0.051263
+Epoch 1/1 | Batch 1331/1593 | Loss_cls: 0.147995 | Loss_SAG: 0.017364 | Loss: 0.156677
+Epoch 1/1 | Batch 1341/1593 | Loss_cls: 0.185445 | Loss_SAG: 0.016566 | Loss: 0.193728
+Epoch 1/1 | Batch 1351/1593 | Loss_cls: 0.220276 | Loss_SAG: 0.017379 | Loss: 0.228965
+Epoch 1/1 | Batch 1361/1593 | Loss_cls: 0.207279 | Loss_SAG: 0.017179 | Loss: 0.215869
+Epoch 1/1 | Batch 1371/1593 | Loss_cls: 0.059770 | Loss_SAG: 0.016746 | Loss: 0.068143
+Epoch 1/1 | Batch 1381/1593 | Loss_cls: 0.177408 | Loss_SAG: 0.014397 | Loss: 0.184607
+Epoch 1/1 | Batch 1391/1593 | Loss_cls: 0.149076 | Loss_SAG: 0.016125 | Loss: 0.157138
+Epoch 1/1 | Batch 1401/1593 | Loss_cls: 0.021235 | Loss_SAG: 0.015652 | Loss: 0.029061
+Epoch 1/1 | Batch 1411/1593 | Loss_cls: 0.109368 | Loss_SAG: 0.016658 | Loss: 0.117697
+Epoch 1/1 | Batch 1421/1593 | Loss_cls: 0.169717 | Loss_SAG: 0.016638 | Loss: 0.178036
+Epoch 1/1 | Batch 1431/1593 | Loss_cls: 0.173675 | Loss_SAG: 0.015981 | Loss: 0.181666
+Epoch 1/1 | Batch 1441/1593 | Loss_cls: 0.176678 | Loss_SAG: 0.015067 | Loss: 0.184211
+Epoch 1/1 | Batch 1451/1593 | Loss_cls: 0.184489 | Loss_SAG: 0.017687 | Loss: 0.193333
+Epoch 1/1 | Batch 1461/1593 | Loss_cls: 0.128491 | Loss_SAG: 0.013503 | Loss: 0.135243
+Epoch 1/1 | Batch 1471/1593 | Loss_cls: 0.021629 | Loss_SAG: 0.014683 | Loss: 0.028970
+Epoch 1/1 | Batch 1481/1593 | Loss_cls: 0.072058 | Loss_SAG: 0.016317 | Loss: 0.080217
+Epoch 1/1 | Batch 1491/1593 | Loss_cls: 0.219578 | Loss_SAG: 0.013682 | Loss: 0.226419
+Epoch 1/1 | Batch 1501/1593 | Loss_cls: 0.035466 | Loss_SAG: 0.016166 | Loss: 0.043549
+Epoch 1/1 | Batch 1511/1593 | Loss_cls: 0.316308 | Loss_SAG: 0.015849 | Loss: 0.324232
+Epoch 1/1 | Batch 1521/1593 | Loss_cls: 0.017782 | Loss_SAG: 0.015305 | Loss: 0.025435
+Epoch 1/1 | Batch 1531/1593 | Loss_cls: 0.064883 | Loss_SAG: 0.015502 | Loss: 0.072634
+Epoch 1/1 | Batch 1541/1593 | Loss_cls: 0.238870 | Loss_SAG: 0.019062 | Loss: 0.248401
+Epoch 1/1 | Batch 1551/1593 | Loss_cls: 0.149062 | Loss_SAG: 0.019294 | Loss: 0.158709
+Epoch 1/1 | Batch 1561/1593 | Loss_cls: 0.242910 | Loss_SAG: 0.016327 | Loss: 0.251074
+Epoch 1/1 | Batch 1571/1593 | Loss_cls: 0.207619 | Loss_SAG: 0.015475 | Loss: 0.215357
+Epoch 1/1 | Batch 1581/1593 | Loss_cls: 0.137539 | Loss_SAG: 0.018643 | Loss: 0.146861
+Epoch 1/1 | Batch 1591/1593 | Loss_cls: 0.029727 | Loss_SAG: 0.016622 | Loss: 0.038038
+Training for task 7 has started.
+[SPACE] refreshed prototypes: active_seen=800/800
+Epoch 1/1 | Batch 1/1603 | Loss_cls: 0.360297 | Loss_SAG: 0.000000 | Loss: 0.360297
+Epoch 1/1 | Batch 11/1603 | Loss_cls: 0.065128 | Loss_SAG: 0.004736 | Loss: 0.067496
+Epoch 1/1 | Batch 21/1603 | Loss_cls: 0.019253 | Loss_SAG: 0.004678 | Loss: 0.021591
+Epoch 1/1 | Batch 31/1603 | Loss_cls: 0.145926 | Loss_SAG: 0.005651 | Loss: 0.148751
+Epoch 1/1 | Batch 41/1603 | Loss_cls: 0.096447 | Loss_SAG: 0.005480 | Loss: 0.099187
+Epoch 1/1 | Batch 51/1603 | Loss_cls: 0.057197 | Loss_SAG: 0.005666 | Loss: 0.060030
+Epoch 1/1 | Batch 61/1603 | Loss_cls: 0.179630 | Loss_SAG: 0.005788 | Loss: 0.182523
+Epoch 1/1 | Batch 71/1603 | Loss_cls: 0.061073 | Loss_SAG: 0.007794 | Loss: 0.064970
+Epoch 1/1 | Batch 81/1603 | Loss_cls: 0.009280 | Loss_SAG: 0.007413 | Loss: 0.012987
+Epoch 1/1 | Batch 91/1603 | Loss_cls: 0.044682 | Loss_SAG: 0.007331 | Loss: 0.048348
+Epoch 1/1 | Batch 101/1603 | Loss_cls: 0.273111 | Loss_SAG: 0.007640 | Loss: 0.276931
+Epoch 1/1 | Batch 111/1603 | Loss_cls: 0.065806 | Loss_SAG: 0.007941 | Loss: 0.069777
+Epoch 1/1 | Batch 121/1603 | Loss_cls: 0.045223 | Loss_SAG: 0.007526 | Loss: 0.048986
+Epoch 1/1 | Batch 131/1603 | Loss_cls: 0.181715 | Loss_SAG: 0.009925 | Loss: 0.186678
+Epoch 1/1 | Batch 141/1603 | Loss_cls: 0.052967 | Loss_SAG: 0.010122 | Loss: 0.058028
+Epoch 1/1 | Batch 151/1603 | Loss_cls: 0.062937 | Loss_SAG: 0.008535 | Loss: 0.067205
+Epoch 1/1 | Batch 161/1603 | Loss_cls: 0.080997 | Loss_SAG: 0.009548 | Loss: 0.085771
+Epoch 1/1 | Batch 171/1603 | Loss_cls: 0.083086 | Loss_SAG: 0.009029 | Loss: 0.087600
+Epoch 1/1 | Batch 181/1603 | Loss_cls: 0.018505 | Loss_SAG: 0.010666 | Loss: 0.023838
+Epoch 1/1 | Batch 191/1603 | Loss_cls: 0.033802 | Loss_SAG: 0.010711 | Loss: 0.039158
+Epoch 1/1 | Batch 201/1603 | Loss_cls: 0.110116 | Loss_SAG: 0.012612 | Loss: 0.116422
+Epoch 1/1 | Batch 211/1603 | Loss_cls: 0.031276 | Loss_SAG: 0.011291 | Loss: 0.036922
+Epoch 1/1 | Batch 221/1603 | Loss_cls: 0.049178 | Loss_SAG: 0.010628 | Loss: 0.054492
+Epoch 1/1 | Batch 231/1603 | Loss_cls: 0.324092 | Loss_SAG: 0.011614 | Loss: 0.329899
+Epoch 1/1 | Batch 241/1603 | Loss_cls: 0.017176 | Loss_SAG: 0.010566 | Loss: 0.022459
+Epoch 1/1 | Batch 251/1603 | Loss_cls: 0.094479 | Loss_SAG: 0.011467 | Loss: 0.100212
+Epoch 1/1 | Batch 261/1603 | Loss_cls: 0.158043 | Loss_SAG: 0.012149 | Loss: 0.164117
+Epoch 1/1 | Batch 271/1603 | Loss_cls: 0.053121 | Loss_SAG: 0.014555 | Loss: 0.060398
+Epoch 1/1 | Batch 281/1603 | Loss_cls: 0.275632 | Loss_SAG: 0.012255 | Loss: 0.281759
+Epoch 1/1 | Batch 291/1603 | Loss_cls: 0.055892 | Loss_SAG: 0.010421 | Loss: 0.061102
+Epoch 1/1 | Batch 301/1603 | Loss_cls: 0.179094 | Loss_SAG: 0.011849 | Loss: 0.185018
+Epoch 1/1 | Batch 311/1603 | Loss_cls: 0.138530 | Loss_SAG: 0.015552 | Loss: 0.146306
+Epoch 1/1 | Batch 321/1603 | Loss_cls: 0.003883 | Loss_SAG: 0.016523 | Loss: 0.012145
+Epoch 1/1 | Batch 331/1603 | Loss_cls: 0.152455 | Loss_SAG: 0.014657 | Loss: 0.159784
+Epoch 1/1 | Batch 341/1603 | Loss_cls: 0.369611 | Loss_SAG: 0.016341 | Loss: 0.377782
+Epoch 1/1 | Batch 351/1603 | Loss_cls: 0.286597 | Loss_SAG: 0.015453 | Loss: 0.294324
+Epoch 1/1 | Batch 361/1603 | Loss_cls: 0.120853 | Loss_SAG: 0.011221 | Loss: 0.126464
+Epoch 1/1 | Batch 371/1603 | Loss_cls: 0.024549 | Loss_SAG: 0.013391 | Loss: 0.031245
+Epoch 1/1 | Batch 381/1603 | Loss_cls: 0.073631 | Loss_SAG: 0.014007 | Loss: 0.080635
+Epoch 1/1 | Batch 391/1603 | Loss_cls: 0.061830 | Loss_SAG: 0.012813 | Loss: 0.068237
+Epoch 1/1 | Batch 401/1603 | Loss_cls: 0.204454 | Loss_SAG: 0.013096 | Loss: 0.211002
+Epoch 1/1 | Batch 411/1603 | Loss_cls: 0.061345 | Loss_SAG: 0.013614 | Loss: 0.068152
+Epoch 1/1 | Batch 421/1603 | Loss_cls: 0.111075 | Loss_SAG: 0.015751 | Loss: 0.118950
+Epoch 1/1 | Batch 431/1603 | Loss_cls: 0.039095 | Loss_SAG: 0.014033 | Loss: 0.046111
+Epoch 1/1 | Batch 441/1603 | Loss_cls: 0.074629 | Loss_SAG: 0.014025 | Loss: 0.081641
+Epoch 1/1 | Batch 451/1603 | Loss_cls: 0.172249 | Loss_SAG: 0.017914 | Loss: 0.181206
+Epoch 1/1 | Batch 461/1603 | Loss_cls: 0.061375 | Loss_SAG: 0.016337 | Loss: 0.069543
+Epoch 1/1 | Batch 471/1603 | Loss_cls: 0.203050 | Loss_SAG: 0.015791 | Loss: 0.210945
+Epoch 1/1 | Batch 481/1603 | Loss_cls: 0.248326 | Loss_SAG: 0.016537 | Loss: 0.256594
+Epoch 1/1 | Batch 491/1603 | Loss_cls: 0.087541 | Loss_SAG: 0.015979 | Loss: 0.095531
+Epoch 1/1 | Batch 501/1603 | Loss_cls: 0.007256 | Loss_SAG: 0.015544 | Loss: 0.015028
+Epoch 1/1 | Batch 511/1603 | Loss_cls: 0.018287 | Loss_SAG: 0.016592 | Loss: 0.026583
+Epoch 1/1 | Batch 521/1603 | Loss_cls: 0.031160 | Loss_SAG: 0.016436 | Loss: 0.039378
+Epoch 1/1 | Batch 531/1603 | Loss_cls: 0.074970 | Loss_SAG: 0.018140 | Loss: 0.084040
+Epoch 1/1 | Batch 541/1603 | Loss_cls: 0.034331 | Loss_SAG: 0.015463 | Loss: 0.042063
+Epoch 1/1 | Batch 551/1603 | Loss_cls: 0.169849 | Loss_SAG: 0.014453 | Loss: 0.177076
+Epoch 1/1 | Batch 561/1603 | Loss_cls: 0.103997 | Loss_SAG: 0.013144 | Loss: 0.110569
+Epoch 1/1 | Batch 571/1603 | Loss_cls: 0.245914 | Loss_SAG: 0.014752 | Loss: 0.253290
+Epoch 1/1 | Batch 581/1603 | Loss_cls: 0.009760 | Loss_SAG: 0.016309 | Loss: 0.017914
+Epoch 1/1 | Batch 591/1603 | Loss_cls: 0.119460 | Loss_SAG: 0.014256 | Loss: 0.126588
+Epoch 1/1 | Batch 601/1603 | Loss_cls: 0.117421 | Loss_SAG: 0.015133 | Loss: 0.124988
+Epoch 1/1 | Batch 611/1603 | Loss_cls: 0.131829 | Loss_SAG: 0.015406 | Loss: 0.139532
+Epoch 1/1 | Batch 621/1603 | Loss_cls: 0.128447 | Loss_SAG: 0.018119 | Loss: 0.137507
+Epoch 1/1 | Batch 631/1603 | Loss_cls: 0.041663 | Loss_SAG: 0.016305 | Loss: 0.049816
+Epoch 1/1 | Batch 641/1603 | Loss_cls: 0.039650 | Loss_SAG: 0.020028 | Loss: 0.049664
+Epoch 1/1 | Batch 651/1603 | Loss_cls: 0.229825 | Loss_SAG: 0.019740 | Loss: 0.239695
+Epoch 1/1 | Batch 661/1603 | Loss_cls: 0.013706 | Loss_SAG: 0.012990 | Loss: 0.020201
+Epoch 1/1 | Batch 671/1603 | Loss_cls: 0.294812 | Loss_SAG: 0.013233 | Loss: 0.301428
+Epoch 1/1 | Batch 681/1603 | Loss_cls: 0.017661 | Loss_SAG: 0.013564 | Loss: 0.024443
+Epoch 1/1 | Batch 691/1603 | Loss_cls: 0.065079 | Loss_SAG: 0.014433 | Loss: 0.072295
+Epoch 1/1 | Batch 701/1603 | Loss_cls: 0.046663 | Loss_SAG: 0.014921 | Loss: 0.054123
+Epoch 1/1 | Batch 711/1603 | Loss_cls: 0.021544 | Loss_SAG: 0.014128 | Loss: 0.028608
+Epoch 1/1 | Batch 721/1603 | Loss_cls: 0.015519 | Loss_SAG: 0.013387 | Loss: 0.022213
+Epoch 1/1 | Batch 731/1603 | Loss_cls: 0.123752 | Loss_SAG: 0.015534 | Loss: 0.131519
+Epoch 1/1 | Batch 741/1603 | Loss_cls: 0.096836 | Loss_SAG: 0.015602 | Loss: 0.104637
+Epoch 1/1 | Batch 751/1603 | Loss_cls: 0.106175 | Loss_SAG: 0.013179 | Loss: 0.112765
+Epoch 1/1 | Batch 761/1603 | Loss_cls: 0.157795 | Loss_SAG: 0.019071 | Loss: 0.167330
+Epoch 1/1 | Batch 771/1603 | Loss_cls: 0.219700 | Loss_SAG: 0.014575 | Loss: 0.226988
+Epoch 1/1 | Batch 781/1603 | Loss_cls: 0.177963 | Loss_SAG: 0.016553 | Loss: 0.186239
+Epoch 1/1 | Batch 791/1603 | Loss_cls: 0.146263 | Loss_SAG: 0.017699 | Loss: 0.155112
+Epoch 1/1 | Batch 801/1603 | Loss_cls: 0.057148 | Loss_SAG: 0.020095 | Loss: 0.067196
+Epoch 1/1 | Batch 811/1603 | Loss_cls: 0.013368 | Loss_SAG: 0.018049 | Loss: 0.022392
+Epoch 1/1 | Batch 821/1603 | Loss_cls: 0.066589 | Loss_SAG: 0.015171 | Loss: 0.074174
+Epoch 1/1 | Batch 831/1603 | Loss_cls: 0.042496 | Loss_SAG: 0.014753 | Loss: 0.049872
+Epoch 1/1 | Batch 841/1603 | Loss_cls: 0.012204 | Loss_SAG: 0.012917 | Loss: 0.018662
+Epoch 1/1 | Batch 851/1603 | Loss_cls: 0.055979 | Loss_SAG: 0.014234 | Loss: 0.063096
+Epoch 1/1 | Batch 861/1603 | Loss_cls: 0.012369 | Loss_SAG: 0.014681 | Loss: 0.019710
+Epoch 1/1 | Batch 871/1603 | Loss_cls: 0.199894 | Loss_SAG: 0.016951 | Loss: 0.208369
+Epoch 1/1 | Batch 881/1603 | Loss_cls: 0.044454 | Loss_SAG: 0.015475 | Loss: 0.052191
+Epoch 1/1 | Batch 891/1603 | Loss_cls: 0.018707 | Loss_SAG: 0.018212 | Loss: 0.027812
+Epoch 1/1 | Batch 901/1603 | Loss_cls: 0.112908 | Loss_SAG: 0.018591 | Loss: 0.122203
+Epoch 1/1 | Batch 911/1603 | Loss_cls: 0.201812 | Loss_SAG: 0.017871 | Loss: 0.210748
+Epoch 1/1 | Batch 921/1603 | Loss_cls: 0.031339 | Loss_SAG: 0.018505 | Loss: 0.040591
+Epoch 1/1 | Batch 931/1603 | Loss_cls: 0.065353 | Loss_SAG: 0.014108 | Loss: 0.072407
+Epoch 1/1 | Batch 941/1603 | Loss_cls: 0.137765 | Loss_SAG: 0.017244 | Loss: 0.146386
+Epoch 1/1 | Batch 951/1603 | Loss_cls: 0.088452 | Loss_SAG: 0.014841 | Loss: 0.095873
+Epoch 1/1 | Batch 961/1603 | Loss_cls: 0.052672 | Loss_SAG: 0.017585 | Loss: 0.061464
+Epoch 1/1 | Batch 971/1603 | Loss_cls: 0.122952 | Loss_SAG: 0.017645 | Loss: 0.131774
+Epoch 1/1 | Batch 981/1603 | Loss_cls: 0.009380 | Loss_SAG: 0.018018 | Loss: 0.018389
+Epoch 1/1 | Batch 991/1603 | Loss_cls: 0.014478 | Loss_SAG: 0.014954 | Loss: 0.021955
+Epoch 1/1 | Batch 1001/1603 | Loss_cls: 0.008477 | Loss_SAG: 0.013988 | Loss: 0.015471
+Epoch 1/1 | Batch 1011/1603 | Loss_cls: 0.012731 | Loss_SAG: 0.015620 | Loss: 0.020540
+Epoch 1/1 | Batch 1021/1603 | Loss_cls: 0.170178 | Loss_SAG: 0.013203 | Loss: 0.176780
+Epoch 1/1 | Batch 1031/1603 | Loss_cls: 0.289319 | Loss_SAG: 0.013087 | Loss: 0.295862
+Epoch 1/1 | Batch 1041/1603 | Loss_cls: 0.055864 | Loss_SAG: 0.013860 | Loss: 0.062794
+Epoch 1/1 | Batch 1051/1603 | Loss_cls: 0.013922 | Loss_SAG: 0.016895 | Loss: 0.022369
+Epoch 1/1 | Batch 1061/1603 | Loss_cls: 0.133555 | Loss_SAG: 0.017514 | Loss: 0.142313
+Epoch 1/1 | Batch 1071/1603 | Loss_cls: 0.092611 | Loss_SAG: 0.022055 | Loss: 0.103639
+Epoch 1/1 | Batch 1081/1603 | Loss_cls: 0.031532 | Loss_SAG: 0.020065 | Loss: 0.041565
+Epoch 1/1 | Batch 1091/1603 | Loss_cls: 0.079066 | Loss_SAG: 0.017304 | Loss: 0.087718
+Epoch 1/1 | Batch 1101/1603 | Loss_cls: 0.091226 | Loss_SAG: 0.015638 | Loss: 0.099045
+Epoch 1/1 | Batch 1111/1603 | Loss_cls: 0.160429 | Loss_SAG: 0.016511 | Loss: 0.168684
+Epoch 1/1 | Batch 1121/1603 | Loss_cls: 0.024710 | Loss_SAG: 0.018378 | Loss: 0.033899
+Epoch 1/1 | Batch 1131/1603 | Loss_cls: 0.056703 | Loss_SAG: 0.016715 | Loss: 0.065060
+Epoch 1/1 | Batch 1141/1603 | Loss_cls: 0.069973 | Loss_SAG: 0.017561 | Loss: 0.078754
+Epoch 1/1 | Batch 1151/1603 | Loss_cls: 0.042954 | Loss_SAG: 0.017144 | Loss: 0.051526
+Epoch 1/1 | Batch 1161/1603 | Loss_cls: 0.178452 | Loss_SAG: 0.021873 | Loss: 0.189388
+Epoch 1/1 | Batch 1171/1603 | Loss_cls: 0.028004 | Loss_SAG: 0.017110 | Loss: 0.036559
+Epoch 1/1 | Batch 1181/1603 | Loss_cls: 0.139306 | Loss_SAG: 0.017872 | Loss: 0.148242
+Epoch 1/1 | Batch 1191/1603 | Loss_cls: 0.148730 | Loss_SAG: 0.016142 | Loss: 0.156801
+Epoch 1/1 | Batch 1201/1603 | Loss_cls: 0.120969 | Loss_SAG: 0.016242 | Loss: 0.129090
+Epoch 1/1 | Batch 1211/1603 | Loss_cls: 0.058242 | Loss_SAG: 0.015557 | Loss: 0.066020
+Epoch 1/1 | Batch 1221/1603 | Loss_cls: 0.094196 | Loss_SAG: 0.014972 | Loss: 0.101682
+Epoch 1/1 | Batch 1231/1603 | Loss_cls: 0.045031 | Loss_SAG: 0.016275 | Loss: 0.053169
+Epoch 1/1 | Batch 1241/1603 | Loss_cls: 0.037878 | Loss_SAG: 0.016897 | Loss: 0.046327
+Epoch 1/1 | Batch 1251/1603 | Loss_cls: 0.032532 | Loss_SAG: 0.017805 | Loss: 0.041434
+Epoch 1/1 | Batch 1261/1603 | Loss_cls: 0.084371 | Loss_SAG: 0.018555 | Loss: 0.093648
+Epoch 1/1 | Batch 1271/1603 | Loss_cls: 0.035247 | Loss_SAG: 0.014995 | Loss: 0.042744
+Epoch 1/1 | Batch 1281/1603 | Loss_cls: 0.029245 | Loss_SAG: 0.016150 | Loss: 0.037320
+Epoch 1/1 | Batch 1291/1603 | Loss_cls: 0.066339 | Loss_SAG: 0.014470 | Loss: 0.073574
+Epoch 1/1 | Batch 1301/1603 | Loss_cls: 0.145749 | Loss_SAG: 0.015236 | Loss: 0.153367
+Epoch 1/1 | Batch 1311/1603 | Loss_cls: 0.015459 | Loss_SAG: 0.014165 | Loss: 0.022542
+Epoch 1/1 | Batch 1321/1603 | Loss_cls: 0.125806 | Loss_SAG: 0.016150 | Loss: 0.133881
+Epoch 1/1 | Batch 1331/1603 | Loss_cls: 0.034947 | Loss_SAG: 0.019504 | Loss: 0.044700
+Epoch 1/1 | Batch 1341/1603 | Loss_cls: 0.072125 | Loss_SAG: 0.018911 | Loss: 0.081580
+Epoch 1/1 | Batch 1351/1603 | Loss_cls: 0.099546 | Loss_SAG: 0.018406 | Loss: 0.108749
+Epoch 1/1 | Batch 1361/1603 | Loss_cls: 0.127941 | Loss_SAG: 0.015907 | Loss: 0.135895
+Epoch 1/1 | Batch 1371/1603 | Loss_cls: 0.136033 | Loss_SAG: 0.017037 | Loss: 0.144551
+Epoch 1/1 | Batch 1381/1603 | Loss_cls: 0.101877 | Loss_SAG: 0.018945 | Loss: 0.111349
+Epoch 1/1 | Batch 1391/1603 | Loss_cls: 0.169106 | Loss_SAG: 0.015175 | Loss: 0.176693
+Epoch 1/1 | Batch 1401/1603 | Loss_cls: 0.140104 | Loss_SAG: 0.018315 | Loss: 0.149262
+Epoch 1/1 | Batch 1411/1603 | Loss_cls: 0.122909 | Loss_SAG: 0.021101 | Loss: 0.133460
+Epoch 1/1 | Batch 1421/1603 | Loss_cls: 0.182095 | Loss_SAG: 0.019893 | Loss: 0.192041
+Epoch 1/1 | Batch 1431/1603 | Loss_cls: 0.037740 | Loss_SAG: 0.019056 | Loss: 0.047268
+Epoch 1/1 | Batch 1441/1603 | Loss_cls: 0.068090 | Loss_SAG: 0.020939 | Loss: 0.078559
+Epoch 1/1 | Batch 1451/1603 | Loss_cls: 0.041124 | Loss_SAG: 0.022751 | Loss: 0.052500
+Epoch 1/1 | Batch 1461/1603 | Loss_cls: 0.146752 | Loss_SAG: 0.017358 | Loss: 0.155431
+Epoch 1/1 | Batch 1471/1603 | Loss_cls: 0.010308 | Loss_SAG: 0.017906 | Loss: 0.019261
+Epoch 1/1 | Batch 1481/1603 | Loss_cls: 0.055233 | Loss_SAG: 0.018895 | Loss: 0.064680
+Epoch 1/1 | Batch 1491/1603 | Loss_cls: 0.028901 | Loss_SAG: 0.015471 | Loss: 0.036636
+Epoch 1/1 | Batch 1501/1603 | Loss_cls: 0.046919 | Loss_SAG: 0.016964 | Loss: 0.055401
+Epoch 1/1 | Batch 1511/1603 | Loss_cls: 0.089608 | Loss_SAG: 0.018157 | Loss: 0.098686
+Epoch 1/1 | Batch 1521/1603 | Loss_cls: 0.089571 | Loss_SAG: 0.017475 | Loss: 0.098308
+Epoch 1/1 | Batch 1531/1603 | Loss_cls: 0.109881 | Loss_SAG: 0.019073 | Loss: 0.119417
+Epoch 1/1 | Batch 1541/1603 | Loss_cls: 0.039588 | Loss_SAG: 0.016588 | Loss: 0.047882
+Epoch 1/1 | Batch 1551/1603 | Loss_cls: 0.029590 | Loss_SAG: 0.016595 | Loss: 0.037888
+Epoch 1/1 | Batch 1561/1603 | Loss_cls: 0.042762 | Loss_SAG: 0.018764 | Loss: 0.052144
+Epoch 1/1 | Batch 1571/1603 | Loss_cls: 0.188463 | Loss_SAG: 0.018162 | Loss: 0.197544
+Epoch 1/1 | Batch 1581/1603 | Loss_cls: 0.053382 | Loss_SAG: 0.020669 | Loss: 0.063717
+Epoch 1/1 | Batch 1591/1603 | Loss_cls: 0.008149 | Loss_SAG: 0.015378 | Loss: 0.015838
+Epoch 1/1 | Batch 1601/1603 | Loss_cls: 0.041421 | Loss_SAG: 0.017980 | Loss: 0.050411
+Training for task 8 has started.
+[SPACE] refreshed prototypes: active_seen=900/900
+Epoch 1/1 | Batch 1/1596 | Loss_cls: 0.308050 | Loss_SAG: 0.000000 | Loss: 0.308050
+Epoch 1/1 | Batch 11/1596 | Loss_cls: 0.147090 | Loss_SAG: 0.002299 | Loss: 0.148240
+Epoch 1/1 | Batch 21/1596 | Loss_cls: 0.238371 | Loss_SAG: 0.004275 | Loss: 0.240509
+Epoch 1/1 | Batch 31/1596 | Loss_cls: 0.251638 | Loss_SAG: 0.007054 | Loss: 0.255165
+Epoch 1/1 | Batch 41/1596 | Loss_cls: 0.130158 | Loss_SAG: 0.006930 | Loss: 0.133623
+Epoch 1/1 | Batch 51/1596 | Loss_cls: 0.135740 | Loss_SAG: 0.008638 | Loss: 0.140059
+Epoch 1/1 | Batch 61/1596 | Loss_cls: 0.196649 | Loss_SAG: 0.008957 | Loss: 0.201128
+Epoch 1/1 | Batch 71/1596 | Loss_cls: 0.041498 | Loss_SAG: 0.008527 | Loss: 0.045761
+Epoch 1/1 | Batch 81/1596 | Loss_cls: 0.078337 | Loss_SAG: 0.009681 | Loss: 0.083177
+Epoch 1/1 | Batch 91/1596 | Loss_cls: 0.042483 | Loss_SAG: 0.010937 | Loss: 0.047952
+Epoch 1/1 | Batch 101/1596 | Loss_cls: 0.200376 | Loss_SAG: 0.010967 | Loss: 0.205859
+Epoch 1/1 | Batch 111/1596 | Loss_cls: 0.061427 | Loss_SAG: 0.010380 | Loss: 0.066617
+Epoch 1/1 | Batch 121/1596 | Loss_cls: 0.158299 | Loss_SAG: 0.010555 | Loss: 0.163576
+Epoch 1/1 | Batch 131/1596 | Loss_cls: 0.450562 | Loss_SAG: 0.011400 | Loss: 0.456262
+Epoch 1/1 | Batch 141/1596 | Loss_cls: 0.188597 | Loss_SAG: 0.012797 | Loss: 0.194995
+Epoch 1/1 | Batch 151/1596 | Loss_cls: 0.045806 | Loss_SAG: 0.011740 | Loss: 0.051676
+Epoch 1/1 | Batch 161/1596 | Loss_cls: 0.256101 | Loss_SAG: 0.011735 | Loss: 0.261968
+Epoch 1/1 | Batch 171/1596 | Loss_cls: 0.160692 | Loss_SAG: 0.011867 | Loss: 0.166626
+Epoch 1/1 | Batch 181/1596 | Loss_cls: 0.100257 | Loss_SAG: 0.014078 | Loss: 0.107296
+Epoch 1/1 | Batch 191/1596 | Loss_cls: 0.058832 | Loss_SAG: 0.013090 | Loss: 0.065377
+Epoch 1/1 | Batch 201/1596 | Loss_cls: 0.080956 | Loss_SAG: 0.013386 | Loss: 0.087650
+Epoch 1/1 | Batch 211/1596 | Loss_cls: 0.052194 | Loss_SAG: 0.013738 | Loss: 0.059063
+Epoch 1/1 | Batch 221/1596 | Loss_cls: 0.049409 | Loss_SAG: 0.015209 | Loss: 0.057014
+Epoch 1/1 | Batch 231/1596 | Loss_cls: 0.057664 | Loss_SAG: 0.016207 | Loss: 0.065767
+Epoch 1/1 | Batch 241/1596 | Loss_cls: 0.104018 | Loss_SAG: 0.014848 | Loss: 0.111442
+Epoch 1/1 | Batch 251/1596 | Loss_cls: 0.082179 | Loss_SAG: 0.013346 | Loss: 0.088852
+Epoch 1/1 | Batch 261/1596 | Loss_cls: 0.111170 | Loss_SAG: 0.014569 | Loss: 0.118454
+Epoch 1/1 | Batch 271/1596 | Loss_cls: 0.109702 | Loss_SAG: 0.014599 | Loss: 0.117001
+Epoch 1/1 | Batch 281/1596 | Loss_cls: 0.082520 | Loss_SAG: 0.018479 | Loss: 0.091759
+Epoch 1/1 | Batch 291/1596 | Loss_cls: 0.229577 | Loss_SAG: 0.016662 | Loss: 0.237908
+Epoch 1/1 | Batch 301/1596 | Loss_cls: 0.234292 | Loss_SAG: 0.017593 | Loss: 0.243088
+Epoch 1/1 | Batch 311/1596 | Loss_cls: 0.074420 | Loss_SAG: 0.018048 | Loss: 0.083444
+Epoch 1/1 | Batch 321/1596 | Loss_cls: 0.327212 | Loss_SAG: 0.017156 | Loss: 0.335790
+Epoch 1/1 | Batch 331/1596 | Loss_cls: 0.174385 | Loss_SAG: 0.015978 | Loss: 0.182373
+Epoch 1/1 | Batch 341/1596 | Loss_cls: 0.160259 | Loss_SAG: 0.015968 | Loss: 0.168243
+Epoch 1/1 | Batch 351/1596 | Loss_cls: 0.238512 | Loss_SAG: 0.015270 | Loss: 0.246147
+Epoch 1/1 | Batch 361/1596 | Loss_cls: 0.272406 | Loss_SAG: 0.015911 | Loss: 0.280361
+Epoch 1/1 | Batch 371/1596 | Loss_cls: 0.101112 | Loss_SAG: 0.015642 | Loss: 0.108933
+Epoch 1/1 | Batch 381/1596 | Loss_cls: 0.259918 | Loss_SAG: 0.016902 | Loss: 0.268369
+Epoch 1/1 | Batch 391/1596 | Loss_cls: 0.168295 | Loss_SAG: 0.016985 | Loss: 0.176788
+Epoch 1/1 | Batch 401/1596 | Loss_cls: 0.060217 | Loss_SAG: 0.018140 | Loss: 0.069287
+Epoch 1/1 | Batch 411/1596 | Loss_cls: 0.168628 | Loss_SAG: 0.017683 | Loss: 0.177469
+Epoch 1/1 | Batch 421/1596 | Loss_cls: 0.097352 | Loss_SAG: 0.016515 | Loss: 0.105610
+Epoch 1/1 | Batch 431/1596 | Loss_cls: 0.078758 | Loss_SAG: 0.016092 | Loss: 0.086804
+Epoch 1/1 | Batch 441/1596 | Loss_cls: 0.044558 | Loss_SAG: 0.017779 | Loss: 0.053448
+Epoch 1/1 | Batch 451/1596 | Loss_cls: 0.379318 | Loss_SAG: 0.016788 | Loss: 0.387713
+Epoch 1/1 | Batch 461/1596 | Loss_cls: 0.206972 | Loss_SAG: 0.016383 | Loss: 0.215163
+Epoch 1/1 | Batch 471/1596 | Loss_cls: 0.073202 | Loss_SAG: 0.017644 | Loss: 0.082024
+Epoch 1/1 | Batch 481/1596 | Loss_cls: 0.118923 | Loss_SAG: 0.015975 | Loss: 0.126911
+Epoch 1/1 | Batch 491/1596 | Loss_cls: 0.065901 | Loss_SAG: 0.016529 | Loss: 0.074165
+Epoch 1/1 | Batch 501/1596 | Loss_cls: 0.194338 | Loss_SAG: 0.018164 | Loss: 0.203420
+Epoch 1/1 | Batch 511/1596 | Loss_cls: 0.254847 | Loss_SAG: 0.017449 | Loss: 0.263571
+Epoch 1/1 | Batch 521/1596 | Loss_cls: 0.225079 | Loss_SAG: 0.018011 | Loss: 0.234084
+Epoch 1/1 | Batch 531/1596 | Loss_cls: 0.150666 | Loss_SAG: 0.020199 | Loss: 0.160766
+Epoch 1/1 | Batch 541/1596 | Loss_cls: 0.046791 | Loss_SAG: 0.018387 | Loss: 0.055985
+Epoch 1/1 | Batch 551/1596 | Loss_cls: 0.124030 | Loss_SAG: 0.018600 | Loss: 0.133330
+Epoch 1/1 | Batch 561/1596 | Loss_cls: 0.102882 | Loss_SAG: 0.020630 | Loss: 0.113197
+Epoch 1/1 | Batch 571/1596 | Loss_cls: 0.097518 | Loss_SAG: 0.019435 | Loss: 0.107236
+Epoch 1/1 | Batch 581/1596 | Loss_cls: 0.089418 | Loss_SAG: 0.020495 | Loss: 0.099666
+Epoch 1/1 | Batch 591/1596 | Loss_cls: 0.210608 | Loss_SAG: 0.018973 | Loss: 0.220095
+Epoch 1/1 | Batch 601/1596 | Loss_cls: 0.209754 | Loss_SAG: 0.019823 | Loss: 0.219666
+Epoch 1/1 | Batch 611/1596 | Loss_cls: 0.019211 | Loss_SAG: 0.019119 | Loss: 0.028771
+Epoch 1/1 | Batch 621/1596 | Loss_cls: 0.089478 | Loss_SAG: 0.018828 | Loss: 0.098892
+Epoch 1/1 | Batch 631/1596 | Loss_cls: 0.258311 | Loss_SAG: 0.022745 | Loss: 0.269684
+Epoch 1/1 | Batch 641/1596 | Loss_cls: 0.148925 | Loss_SAG: 0.019807 | Loss: 0.158828
+Epoch 1/1 | Batch 651/1596 | Loss_cls: 0.153388 | Loss_SAG: 0.019313 | Loss: 0.163044
+Epoch 1/1 | Batch 661/1596 | Loss_cls: 0.060920 | Loss_SAG: 0.018984 | Loss: 0.070412
+Epoch 1/1 | Batch 671/1596 | Loss_cls: 0.206248 | Loss_SAG: 0.019526 | Loss: 0.216011
+Epoch 1/1 | Batch 681/1596 | Loss_cls: 0.186713 | Loss_SAG: 0.018227 | Loss: 0.195827
+Epoch 1/1 | Batch 691/1596 | Loss_cls: 0.435631 | Loss_SAG: 0.017463 | Loss: 0.444362
+Epoch 1/1 | Batch 701/1596 | Loss_cls: 0.049937 | Loss_SAG: 0.016739 | Loss: 0.058307
+Epoch 1/1 | Batch 711/1596 | Loss_cls: 0.099481 | Loss_SAG: 0.017027 | Loss: 0.107994
+Epoch 1/1 | Batch 721/1596 | Loss_cls: 0.153254 | Loss_SAG: 0.016974 | Loss: 0.161741
+Epoch 1/1 | Batch 731/1596 | Loss_cls: 0.226481 | Loss_SAG: 0.017024 | Loss: 0.234993
+Epoch 1/1 | Batch 741/1596 | Loss_cls: 0.113338 | Loss_SAG: 0.015932 | Loss: 0.121304
+Epoch 1/1 | Batch 751/1596 | Loss_cls: 0.139269 | Loss_SAG: 0.015637 | Loss: 0.147087
+Epoch 1/1 | Batch 761/1596 | Loss_cls: 0.117113 | Loss_SAG: 0.015539 | Loss: 0.124883
+Epoch 1/1 | Batch 771/1596 | Loss_cls: 0.145099 | Loss_SAG: 0.014591 | Loss: 0.152394
+Epoch 1/1 | Batch 781/1596 | Loss_cls: 0.138325 | Loss_SAG: 0.016501 | Loss: 0.146575
+Epoch 1/1 | Batch 791/1596 | Loss_cls: 0.089176 | Loss_SAG: 0.017876 | Loss: 0.098114
+Epoch 1/1 | Batch 801/1596 | Loss_cls: 0.022378 | Loss_SAG: 0.017113 | Loss: 0.030935
+Epoch 1/1 | Batch 811/1596 | Loss_cls: 0.024445 | Loss_SAG: 0.016910 | Loss: 0.032900
+Epoch 1/1 | Batch 821/1596 | Loss_cls: 0.230943 | Loss_SAG: 0.018606 | Loss: 0.240245
+Epoch 1/1 | Batch 831/1596 | Loss_cls: 0.034520 | Loss_SAG: 0.015884 | Loss: 0.042462
+Epoch 1/1 | Batch 841/1596 | Loss_cls: 0.203783 | Loss_SAG: 0.019007 | Loss: 0.213287
+Epoch 1/1 | Batch 851/1596 | Loss_cls: 0.140464 | Loss_SAG: 0.019587 | Loss: 0.150258
+Epoch 1/1 | Batch 861/1596 | Loss_cls: 0.117025 | Loss_SAG: 0.018749 | Loss: 0.126400
+Epoch 1/1 | Batch 871/1596 | Loss_cls: 0.102812 | Loss_SAG: 0.018783 | Loss: 0.112203
+Epoch 1/1 | Batch 881/1596 | Loss_cls: 0.112268 | Loss_SAG: 0.021902 | Loss: 0.123219
+Epoch 1/1 | Batch 891/1596 | Loss_cls: 0.116831 | Loss_SAG: 0.019688 | Loss: 0.126675
+Epoch 1/1 | Batch 901/1596 | Loss_cls: 0.039961 | Loss_SAG: 0.018158 | Loss: 0.049040
+Epoch 1/1 | Batch 911/1596 | Loss_cls: 0.110866 | Loss_SAG: 0.019878 | Loss: 0.120805
+Epoch 1/1 | Batch 921/1596 | Loss_cls: 0.048830 | Loss_SAG: 0.018185 | Loss: 0.057923
+Epoch 1/1 | Batch 931/1596 | Loss_cls: 0.025565 | Loss_SAG: 0.017316 | Loss: 0.034223
+Epoch 1/1 | Batch 941/1596 | Loss_cls: 0.049427 | Loss_SAG: 0.017945 | Loss: 0.058399
+Epoch 1/1 | Batch 951/1596 | Loss_cls: 0.047480 | Loss_SAG: 0.018345 | Loss: 0.056652
+Epoch 1/1 | Batch 961/1596 | Loss_cls: 0.081936 | Loss_SAG: 0.019340 | Loss: 0.091605
+Epoch 1/1 | Batch 971/1596 | Loss_cls: 0.203906 | Loss_SAG: 0.018083 | Loss: 0.212947
+Epoch 1/1 | Batch 981/1596 | Loss_cls: 0.099936 | Loss_SAG: 0.018561 | Loss: 0.109217
+Epoch 1/1 | Batch 991/1596 | Loss_cls: 0.077071 | Loss_SAG: 0.019789 | Loss: 0.086965
+Epoch 1/1 | Batch 1001/1596 | Loss_cls: 0.153895 | Loss_SAG: 0.020135 | Loss: 0.163963
+Epoch 1/1 | Batch 1011/1596 | Loss_cls: 0.055986 | Loss_SAG: 0.017676 | Loss: 0.064824
+Epoch 1/1 | Batch 1021/1596 | Loss_cls: 0.173245 | Loss_SAG: 0.019052 | Loss: 0.182770
+Epoch 1/1 | Batch 1031/1596 | Loss_cls: 0.113537 | Loss_SAG: 0.019781 | Loss: 0.123428
+Epoch 1/1 | Batch 1041/1596 | Loss_cls: 0.285502 | Loss_SAG: 0.018126 | Loss: 0.294565
+Epoch 1/1 | Batch 1051/1596 | Loss_cls: 0.233518 | Loss_SAG: 0.016999 | Loss: 0.242017
+Epoch 1/1 | Batch 1061/1596 | Loss_cls: 0.177725 | Loss_SAG: 0.019305 | Loss: 0.187378
+Epoch 1/1 | Batch 1071/1596 | Loss_cls: 0.137919 | Loss_SAG: 0.018181 | Loss: 0.147009
+Epoch 1/1 | Batch 1081/1596 | Loss_cls: 0.226950 | Loss_SAG: 0.017130 | Loss: 0.235514
+Epoch 1/1 | Batch 1091/1596 | Loss_cls: 0.164264 | Loss_SAG: 0.018314 | Loss: 0.173421
+Epoch 1/1 | Batch 1101/1596 | Loss_cls: 0.015618 | Loss_SAG: 0.017449 | Loss: 0.024342
+Epoch 1/1 | Batch 1111/1596 | Loss_cls: 0.068832 | Loss_SAG: 0.018087 | Loss: 0.077875
+Epoch 1/1 | Batch 1121/1596 | Loss_cls: 0.094757 | Loss_SAG: 0.017505 | Loss: 0.103510
+Epoch 1/1 | Batch 1131/1596 | Loss_cls: 0.376251 | Loss_SAG: 0.017345 | Loss: 0.384923
+Epoch 1/1 | Batch 1141/1596 | Loss_cls: 0.100254 | Loss_SAG: 0.020437 | Loss: 0.110473
+Epoch 1/1 | Batch 1151/1596 | Loss_cls: 0.107457 | Loss_SAG: 0.017316 | Loss: 0.116115
+Epoch 1/1 | Batch 1161/1596 | Loss_cls: 0.244422 | Loss_SAG: 0.021452 | Loss: 0.255148
+Epoch 1/1 | Batch 1171/1596 | Loss_cls: 0.065062 | Loss_SAG: 0.020238 | Loss: 0.075181
+Epoch 1/1 | Batch 1181/1596 | Loss_cls: 0.146093 | Loss_SAG: 0.024601 | Loss: 0.158393
+Epoch 1/1 | Batch 1191/1596 | Loss_cls: 0.075872 | Loss_SAG: 0.023290 | Loss: 0.087516
+Epoch 1/1 | Batch 1201/1596 | Loss_cls: 0.171150 | Loss_SAG: 0.023128 | Loss: 0.182714
+Epoch 1/1 | Batch 1211/1596 | Loss_cls: 0.051829 | Loss_SAG: 0.022734 | Loss: 0.063196
+Epoch 1/1 | Batch 1221/1596 | Loss_cls: 0.143254 | Loss_SAG: 0.022349 | Loss: 0.154429
+Epoch 1/1 | Batch 1231/1596 | Loss_cls: 0.068473 | Loss_SAG: 0.019548 | Loss: 0.078247
+Epoch 1/1 | Batch 1241/1596 | Loss_cls: 0.080460 | Loss_SAG: 0.020113 | Loss: 0.090517
+Epoch 1/1 | Batch 1251/1596 | Loss_cls: 0.083011 | Loss_SAG: 0.018579 | Loss: 0.092300
+Epoch 1/1 | Batch 1261/1596 | Loss_cls: 0.068276 | Loss_SAG: 0.025319 | Loss: 0.080935
+Epoch 1/1 | Batch 1271/1596 | Loss_cls: 0.441927 | Loss_SAG: 0.019805 | Loss: 0.451829
+Epoch 1/1 | Batch 1281/1596 | Loss_cls: 0.151280 | Loss_SAG: 0.017681 | Loss: 0.160120
+Epoch 1/1 | Batch 1291/1596 | Loss_cls: 0.041252 | Loss_SAG: 0.019726 | Loss: 0.051115
+Epoch 1/1 | Batch 1301/1596 | Loss_cls: 0.078930 | Loss_SAG: 0.017973 | Loss: 0.087917
+Epoch 1/1 | Batch 1311/1596 | Loss_cls: 0.320609 | Loss_SAG: 0.019819 | Loss: 0.330518
+Epoch 1/1 | Batch 1321/1596 | Loss_cls: 0.190273 | Loss_SAG: 0.023335 | Loss: 0.201940
+Epoch 1/1 | Batch 1331/1596 | Loss_cls: 0.125284 | Loss_SAG: 0.020797 | Loss: 0.135683
+Epoch 1/1 | Batch 1341/1596 | Loss_cls: 0.129500 | Loss_SAG: 0.020425 | Loss: 0.139712
+Epoch 1/1 | Batch 1351/1596 | Loss_cls: 0.094735 | Loss_SAG: 0.019061 | Loss: 0.104265
+Epoch 1/1 | Batch 1361/1596 | Loss_cls: 0.184445 | Loss_SAG: 0.021959 | Loss: 0.195424
+Epoch 1/1 | Batch 1371/1596 | Loss_cls: 0.031962 | Loss_SAG: 0.020626 | Loss: 0.042275
+Epoch 1/1 | Batch 1381/1596 | Loss_cls: 0.093629 | Loss_SAG: 0.018809 | Loss: 0.103034
+Epoch 1/1 | Batch 1391/1596 | Loss_cls: 0.025287 | Loss_SAG: 0.022104 | Loss: 0.036339
+Epoch 1/1 | Batch 1401/1596 | Loss_cls: 0.041837 | Loss_SAG: 0.019177 | Loss: 0.051425
+Epoch 1/1 | Batch 1411/1596 | Loss_cls: 0.155201 | Loss_SAG: 0.019550 | Loss: 0.164976
+Epoch 1/1 | Batch 1421/1596 | Loss_cls: 0.053961 | Loss_SAG: 0.019795 | Loss: 0.063858
+Epoch 1/1 | Batch 1431/1596 | Loss_cls: 0.026896 | Loss_SAG: 0.021060 | Loss: 0.037426
+Epoch 1/1 | Batch 1441/1596 | Loss_cls: 0.110247 | Loss_SAG: 0.017878 | Loss: 0.119186
+Epoch 1/1 | Batch 1451/1596 | Loss_cls: 0.084921 | Loss_SAG: 0.020798 | Loss: 0.095320
+Epoch 1/1 | Batch 1461/1596 | Loss_cls: 0.062266 | Loss_SAG: 0.018719 | Loss: 0.071626
+Epoch 1/1 | Batch 1471/1596 | Loss_cls: 0.091428 | Loss_SAG: 0.017391 | Loss: 0.100123
+Epoch 1/1 | Batch 1481/1596 | Loss_cls: 0.089609 | Loss_SAG: 0.017969 | Loss: 0.098593
+Epoch 1/1 | Batch 1491/1596 | Loss_cls: 0.125522 | Loss_SAG: 0.018210 | Loss: 0.134627
+Epoch 1/1 | Batch 1501/1596 | Loss_cls: 0.095537 | Loss_SAG: 0.018485 | Loss: 0.104780
+Epoch 1/1 | Batch 1511/1596 | Loss_cls: 0.057235 | Loss_SAG: 0.020450 | Loss: 0.067460
+Epoch 1/1 | Batch 1521/1596 | Loss_cls: 0.225935 | Loss_SAG: 0.020488 | Loss: 0.236179
+Epoch 1/1 | Batch 1531/1596 | Loss_cls: 0.014016 | Loss_SAG: 0.019271 | Loss: 0.023651
+Epoch 1/1 | Batch 1541/1596 | Loss_cls: 0.194013 | Loss_SAG: 0.018382 | Loss: 0.203204
+Epoch 1/1 | Batch 1551/1596 | Loss_cls: 0.145357 | Loss_SAG: 0.025744 | Loss: 0.158230
+Epoch 1/1 | Batch 1561/1596 | Loss_cls: 0.125346 | Loss_SAG: 0.022503 | Loss: 0.136597
+Epoch 1/1 | Batch 1571/1596 | Loss_cls: 0.365866 | Loss_SAG: 0.022208 | Loss: 0.376970
+Epoch 1/1 | Batch 1581/1596 | Loss_cls: 0.057236 | Loss_SAG: 0.019240 | Loss: 0.066856
+Epoch 1/1 | Batch 1591/1596 | Loss_cls: 0.034137 | Loss_SAG: 0.020882 | Loss: 0.044578
+Training for task 9 has started.
+[SPACE] refreshed prototypes: active_seen=1000/1000
+Epoch 1/1 | Batch 1/1589 | Loss_cls: 0.158327 | Loss_SAG: 0.000000 | Loss: 0.158327
+Epoch 1/1 | Batch 11/1589 | Loss_cls: 0.180209 | Loss_SAG: 0.002481 | Loss: 0.181449
+Epoch 1/1 | Batch 21/1589 | Loss_cls: 0.295176 | Loss_SAG: 0.005774 | Loss: 0.298063
+Epoch 1/1 | Batch 31/1589 | Loss_cls: 0.132186 | Loss_SAG: 0.006407 | Loss: 0.135390
+Epoch 1/1 | Batch 41/1589 | Loss_cls: 0.088059 | Loss_SAG: 0.005833 | Loss: 0.090975
+Epoch 1/1 | Batch 51/1589 | Loss_cls: 0.031356 | Loss_SAG: 0.007919 | Loss: 0.035316
+Epoch 1/1 | Batch 61/1589 | Loss_cls: 0.023316 | Loss_SAG: 0.009380 | Loss: 0.028006
+Epoch 1/1 | Batch 71/1589 | Loss_cls: 0.098986 | Loss_SAG: 0.010295 | Loss: 0.104134
+Epoch 1/1 | Batch 81/1589 | Loss_cls: 0.167127 | Loss_SAG: 0.007692 | Loss: 0.170973
+Epoch 1/1 | Batch 91/1589 | Loss_cls: 0.111692 | Loss_SAG: 0.007938 | Loss: 0.115661
+Epoch 1/1 | Batch 101/1589 | Loss_cls: 0.173893 | Loss_SAG: 0.008482 | Loss: 0.178135
+Epoch 1/1 | Batch 111/1589 | Loss_cls: 0.191415 | Loss_SAG: 0.009660 | Loss: 0.196245
+Epoch 1/1 | Batch 121/1589 | Loss_cls: 0.121373 | Loss_SAG: 0.010013 | Loss: 0.126380
+Epoch 1/1 | Batch 131/1589 | Loss_cls: 0.125366 | Loss_SAG: 0.009075 | Loss: 0.129903
+Epoch 1/1 | Batch 141/1589 | Loss_cls: 0.062151 | Loss_SAG: 0.009581 | Loss: 0.066942
+Epoch 1/1 | Batch 151/1589 | Loss_cls: 0.210752 | Loss_SAG: 0.008258 | Loss: 0.214881
+Epoch 1/1 | Batch 161/1589 | Loss_cls: 0.094114 | Loss_SAG: 0.010088 | Loss: 0.099158
+Epoch 1/1 | Batch 171/1589 | Loss_cls: 0.229157 | Loss_SAG: 0.012437 | Loss: 0.235375
+Epoch 1/1 | Batch 181/1589 | Loss_cls: 0.057246 | Loss_SAG: 0.010360 | Loss: 0.062426
+Epoch 1/1 | Batch 191/1589 | Loss_cls: 0.065970 | Loss_SAG: 0.012475 | Loss: 0.072208
+Epoch 1/1 | Batch 201/1589 | Loss_cls: 0.123188 | Loss_SAG: 0.010738 | Loss: 0.128557
+Epoch 1/1 | Batch 211/1589 | Loss_cls: 0.070329 | Loss_SAG: 0.010975 | Loss: 0.075816
+Epoch 1/1 | Batch 221/1589 | Loss_cls: 0.263519 | Loss_SAG: 0.010936 | Loss: 0.268987
+Epoch 1/1 | Batch 231/1589 | Loss_cls: 0.060978 | Loss_SAG: 0.010697 | Loss: 0.066326
+Epoch 1/1 | Batch 241/1589 | Loss_cls: 0.107279 | Loss_SAG: 0.011558 | Loss: 0.113058
+Epoch 1/1 | Batch 251/1589 | Loss_cls: 0.166333 | Loss_SAG: 0.010513 | Loss: 0.171589
+Epoch 1/1 | Batch 261/1589 | Loss_cls: 0.097736 | Loss_SAG: 0.011428 | Loss: 0.103450
+Epoch 1/1 | Batch 271/1589 | Loss_cls: 0.075342 | Loss_SAG: 0.011752 | Loss: 0.081219
+Epoch 1/1 | Batch 281/1589 | Loss_cls: 0.059455 | Loss_SAG: 0.011322 | Loss: 0.065116
+Epoch 1/1 | Batch 291/1589 | Loss_cls: 0.181409 | Loss_SAG: 0.011342 | Loss: 0.187080
+Epoch 1/1 | Batch 301/1589 | Loss_cls: 0.140346 | Loss_SAG: 0.011176 | Loss: 0.145934
+Epoch 1/1 | Batch 311/1589 | Loss_cls: 0.258600 | Loss_SAG: 0.012160 | Loss: 0.264680
+Epoch 1/1 | Batch 321/1589 | Loss_cls: 0.144810 | Loss_SAG: 0.012398 | Loss: 0.151009
+Epoch 1/1 | Batch 331/1589 | Loss_cls: 0.179953 | Loss_SAG: 0.012659 | Loss: 0.186283
+Epoch 1/1 | Batch 341/1589 | Loss_cls: 0.132787 | Loss_SAG: 0.013134 | Loss: 0.139353
+Epoch 1/1 | Batch 351/1589 | Loss_cls: 0.013642 | Loss_SAG: 0.013375 | Loss: 0.020330
+Epoch 1/1 | Batch 361/1589 | Loss_cls: 0.144541 | Loss_SAG: 0.012702 | Loss: 0.150892
+Epoch 1/1 | Batch 371/1589 | Loss_cls: 0.195701 | Loss_SAG: 0.011709 | Loss: 0.201556
+Epoch 1/1 | Batch 381/1589 | Loss_cls: 0.143988 | Loss_SAG: 0.012635 | Loss: 0.150306
+Epoch 1/1 | Batch 391/1589 | Loss_cls: 0.108342 | Loss_SAG: 0.011600 | Loss: 0.114142
+Epoch 1/1 | Batch 401/1589 | Loss_cls: 0.019983 | Loss_SAG: 0.012078 | Loss: 0.026022
+Epoch 1/1 | Batch 411/1589 | Loss_cls: 0.201923 | Loss_SAG: 0.012063 | Loss: 0.207955
+Epoch 1/1 | Batch 421/1589 | Loss_cls: 0.054921 | Loss_SAG: 0.011908 | Loss: 0.060875
+Epoch 1/1 | Batch 431/1589 | Loss_cls: 0.030748 | Loss_SAG: 0.012240 | Loss: 0.036868
+Epoch 1/1 | Batch 441/1589 | Loss_cls: 0.257399 | Loss_SAG: 0.012099 | Loss: 0.263448
+Epoch 1/1 | Batch 451/1589 | Loss_cls: 0.098012 | Loss_SAG: 0.011162 | Loss: 0.103593
+Epoch 1/1 | Batch 461/1589 | Loss_cls: 0.047442 | Loss_SAG: 0.012372 | Loss: 0.053628
+Epoch 1/1 | Batch 471/1589 | Loss_cls: 0.121805 | Loss_SAG: 0.012190 | Loss: 0.127900
+Epoch 1/1 | Batch 481/1589 | Loss_cls: 0.096309 | Loss_SAG: 0.012223 | Loss: 0.102421
+Epoch 1/1 | Batch 491/1589 | Loss_cls: 0.105920 | Loss_SAG: 0.013483 | Loss: 0.112662
+Epoch 1/1 | Batch 501/1589 | Loss_cls: 0.107580 | Loss_SAG: 0.014892 | Loss: 0.115026
+Epoch 1/1 | Batch 511/1589 | Loss_cls: 0.308319 | Loss_SAG: 0.013228 | Loss: 0.314933
+Epoch 1/1 | Batch 521/1589 | Loss_cls: 0.160886 | Loss_SAG: 0.013140 | Loss: 0.167456
+Epoch 1/1 | Batch 531/1589 | Loss_cls: 0.117278 | Loss_SAG: 0.014192 | Loss: 0.124374
+Epoch 1/1 | Batch 541/1589 | Loss_cls: 0.285665 | Loss_SAG: 0.012212 | Loss: 0.291772
+Epoch 1/1 | Batch 551/1589 | Loss_cls: 0.163923 | Loss_SAG: 0.016081 | Loss: 0.171964
+Epoch 1/1 | Batch 561/1589 | Loss_cls: 0.079799 | Loss_SAG: 0.012568 | Loss: 0.086083
+Epoch 1/1 | Batch 571/1589 | Loss_cls: 0.131794 | Loss_SAG: 0.016043 | Loss: 0.139815
+Epoch 1/1 | Batch 581/1589 | Loss_cls: 0.200563 | Loss_SAG: 0.014639 | Loss: 0.207883
+Epoch 1/1 | Batch 591/1589 | Loss_cls: 0.128716 | Loss_SAG: 0.015391 | Loss: 0.136411
+Epoch 1/1 | Batch 601/1589 | Loss_cls: 0.194457 | Loss_SAG: 0.015133 | Loss: 0.202023
+Epoch 1/1 | Batch 611/1589 | Loss_cls: 0.131801 | Loss_SAG: 0.014495 | Loss: 0.139049
+Epoch 1/1 | Batch 621/1589 | Loss_cls: 0.126273 | Loss_SAG: 0.015743 | Loss: 0.134144
+Epoch 1/1 | Batch 631/1589 | Loss_cls: 0.068572 | Loss_SAG: 0.015819 | Loss: 0.076481
+Epoch 1/1 | Batch 641/1589 | Loss_cls: 0.080220 | Loss_SAG: 0.015887 | Loss: 0.088164
+Epoch 1/1 | Batch 651/1589 | Loss_cls: 0.069548 | Loss_SAG: 0.016535 | Loss: 0.077815
+Epoch 1/1 | Batch 661/1589 | Loss_cls: 0.094281 | Loss_SAG: 0.015844 | Loss: 0.102204
+Epoch 1/1 | Batch 671/1589 | Loss_cls: 0.310681 | Loss_SAG: 0.018413 | Loss: 0.319888
+Epoch 1/1 | Batch 681/1589 | Loss_cls: 0.088331 | Loss_SAG: 0.016085 | Loss: 0.096373
+Epoch 1/1 | Batch 691/1589 | Loss_cls: 0.071113 | Loss_SAG: 0.015722 | Loss: 0.078974
+Epoch 1/1 | Batch 701/1589 | Loss_cls: 0.167014 | Loss_SAG: 0.014036 | Loss: 0.174032
+Epoch 1/1 | Batch 711/1589 | Loss_cls: 0.161761 | Loss_SAG: 0.014424 | Loss: 0.168973
+Epoch 1/1 | Batch 721/1589 | Loss_cls: 0.077072 | Loss_SAG: 0.015543 | Loss: 0.084843
+Epoch 1/1 | Batch 731/1589 | Loss_cls: 0.091163 | Loss_SAG: 0.015851 | Loss: 0.099089
+Epoch 1/1 | Batch 741/1589 | Loss_cls: 0.127616 | Loss_SAG: 0.016036 | Loss: 0.135635
+Epoch 1/1 | Batch 751/1589 | Loss_cls: 0.048685 | Loss_SAG: 0.013872 | Loss: 0.055621
+Epoch 1/1 | Batch 761/1589 | Loss_cls: 0.067868 | Loss_SAG: 0.013930 | Loss: 0.074832
+Epoch 1/1 | Batch 771/1589 | Loss_cls: 0.106067 | Loss_SAG: 0.014012 | Loss: 0.113073
+Epoch 1/1 | Batch 781/1589 | Loss_cls: 0.052038 | Loss_SAG: 0.014074 | Loss: 0.059075
+Epoch 1/1 | Batch 791/1589 | Loss_cls: 0.239138 | Loss_SAG: 0.013939 | Loss: 0.246107
+Epoch 1/1 | Batch 801/1589 | Loss_cls: 0.052217 | Loss_SAG: 0.014988 | Loss: 0.059711
+Epoch 1/1 | Batch 811/1589 | Loss_cls: 0.082151 | Loss_SAG: 0.016180 | Loss: 0.090241
+Epoch 1/1 | Batch 821/1589 | Loss_cls: 0.049459 | Loss_SAG: 0.015799 | Loss: 0.057359
+Epoch 1/1 | Batch 831/1589 | Loss_cls: 0.186839 | Loss_SAG: 0.015982 | Loss: 0.194830
+Epoch 1/1 | Batch 841/1589 | Loss_cls: 0.039088 | Loss_SAG: 0.013074 | Loss: 0.045625
+Epoch 1/1 | Batch 851/1589 | Loss_cls: 0.047912 | Loss_SAG: 0.013571 | Loss: 0.054698
+Epoch 1/1 | Batch 861/1589 | Loss_cls: 0.077835 | Loss_SAG: 0.017371 | Loss: 0.086521
+Epoch 1/1 | Batch 871/1589 | Loss_cls: 0.160091 | Loss_SAG: 0.018611 | Loss: 0.169397
+Epoch 1/1 | Batch 881/1589 | Loss_cls: 0.212351 | Loss_SAG: 0.016526 | Loss: 0.220614
+Epoch 1/1 | Batch 891/1589 | Loss_cls: 0.030117 | Loss_SAG: 0.015126 | Loss: 0.037680
+Epoch 1/1 | Batch 901/1589 | Loss_cls: 0.053710 | Loss_SAG: 0.012610 | Loss: 0.060015
+Epoch 1/1 | Batch 911/1589 | Loss_cls: 0.030647 | Loss_SAG: 0.015720 | Loss: 0.038507
+Epoch 1/1 | Batch 921/1589 | Loss_cls: 0.098165 | Loss_SAG: 0.015962 | Loss: 0.106146
+Epoch 1/1 | Batch 931/1589 | Loss_cls: 0.153035 | Loss_SAG: 0.018111 | Loss: 0.162090
+Epoch 1/1 | Batch 941/1589 | Loss_cls: 0.026347 | Loss_SAG: 0.017899 | Loss: 0.035296
+Epoch 1/1 | Batch 951/1589 | Loss_cls: 0.095920 | Loss_SAG: 0.019469 | Loss: 0.105655
+Epoch 1/1 | Batch 961/1589 | Loss_cls: 0.039383 | Loss_SAG: 0.019988 | Loss: 0.049377
+Epoch 1/1 | Batch 971/1589 | Loss_cls: 0.044694 | Loss_SAG: 0.017539 | Loss: 0.053464
+Epoch 1/1 | Batch 981/1589 | Loss_cls: 0.040542 | Loss_SAG: 0.017565 | Loss: 0.049325
+Epoch 1/1 | Batch 991/1589 | Loss_cls: 0.096044 | Loss_SAG: 0.020547 | Loss: 0.106318
+Epoch 1/1 | Batch 1001/1589 | Loss_cls: 0.034616 | Loss_SAG: 0.014571 | Loss: 0.041902
+Epoch 1/1 | Batch 1011/1589 | Loss_cls: 0.019763 | Loss_SAG: 0.015611 | Loss: 0.027568
+Epoch 1/1 | Batch 1021/1589 | Loss_cls: 0.016892 | Loss_SAG: 0.015683 | Loss: 0.024734
+Epoch 1/1 | Batch 1031/1589 | Loss_cls: 0.095907 | Loss_SAG: 0.016396 | Loss: 0.104105
+Epoch 1/1 | Batch 1041/1589 | Loss_cls: 0.032504 | Loss_SAG: 0.018126 | Loss: 0.041567
+Epoch 1/1 | Batch 1051/1589 | Loss_cls: 0.020741 | Loss_SAG: 0.020221 | Loss: 0.030852
+Epoch 1/1 | Batch 1061/1589 | Loss_cls: 0.097351 | Loss_SAG: 0.018021 | Loss: 0.106361
+Epoch 1/1 | Batch 1071/1589 | Loss_cls: 0.096941 | Loss_SAG: 0.015669 | Loss: 0.104776
+Epoch 1/1 | Batch 1081/1589 | Loss_cls: 0.056875 | Loss_SAG: 0.017213 | Loss: 0.065482
+Epoch 1/1 | Batch 1091/1589 | Loss_cls: 0.264203 | Loss_SAG: 0.017013 | Loss: 0.272710
+Epoch 1/1 | Batch 1101/1589 | Loss_cls: 0.012435 | Loss_SAG: 0.016306 | Loss: 0.020588
+Epoch 1/1 | Batch 1111/1589 | Loss_cls: 0.041386 | Loss_SAG: 0.017333 | Loss: 0.050053
+Epoch 1/1 | Batch 1121/1589 | Loss_cls: 0.032751 | Loss_SAG: 0.015655 | Loss: 0.040578
+Epoch 1/1 | Batch 1131/1589 | Loss_cls: 0.068057 | Loss_SAG: 0.020841 | Loss: 0.078477
+Epoch 1/1 | Batch 1141/1589 | Loss_cls: 0.213090 | Loss_SAG: 0.018557 | Loss: 0.222368
+Epoch 1/1 | Batch 1151/1589 | Loss_cls: 0.206296 | Loss_SAG: 0.015177 | Loss: 0.213884
+Epoch 1/1 | Batch 1161/1589 | Loss_cls: 0.168752 | Loss_SAG: 0.017134 | Loss: 0.177319
+Epoch 1/1 | Batch 1171/1589 | Loss_cls: 0.036483 | Loss_SAG: 0.015956 | Loss: 0.044461
+Epoch 1/1 | Batch 1181/1589 | Loss_cls: 0.105052 | Loss_SAG: 0.018114 | Loss: 0.114109
+Epoch 1/1 | Batch 1191/1589 | Loss_cls: 0.302772 | Loss_SAG: 0.018667 | Loss: 0.312105
+Epoch 1/1 | Batch 1201/1589 | Loss_cls: 0.145521 | Loss_SAG: 0.021077 | Loss: 0.156060
+Epoch 1/1 | Batch 1211/1589 | Loss_cls: 0.228833 | Loss_SAG: 0.018103 | Loss: 0.237885
+Epoch 1/1 | Batch 1221/1589 | Loss_cls: 0.116088 | Loss_SAG: 0.019736 | Loss: 0.125956
+Epoch 1/1 | Batch 1231/1589 | Loss_cls: 0.162896 | Loss_SAG: 0.018621 | Loss: 0.172207
+Epoch 1/1 | Batch 1241/1589 | Loss_cls: 0.225870 | Loss_SAG: 0.020088 | Loss: 0.235914
+Epoch 1/1 | Batch 1251/1589 | Loss_cls: 0.177195 | Loss_SAG: 0.019411 | Loss: 0.186900
+Epoch 1/1 | Batch 1261/1589 | Loss_cls: 0.193519 | Loss_SAG: 0.020087 | Loss: 0.203563
+Epoch 1/1 | Batch 1271/1589 | Loss_cls: 0.181989 | Loss_SAG: 0.018494 | Loss: 0.191237
+Epoch 1/1 | Batch 1281/1589 | Loss_cls: 0.223428 | Loss_SAG: 0.019991 | Loss: 0.233423
+Epoch 1/1 | Batch 1291/1589 | Loss_cls: 0.086153 | Loss_SAG: 0.017472 | Loss: 0.094889
+Epoch 1/1 | Batch 1301/1589 | Loss_cls: 0.178535 | Loss_SAG: 0.018211 | Loss: 0.187640
+Epoch 1/1 | Batch 1311/1589 | Loss_cls: 0.255052 | Loss_SAG: 0.019552 | Loss: 0.264828
+Epoch 1/1 | Batch 1321/1589 | Loss_cls: 0.113238 | Loss_SAG: 0.018740 | Loss: 0.122608
+Epoch 1/1 | Batch 1331/1589 | Loss_cls: 0.246979 | Loss_SAG: 0.017426 | Loss: 0.255692
+Epoch 1/1 | Batch 1341/1589 | Loss_cls: 0.076054 | Loss_SAG: 0.018341 | Loss: 0.085224
+Epoch 1/1 | Batch 1351/1589 | Loss_cls: 0.033452 | Loss_SAG: 0.015759 | Loss: 0.041332
+Epoch 1/1 | Batch 1361/1589 | Loss_cls: 0.130991 | Loss_SAG: 0.015977 | Loss: 0.138980
+Epoch 1/1 | Batch 1371/1589 | Loss_cls: 0.173966 | Loss_SAG: 0.013947 | Loss: 0.180939
+Epoch 1/1 | Batch 1381/1589 | Loss_cls: 0.068047 | Loss_SAG: 0.016416 | Loss: 0.076255
+Epoch 1/1 | Batch 1391/1589 | Loss_cls: 0.171433 | Loss_SAG: 0.018534 | Loss: 0.180700
+Epoch 1/1 | Batch 1401/1589 | Loss_cls: 0.067061 | Loss_SAG: 0.016601 | Loss: 0.075361
+Epoch 1/1 | Batch 1411/1589 | Loss_cls: 0.192009 | Loss_SAG: 0.016359 | Loss: 0.200189
+Epoch 1/1 | Batch 1421/1589 | Loss_cls: 0.103147 | Loss_SAG: 0.015178 | Loss: 0.110736
+Epoch 1/1 | Batch 1431/1589 | Loss_cls: 0.130400 | Loss_SAG: 0.017017 | Loss: 0.138908
+Epoch 1/1 | Batch 1441/1589 | Loss_cls: 0.108464 | Loss_SAG: 0.016367 | Loss: 0.116647
+Epoch 1/1 | Batch 1451/1589 | Loss_cls: 0.052809 | Loss_SAG: 0.018701 | Loss: 0.062160
+Epoch 1/1 | Batch 1461/1589 | Loss_cls: 0.175727 | Loss_SAG: 0.016318 | Loss: 0.183886
+Epoch 1/1 | Batch 1471/1589 | Loss_cls: 0.066080 | Loss_SAG: 0.016239 | Loss: 0.074199
+Epoch 1/1 | Batch 1481/1589 | Loss_cls: 0.192224 | Loss_SAG: 0.016890 | Loss: 0.200669
+Epoch 1/1 | Batch 1491/1589 | Loss_cls: 0.028147 | Loss_SAG: 0.018254 | Loss: 0.037274
+Epoch 1/1 | Batch 1501/1589 | Loss_cls: 0.101088 | Loss_SAG: 0.020468 | Loss: 0.111322
+Epoch 1/1 | Batch 1511/1589 | Loss_cls: 0.184020 | Loss_SAG: 0.022459 | Loss: 0.195249
+Epoch 1/1 | Batch 1521/1589 | Loss_cls: 0.110002 | Loss_SAG: 0.022507 | Loss: 0.121255
+Epoch 1/1 | Batch 1531/1589 | Loss_cls: 0.072912 | Loss_SAG: 0.024054 | Loss: 0.084939
+Epoch 1/1 | Batch 1541/1589 | Loss_cls: 0.063984 | Loss_SAG: 0.019954 | Loss: 0.073961
+Epoch 1/1 | Batch 1551/1589 | Loss_cls: 0.256828 | Loss_SAG: 0.017742 | Loss: 0.265699
+Epoch 1/1 | Batch 1561/1589 | Loss_cls: 0.101929 | Loss_SAG: 0.018482 | Loss: 0.111170
+Epoch 1/1 | Batch 1571/1589 | Loss_cls: 0.068160 | Loss_SAG: 0.016930 | Loss: 0.076625
+Epoch 1/1 | Batch 1581/1589 | Loss_cls: 0.117017 | Loss_SAG: 0.017312 | Loss: 0.125673

@@ -7,3 +7,6 @@ experiments/
 *.pt
 # local-only TinyCLIP wrapper (not part of the release)
 continual_clip/tinyclip.py
+
+# experiment logs (kept locally)
+logs/

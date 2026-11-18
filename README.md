@@ -20,26 +20,47 @@ CLIP has recently shown strong potential in Class-Incremental Learning (CIL) due
 
 ## Experimental Results
 
-### Standard CIL benchmarks (Last / Avg, %)
+### Standard CIL benchmarks (%)
 
-| Method | Venue | Replay | CIFAR&#8209;100 | ImageNet&#8209;100 | ImageNet&#8209;1K | CUB&#8209;200 | VTAB |
-|:--|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| PROOF | TPAMI'25 | ✓ | 76.29&nbsp;/&nbsp;84.88 | 72.48&nbsp;/&nbsp;84.71 | 65.26&nbsp;/&nbsp;76.23 | 75.50&nbsp;/&nbsp;83.10 | 83.97&nbsp;/&nbsp;89.09 |
-| CLAP | NeurIPS'24 | ✓ | 78.21&nbsp;/&nbsp;86.13 | 79.16&nbsp;/&nbsp;87.76 | 73.19&nbsp;/&nbsp;81.72 | 80.70&nbsp;/&nbsp;85.80 | 89.67&nbsp;/&nbsp;91.37 |
-| SLCA | ICCV'23 |  | 67.58&nbsp;/&nbsp;80.53 | 59.92&nbsp;/&nbsp;78.63 | 68.27&nbsp;/&nbsp;79.10 | 60.40&nbsp;/&nbsp;73.30 | 82.54&nbsp;/&nbsp;84.25 |
-| RAPF | ECCV'24 |  | 79.04&nbsp;/&nbsp;86.19 | 80.23&nbsp;/&nbsp;87.51 | 72.58&nbsp;/&nbsp;81.73 | 76.20&nbsp;/&nbsp;82.70 | 82.31&nbsp;/&nbsp;90.88 |
-| L2P++ | CVPR'22 |  | 73.08&nbsp;/&nbsp;81.90 | 67.22&nbsp;/&nbsp;80.51 | 69.60&nbsp;/&nbsp;79.30 | 63.00&nbsp;/&nbsp;71.90 | 38.37&nbsp;/&nbsp;63.23 |
-| DualPrompt | ECCV'22 |  | 72.51&nbsp;/&nbsp;81.45 | 67.38&nbsp;/&nbsp;80.65 | 69.79&nbsp;/&nbsp;79.39 | 63.10&nbsp;/&nbsp;71.70 | 37.58&nbsp;/&nbsp;61.89 |
-| CODA | CVPR'23 |  | 62.25&nbsp;/&nbsp;76.98 | 34.76&nbsp;/&nbsp;64.13 | 66.96&nbsp;/&nbsp;76.99 | 50.90&nbsp;/&nbsp;66.60 | 38.25&nbsp;/&nbsp;62.51 |
-| Continual&#8209;CLIP | – |  | 66.68&nbsp;/&nbsp;75.15 | 75.40&nbsp;/&nbsp;84.98 | 64.44&nbsp;/&nbsp;72.96 | 51.16&nbsp;/&nbsp;60.60 | 31.50&nbsp;/&nbsp;53.64 |
-| Aper&#8209;Adapter | IJCV'24 |  | 65.50&nbsp;/&nbsp;75.76 | 76.40&nbsp;/&nbsp;85.84 | 68.74&nbsp;/&nbsp;76.60 | – | 71.21&nbsp;/&nbsp;80.75 |
-| MoE4CL | CVPR'24 |  | 78.37&nbsp;/&nbsp;85.36 | 76.66&nbsp;/&nbsp;86.39 | 72.73&nbsp;/&nbsp;81.29 | – | 61.70&nbsp;/&nbsp;68.49 |
-| CLAP* | NeurIPS'24 |  | 63.45&nbsp;/&nbsp;74.19 | 72.00&nbsp;/&nbsp;81.07 | 67.36&nbsp;/&nbsp;75.85 | 80.70&nbsp;/&nbsp;85.80 | 80.11&nbsp;/&nbsp;82.11 |
-| MagMax | ECCV'24 |  | 79.00&nbsp;/&nbsp;85.63 | 75.92&nbsp;/&nbsp;86.33 | 71.31&nbsp;/&nbsp;80.74 | – | 53.90&nbsp;/&nbsp;64.63 |
-| DMNSP | ICCV'25 |  | 79.90&nbsp;/&nbsp;87.10 | 75.34&nbsp;/&nbsp;85.83 | 73.23&nbsp;/&nbsp;81.77 | – | 91.61&nbsp;/&nbsp;95.53 |
-| MG&#8209;CLIP | ICCV'25 |  | 80.57&nbsp;/&nbsp;87.00 | 78.38&nbsp;/&nbsp;87.31 | 73.68&nbsp;/&nbsp;81.88 | 72.00&nbsp;/&nbsp;80.60 | 91.53&nbsp;/&nbsp;94.67 |
-| **SG&nbsp;(Ours)** | | | **87.15&nbsp;/&nbsp;91.40** | **83.18&nbsp;/&nbsp;90.41** | **78.19&nbsp;/&nbsp;84.76** | **85.16&nbsp;/&nbsp;87.75** | 95.28&nbsp;/&nbsp;97.45 |
-| **SG&nbsp;(Ours)&nbsp;w/&nbsp;iBOT** | | | 84.57&nbsp;/&nbsp;89.57 | 81.26&nbsp;/&nbsp;89.44 | 77.12&nbsp;/&nbsp;83.79 | 77.79&nbsp;/&nbsp;81.07 | **97.45&nbsp;/&nbsp;98.56** |
+<table>
+  <thead>
+    <tr>
+      <th rowspan="2" align="left">Method</th>
+      <th rowspan="2">Venue</th>
+      <th rowspan="2">Replay</th>
+      <th colspan="2">CIFAR&#8209;100</th>
+      <th colspan="2">ImageNet&#8209;100</th>
+      <th colspan="2">ImageNet&#8209;1K</th>
+      <th colspan="2">CUB&#8209;200</th>
+      <th colspan="2">VTAB</th>
+    </tr>
+    <tr>
+      <th>Last</th><th>Avg</th>
+      <th>Last</th><th>Avg</th>
+      <th>Last</th><th>Avg</th>
+      <th>Last</th><th>Avg</th>
+      <th>Last</th><th>Avg</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td align="left">PROOF</td><td align="center">TPAMI'25</td><td align="center">✓</td><td align="center">76.29</td><td align="center">84.88</td><td align="center">72.48</td><td align="center">84.71</td><td align="center">65.26</td><td align="center">76.23</td><td align="center">75.50</td><td align="center">83.10</td><td align="center">83.97</td><td align="center">89.09</td></tr>
+    <tr><td align="left">CLAP</td><td align="center">NeurIPS'24</td><td align="center">✓</td><td align="center">78.21</td><td align="center">86.13</td><td align="center">79.16</td><td align="center">87.76</td><td align="center">73.19</td><td align="center">81.72</td><td align="center">80.70</td><td align="center">85.80</td><td align="center">89.67</td><td align="center">91.37</td></tr>
+    <tr><td align="left">SLCA</td><td align="center">ICCV'23</td><td align="center"></td><td align="center">67.58</td><td align="center">80.53</td><td align="center">59.92</td><td align="center">78.63</td><td align="center">68.27</td><td align="center">79.10</td><td align="center">60.40</td><td align="center">73.30</td><td align="center">82.54</td><td align="center">84.25</td></tr>
+    <tr><td align="left">RAPF</td><td align="center">ECCV'24</td><td align="center"></td><td align="center">79.04</td><td align="center">86.19</td><td align="center">80.23</td><td align="center">87.51</td><td align="center">72.58</td><td align="center">81.73</td><td align="center">76.20</td><td align="center">82.70</td><td align="center">82.31</td><td align="center">90.88</td></tr>
+    <tr><td align="left">L2P++</td><td align="center">CVPR'22</td><td align="center"></td><td align="center">73.08</td><td align="center">81.90</td><td align="center">67.22</td><td align="center">80.51</td><td align="center">69.60</td><td align="center">79.30</td><td align="center">63.00</td><td align="center">71.90</td><td align="center">38.37</td><td align="center">63.23</td></tr>
+    <tr><td align="left">DualPrompt</td><td align="center">ECCV'22</td><td align="center"></td><td align="center">72.51</td><td align="center">81.45</td><td align="center">67.38</td><td align="center">80.65</td><td align="center">69.79</td><td align="center">79.39</td><td align="center">63.10</td><td align="center">71.70</td><td align="center">37.58</td><td align="center">61.89</td></tr>
+    <tr><td align="left">CODA</td><td align="center">CVPR'23</td><td align="center"></td><td align="center">62.25</td><td align="center">76.98</td><td align="center">34.76</td><td align="center">64.13</td><td align="center">66.96</td><td align="center">76.99</td><td align="center">50.90</td><td align="center">66.60</td><td align="center">38.25</td><td align="center">62.51</td></tr>
+    <tr><td align="left">Continual&#8209;CLIP</td><td align="center">–</td><td align="center"></td><td align="center">66.68</td><td align="center">75.15</td><td align="center">75.40</td><td align="center">84.98</td><td align="center">64.44</td><td align="center">72.96</td><td align="center">51.16</td><td align="center">60.60</td><td align="center">31.50</td><td align="center">53.64</td></tr>
+    <tr><td align="left">Aper&#8209;Adapter</td><td align="center">IJCV'24</td><td align="center"></td><td align="center">65.50</td><td align="center">75.76</td><td align="center">76.40</td><td align="center">85.84</td><td align="center">68.74</td><td align="center">76.60</td><td align="center">–</td><td align="center">–</td><td align="center">71.21</td><td align="center">80.75</td></tr>
+    <tr><td align="left">MoE4CL</td><td align="center">CVPR'24</td><td align="center"></td><td align="center">78.37</td><td align="center">85.36</td><td align="center">76.66</td><td align="center">86.39</td><td align="center">72.73</td><td align="center">81.29</td><td align="center">–</td><td align="center">–</td><td align="center">61.70</td><td align="center">68.49</td></tr>
+    <tr><td align="left">CLAP</td><td align="center">NeurIPS'24</td><td align="center"></td><td align="center">63.45</td><td align="center">74.19</td><td align="center">72.00</td><td align="center">81.07</td><td align="center">67.36</td><td align="center">75.85</td><td align="center">80.70</td><td align="center">85.80</td><td align="center">80.11</td><td align="center">82.11</td></tr>
+    <tr><td align="left">MagMax</td><td align="center">ECCV'24</td><td align="center"></td><td align="center">79.00</td><td align="center">85.63</td><td align="center">75.92</td><td align="center">86.33</td><td align="center">71.31</td><td align="center">80.74</td><td align="center">–</td><td align="center">–</td><td align="center">53.90</td><td align="center">64.63</td></tr>
+    <tr><td align="left">DMNSP</td><td align="center">ICCV'25</td><td align="center"></td><td align="center">79.90</td><td align="center">87.10</td><td align="center">75.34</td><td align="center">85.83</td><td align="center">73.23</td><td align="center">81.77</td><td align="center">–</td><td align="center">–</td><td align="center">91.61</td><td align="center">95.53</td></tr>
+    <tr><td align="left">MG&#8209;CLIP</td><td align="center">ICCV'25</td><td align="center"></td><td align="center">80.57</td><td align="center">87.00</td><td align="center">78.38</td><td align="center">87.31</td><td align="center">73.68</td><td align="center">81.88</td><td align="center">72.00</td><td align="center">80.60</td><td align="center">91.53</td><td align="center">94.67</td></tr>
+    <tr><td align="left"><b>SG&nbsp;(Ours)</b></td><td align="center"></td><td align="center"></td><td align="center"><b>87.15</b></td><td align="center"><b>91.40</b></td><td align="center"><b>83.18</b></td><td align="center"><b>90.41</b></td><td align="center"><b>78.19</b></td><td align="center"><b>84.76</b></td><td align="center"><b>85.16</b></td><td align="center"><b>87.75</b></td><td align="center">95.28</td><td align="center">97.45</td></tr>
+    <tr><td align="left"><b>SG&nbsp;(Ours)&nbsp;w/&nbsp;iBOT</b></td><td align="center"></td><td align="center"></td><td align="center">84.57</td><td align="center">89.57</td><td align="center">81.26</td><td align="center">89.44</td><td align="center">77.12</td><td align="center">83.79</td><td align="center">77.79</td><td align="center">81.07</td><td align="center"><b>97.45</b></td><td align="center"><b>98.56</b></td></tr>
+  </tbody>
+</table>
 
 ## Experimental Setup
 
